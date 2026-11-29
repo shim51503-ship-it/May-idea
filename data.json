@@ -1,15 +1,36 @@
 {
-  "issueDate": "2026-11-28",
-  "generatedAt": "2026-11-28T04:25:08.683Z",
+  "issueDate": "2026-11-29",
+  "generatedAt": "2026-11-29T03:24:00.344Z",
   "focus": {
     "title": "今日要览：4 个类目共 20 条更新",
-    "body": "【AI 最新信息】Nvidia hits pause on chip shipments to Southeast Asia\n【金融新闻】推动温室气体回收再利用 “河南方案”登上国际舞台\n【中国新闻】菲律宾气象局：超强厄尔尼诺影响滞后 2027年初或达高峰\n【世界新闻】Nigeria's 'ultimate hard man' who become an online meme"
+    "body": "【AI 最新信息】Anthropic denies that Claude is ‘trained to sabotage work’\n【金融新闻】金观平：稳资本市场就是稳发展大局\n【中国新闻】第21届世界非遗大会将于30日在福建厦门开幕\n【世界新闻】Argentina's bid to stop Falklands oil drilling rejected"
   },
   "categories": [
     {
       "id": "ai",
       "name": "AI 最新信息",
       "items": [
+        {
+          "date": "2026-11-28",
+          "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+          "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+        },
+        {
+          "date": "2026-11-28",
+          "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+          "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+        },
+        {
+          "date": "2026-11-28",
+          "title": "Sakana AI&#8217;s CEO says its homegrown models are about more than Japan&#8217;s national security",
+          "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+        },
         {
           "date": "2026-11-26",
           "title": "Nvidia hits pause on chip shipments to Southeast Asia",
@@ -23,27 +44,6 @@
           "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/"
-        },
-        {
-          "date": "2026-11-25",
-          "title": "S&#038;P considers Nvidia credit downgrade over governance and &#8216;key man&#8217; risks",
-          "summary": "The credit rating agency may lower Nvidia's credit rating to AA-, the fourth-highest rating.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/"
-        },
-        {
-          "date": "2026-11-25",
-          "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-          "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/"
-        },
-        {
-          "date": "2026-11-25",
-          "title": "Jensen Huang broke Nvidia&#8217;s code of conduct, and his employees may not forget it",
-          "summary": "Most codes of conduct serve as a reflection of corporate culture. In Nvidia's case, that could have consequences.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/"
         }
       ]
     },
@@ -52,39 +52,39 @@
       "name": "金融新闻",
       "items": [
         {
-          "date": "2026-11-28",
-          "title": "推动温室气体回收再利用 “河南方案”登上国际舞台",
-          "summary": "中新网郑州11月28日电 (记者 韩章云)“这台大型气务工作站承载的就是不久前我们在《联合国气候变化框架公约》第三十一次缔约方大会(COP31)上分享的核心技术——六氟化硫现场回收净化。”11月27日，在郑州市高新区一处厂区，日立信股份科学技术研究院副院长孙明向记者介绍一台露天停放的气务作业领域的“航空母舰”。",
+          "date": "2026-11-29",
+          "title": "金观平：稳资本市场就是稳发展大局",
+          "summary": "首次作出“资本市场事关经济发展大局”的定位表述，首次在一个月内两次就资本市场作出专门部署，首次明确使用“国家队”……11月27日召开的国务院常务会议，在研究持续深化资本市场投融资综合改革工作时，出现多个历史首次，彰显了对资本市场的重视，对促进市场平稳健康发展的决心。会议释放的信号更是清晰明确：稳资本市场就是稳经济，就是",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739174.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739505.shtml"
         },
         {
-          "date": "2026-11-28",
-          "title": "黄金配置为何仍要看“周期”？",
-          "summary": "中新网上海11月28日电 (高志苗)当地时间11月27日，COMEX黄金期货涨2.44%，报3681.1美元/盎司；现货黄金涨2.45%，报3653.50美元/盎司。尽管短线出现反弹，2026年以来黄金市场仍经历剧烈调整，短期价格波动与长期配置逻辑之间的张力进一步凸显。",
+          "date": "2026-11-29",
+          "title": "前十个月物流需求向新 新动能支撑明显",
+          "summary": "央视新闻客户端消息(新闻联播)：中国物流与采购联合会今天(11月28日)发布的数据显示，今年1—10月，我国物流运行延续稳中有进、质效提升的发展态势，高端物流需求加快释放，新动能拉动作用进一步增强。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739170.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739499.shtml"
         },
         {
-          "date": "2026-11-28",
-          "title": "2026“创业之星”Next Star总决赛收官 国际项目占比超四成",
-          "summary": "中新网深圳11月28日电 (记者 索有为)2026“创业之星”Next Star百万奖金全球悬赏赛(深圳南山)颁奖典礼27日晚在深圳西丽湖畔举行，从全球2733个项目中突围的12个项目分获一、二、三等奖，斩获百万奖金。",
+          "date": "2026-11-29",
+          "title": "“双子星”联盟AE18航线首航厦门港",
+          "summary": "中新网厦门11月29日电 (吴冠标 胡嘉睿)丹麦籍“马士基埃迪尔内”轮28日靠泊厦门海沧嵩屿集装箱码头，标志着马士基航运与赫伯罗特航运合营的“双子星”联盟旗下AE18航线首航厦门港，厦门港远洋航线网络进一步完善。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739172.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739498.shtml"
         },
         {
-          "date": "2026-11-28",
-          "title": "理响津门 城暖万家｜一辆汽车背后的天津答卷",
-          "summary": "视频：理响津门 城暖万家｜一辆汽车背后的天津答卷来源：央视网",
+          "date": "2026-11-29",
+          "title": "A股利好来了：重要调整明起实施，近4000亿增量资金即将进场",
+          "summary": "11月22日，为加强融资融券逆周期调节，促进融资融券业务健康平稳发展，经中国证监会批准，沪深北交易所发布《关于调整融资保证金比例等相关安排的通知》，将融资保证金比例下限从100%降低至80%，此次调整将自2026年11月30日起实施。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739168.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739487.shtml"
         },
         {
-          "date": "2026-11-28",
-          "title": "社科大刘晓春：未成年用网精细化治理应分阶段实施，强化用户提示和引导",
-          "summary": "原标题：未成年人社交媒体保护精细化治理的实施路径",
+          "date": "2026-11-29",
+          "title": "海南自贸港封关近一年 整体运行平稳有序",
+          "summary": "中新网海口11月29日电 (记者 王子谦)28日举行的“高标准建设海南自由贸易港”(西安市)专场新闻发布会上，海南省委常委、宣传部部长，省委新闻发言人王斌说，自2025年12月18日海南自贸港封关以来，物畅其流、人享其行、流量集聚等成效初显，顺利实现整体运行平稳有序目标。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/11-28/10739142.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739479.shtml"
         }
       ]
     },
@@ -93,39 +93,39 @@
       "name": "中国新闻",
       "items": [
         {
-          "date": "2026-11-28",
-          "title": "菲律宾气象局：超强厄尔尼诺影响滞后 2027年初或达高峰",
-          "summary": "中新网马尼拉11月28日电 菲律宾大气地球物理天文局27日表示，超强厄尔尼诺现象的影响可能存在滞后，预计2027年2月至3月菲律宾大部分地区降雨量远低于正常水平，干旱及水资源短缺风险或进一步加剧。",
-          "source": "中国新闻网·国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739149.shtml"
-        },
-        {
-          "date": "2026-11-28",
-          "title": "歼-35A飞抵珠海 将首次真机进馆展出",
-          "summary": "今天(28日)上午，歼-35A飞抵珠海，它将在第十六届中国国际航空航天博览会上，首次以真机形式亮相1号馆，面向全球观众近距离静态展示。",
+          "date": "2026-11-29",
+          "title": "第21届世界非遗大会将于30日在福建厦门开幕",
+          "summary": "第21届世界非遗大会将于明日在福建厦门开幕",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/11-28/10739155.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739527.shtml"
         },
         {
-          "date": "2026-11-28",
-          "title": "日本发生野猪伤人事件致7伤 “野猪撞破玻璃闯入店内”",
-          "summary": "中新网11月28日电 据日本共同社报道，当地时间27日下午，日本静冈县发生一起野猪伤人事件，共造成7人受伤。",
-          "source": "中国新闻网·国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/11-28/10739154.shtml"
-        },
-        {
-          "date": "2026-11-28",
-          "title": "亚太数智赋能创新发展合作平台启动建设",
-          "summary": "11月28日，作为中国担任2026年亚太经合组织东道主的75项成果之一，亚太数智赋能创新发展合作平台在四川成都揭牌并启动建设。",
+          "date": "2026-11-29",
+          "title": "超强厄尔尼诺影响正加强 农业农村部等多部门部署应对",
+          "summary": "世界气象组织近期发布报告指出，厄尔尼诺事件自8月以来持续增强，预计将在12月达到有记录以来最强水平，影响将持续至2027年。据气象部门消息，已发展为有监测记录以来最强的厄尔尼诺事件，将对我国今冬明春气候产生明显影响。为应对未来在农业生产、气候变化等可能受到的影响，近期各部门出台针对性措施。",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/11-28/10739151.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739515.shtml"
         },
         {
-          "date": "2026-11-28",
-          "title": "神二十四成功发射、能源技术攻关突破 本周我国多领域捷报频传",
-          "summary": "本周",
+          "date": "2026-11-29",
+          "title": "福建漳州：转变作风 把全会精神落到民生一线 山东青岛：党建引领 服务企业更好发展",
+          "summary": "【学习贯彻五中全会精神在基层】福建漳州：转变作风 把全会精神落到民生一线 山东青岛：党建引领 服务企业更好发展",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/11-28/10739134.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739497.shtml"
+        },
+        {
+          "date": "2026-11-29",
+          "title": "巴基斯坦总理与巴航天员天地通话并问候中国航天员",
+          "summary": "新华社伊斯兰堡11月28日电(记者杨恺)据巴基斯坦国家电视台报道，巴总理夏巴兹28日与在中国空间站执行神舟二十四号载人飞行任务的巴基斯坦航天员穆罕默德·齐尚·阿里进行了天地通话，祝贺他成为第一位绕地球轨道飞行的巴基斯坦航天员，并请他向中国航天员同伴们转达诚挚问候。",
+          "source": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739494.shtml"
+        },
+        {
+          "date": "2026-11-29",
+          "title": "湾区立潮头 亚太共扬帆（观沧海）",
+          "summary": "世界的目光，聚焦粤港澳大湾区。",
+          "source": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739491.shtml"
         }
       ]
     },
@@ -135,38 +135,38 @@
       "items": [
         {
           "date": "2026-11-28",
-          "title": "Nigeria's 'ultimate hard man' who become an online meme",
-          "summary": "Before becoming a household name in the Nigerian film industry, Edochie built a career in broadcasting.",
+          "title": "Argentina's bid to stop Falklands oil drilling rejected",
+          "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
         },
         {
           "date": "2026-11-28",
-          "title": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
-          "summary": "The Canadian man, who pleaded guilty to 14 counts of aiding and abetting suicide earlier this year, said he was remorseful for his actions.",
+          "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+          "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
         },
         {
           "date": "2026-11-28",
-          "title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
-          "summary": "A new Bollywood flim spotlights the remarkable life of dancer and singer Vithabhai Narayangaonkar.",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "date": "2026-11-28",
-          "title": "A clinic is reassessing people with ADHD and autism diagnoses - but critics fear it could deepen stigma",
+          "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
           "summary": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-11-27",
-          "title": "Behind China's spectacular rise, voices who defied it say they are being drowned out",
-          "summary": "China's immense clout now also has the flex of soft power. Critics and dissidents say their voices are being drowned out.",
+          "date": "2026-11-28",
+          "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+          "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cme3d4y094x7o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-11-28",
+          "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+          "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -176,38 +176,38 @@
       "items": [
         {
           "date": "GitHub Trending",
-          "title": "Marvisak/VIctory（⭐ 13855）",
+          "title": "Marvisak/VIctory（⭐ 14181）",
           "summary": "An attempt at running GTA VI on PC",
           "source": "GitHub",
           "url": "https://github.com/Marvisak/VIctory"
         },
         {
           "date": "GitHub Trending",
-          "title": "trustno1-coder/VIctory-NVIDIA（⭐ 3873）",
+          "title": "trustno1-coder/VIctory-NVIDIA（⭐ 7181）",
           "summary": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
           "source": "GitHub",
           "url": "https://github.com/trustno1-coder/VIctory-NVIDIA"
         },
         {
           "date": "GitHub Trending",
-          "title": "fxceless/victory-fork（⭐ 3364）",
+          "title": "fxceless/victory-fork（⭐ 3386）",
           "summary": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
           "source": "GitHub",
           "url": "https://github.com/fxceless/victory-fork"
         },
         {
           "date": "GitHub Trending",
-          "title": "ProjectLeonida/mandy（⭐ 2968）",
+          "title": "ProjectLeonida/mandy（⭐ 3297）",
           "summary": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
           "source": "GitHub",
           "url": "https://github.com/ProjectLeonida/mandy"
         },
         {
           "date": "GitHub Trending",
-          "title": "nexu-io/opengame（⭐ 2390）",
-          "summary": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
+          "title": "alesha-pro/llm.asm（⭐ 3064）",
+          "summary": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
           "source": "GitHub",
-          "url": "https://github.com/nexu-io/opengame"
+          "url": "https://github.com/alesha-pro/llm.asm"
         }
       ]
     }
@@ -222,10 +222,10 @@
     },
     {
       "channel": "文昭思绪飞扬",
-      "desc": "一種人類尚未創造出來的生命，竟然讓38位頂尖科學家聯名示警，要求阻止它的誕生！它就是「鏡像生命」。更令人意外的是，發出警告的人當中，竟然包括曾經夢想創造鏡像生命",
-      "video": "「鏡像生命」一旦問世，會發生什麼？38位頂尖科學家為何聯名阻止？【文昭思緒飛揚595】",
-      "date": "2026-11-27",
-      "url": "https://www.youtube.com/watch?v=INwm5pYk5aU"
+      "desc": "立即點擊 https://surfshark.com/wenzhao 或用優惠碼 WENZHAO 以獲得額外 4 個月 Surfshark 服務  范冰冰、趙薇",
+      "video": "范冰冰、趙薇、鄭爽同年再露面！三位頂流「降維求生」：誰已翻身，誰還在深淵【文昭思緒飛揚596】",
+      "date": "2026-11-29",
+      "url": "https://www.youtube.com/watch?v=-G0Kkz8KzLw"
     },
     {
       "channel": "夸克说",
@@ -251,9 +251,9 @@
     {
       "channel": "李厂长来了",
       "desc": "📩 免费订阅《李厂长AI周报》：https://join.lichangzhang.ai/ 每周帮你筛掉AI噪音，只留下真正值得关注的新闻、工具和工作流，几分",
-      "video": "全新 Claude 2.0: 你需要了解的10個新功能！Claude Code不再只是寫代碼！",
-      "date": "2026-11-21",
-      "url": "https://www.youtube.com/watch?v=3GBv0OftNrk"
+      "video": "黃仁勳回歸，用 AI 的人要看懂這 4 件事！",
+      "date": "2026-11-29",
+      "url": "https://www.youtube.com/watch?v=s6ipyvV2kNE"
     }
   ]
 }
