@@ -1,15 +1,36 @@
 {
-  "issueDate": "2026-11-29",
-  "generatedAt": "2026-11-29T03:24:00.344Z",
+  "issueDate": "2026-11-30",
+  "generatedAt": "2026-11-30T03:51:47.625Z",
   "focus": {
     "title": "今日要览：4 个类目共 20 条更新",
-    "body": "【AI 最新信息】Anthropic denies that Claude is ‘trained to sabotage work’\n【金融新闻】金观平：稳资本市场就是稳发展大局\n【中国新闻】第21届世界非遗大会将于30日在福建厦门开幕\n【世界新闻】Argentina's bid to stop Falklands oil drilling rejected"
+    "body": "【AI 最新信息】From smart contact lenses to smart bandages, tech is getting closer to the human body\n【金融新闻】金融滴灌算力 “中国芯”：宁波银行贴息贷款护航国产芯片企业攻坚创新\n【中国新闻】外媒：巴基斯坦西南部矿工车辆遇袭 11人死亡\n【世界新闻】Kim Jong Un to visit China, says state media"
   },
   "categories": [
     {
       "id": "ai",
       "name": "AI 最新信息",
       "items": [
+        {
+          "date": "2026-11-29",
+          "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+          "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+        },
+        {
+          "date": "2026-11-29",
+          "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+          "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+        },
+        {
+          "date": "2026-11-29",
+          "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+          "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+        },
         {
           "date": "2026-11-28",
           "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -23,27 +44,6 @@
           "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
-        },
-        {
-          "date": "2026-11-28",
-          "title": "Sakana AI&#8217;s CEO says its homegrown models are about more than Japan&#8217;s national security",
-          "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
-        },
-        {
-          "date": "2026-11-26",
-          "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-          "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips o",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
-        },
-        {
-          "date": "2026-11-26",
-          "title": "Grand Theft Auto VI proves why efficiency isn&#8217;t a virtue",
-          "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/"
         }
       ]
     },
@@ -52,39 +52,39 @@
       "name": "金融新闻",
       "items": [
         {
-          "date": "2026-11-29",
-          "title": "金观平：稳资本市场就是稳发展大局",
-          "summary": "首次作出“资本市场事关经济发展大局”的定位表述，首次在一个月内两次就资本市场作出专门部署，首次明确使用“国家队”……11月27日召开的国务院常务会议，在研究持续深化资本市场投融资综合改革工作时，出现多个历史首次，彰显了对资本市场的重视，对促进市场平稳健康发展的决心。会议释放的信号更是清晰明确：稳资本市场就是稳经济，就是",
+          "date": "2026-11-30",
+          "title": "金融滴灌算力 “中国芯”：宁波银行贴息贷款护航国产芯片企业攻坚创新",
+          "summary": "在深圳这片科创热土上，众多深耕硬科技赛道的企业，正以自主研发与持续创新，成为新质生产力版图中不可或缺的力量。BY科技股份有限公司(以下简称“BY科技”)便是国产算力芯片硬科技企业中的代表。该企业产品广泛应用于 AI智算、云计算等前沿领域，下游服务腾讯、中国移动等头部云厂商与运营商，研发投入强度高，流片、物料、人力等刚性",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739505.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739986.shtml"
         },
         {
-          "date": "2026-11-29",
-          "title": "前十个月物流需求向新 新动能支撑明显",
-          "summary": "央视新闻客户端消息(新闻联播)：中国物流与采购联合会今天(11月28日)发布的数据显示，今年1—10月，我国物流运行延续稳中有进、质效提升的发展态势，高端物流需求加快释放，新动能拉动作用进一步增强。",
+          "date": "2026-11-30",
+          "title": "各界人士在沪共探AI赋能新材料 助力产业链自主可控",
+          "summary": "中新网上海11月30日电 (记者 许婧)新材料是培育新质生产力、保障我国产业链供应链安全稳定的战略性基础性产业。由中国国际经济技术合作促进会主办的“智启新程·创领国兴”新质生产力·AI+新材料智能创新发展大会29日在上海召开，科研院所、行业协会、产业链企业、投资机构代表等齐聚现场，共探人工智能赋能新材料、培育新质生产力",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739499.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739979.shtml"
         },
         {
-          "date": "2026-11-29",
-          "title": "“双子星”联盟AE18航线首航厦门港",
-          "summary": "中新网厦门11月29日电 (吴冠标 胡嘉睿)丹麦籍“马士基埃迪尔内”轮28日靠泊厦门海沧嵩屿集装箱码头，标志着马士基航运与赫伯罗特航运合营的“双子星”联盟旗下AE18航线首航厦门港，厦门港远洋航线网络进一步完善。",
+          "date": "2026-11-30",
+          "title": "工信部：10月户均流量25.28GB创新高",
+          "summary": "中新网11月30日电 据“工信微报”微信公众号消息，工业和信息化部30日发布2026年前10个月通信业经济运行情况。前10个月，通信业运行基本平稳。电信业务总量稳步增长，移动互联网接入流量延续较快增势，5G、千兆、物联网等新型基础设施建设持续推进。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739498.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739971.shtml"
         },
         {
-          "date": "2026-11-29",
-          "title": "A股利好来了：重要调整明起实施，近4000亿增量资金即将进场",
-          "summary": "11月22日，为加强融资融券逆周期调节，促进融资融券业务健康平稳发展，经中国证监会批准，沪深北交易所发布《关于调整融资保证金比例等相关安排的通知》，将融资保证金比例下限从100%降低至80%，此次调整将自2026年11月30日起实施。",
+          "date": "2026-11-30",
+          "title": "银价回撤近七成，幅度近黄金两倍，为何超跌？",
+          "summary": "作者：齐琦",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739487.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739972.shtml"
         },
         {
-          "date": "2026-11-29",
-          "title": "海南自贸港封关近一年 整体运行平稳有序",
-          "summary": "中新网海口11月29日电 (记者 王子谦)28日举行的“高标准建设海南自由贸易港”(西安市)专场新闻发布会上，海南省委常委、宣传部部长，省委新闻发言人王斌说，自2025年12月18日海南自贸港封关以来，物畅其流、人享其行、流量集聚等成效初显，顺利实现整体运行平稳有序目标。",
+          "date": "2026-11-30",
+          "title": "交通运输部：1—10月新能源重卡市场渗透率达39.8%",
+          "summary": "中新网11月30日电 交通运输部综合规划司副司长刘东30日表示，今年1—10月，新能源重卡市场渗透率已达39.8%，其中10月单月的渗透率已达57%。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/11-29/10739479.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739962.shtml"
         }
       ]
     },
@@ -93,39 +93,39 @@
       "name": "中国新闻",
       "items": [
         {
-          "date": "2026-11-29",
-          "title": "第21届世界非遗大会将于30日在福建厦门开幕",
-          "summary": "第21届世界非遗大会将于明日在福建厦门开幕",
-          "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739527.shtml"
+          "date": "2026-11-30",
+          "title": "外媒：巴基斯坦西南部矿工车辆遇袭 11人死亡",
+          "summary": "中新网11月30日电 据路透社报道，巴基斯坦警方29日表示，两辆载有煤矿工人的小型卡车当天在该国西南部俾路支省遭不明身份的武装人员伏击，造成11名矿工死亡。",
+          "source": "中国新闻网·国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739994.shtml"
         },
         {
-          "date": "2026-11-29",
-          "title": "超强厄尔尼诺影响正加强 农业农村部等多部门部署应对",
-          "summary": "世界气象组织近期发布报告指出，厄尔尼诺事件自8月以来持续增强，预计将在12月达到有记录以来最强水平，影响将持续至2027年。据气象部门消息，已发展为有监测记录以来最强的厄尔尼诺事件，将对我国今冬明春气候产生明显影响。为应对未来在农业生产、气候变化等可能受到的影响，近期各部门出台针对性措施。",
-          "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739515.shtml"
+          "date": "2026-11-30",
+          "title": "美国阿拉斯加附近海域发生7.4级地震",
+          "summary": "新华社快讯：据美国地质调查局地震信息网当地时间29日消息，阿拉斯加拉特群岛附近海域发生7.4级地震。",
+          "source": "中国新闻网·国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739985.shtml"
         },
         {
-          "date": "2026-11-29",
-          "title": "福建漳州：转变作风 把全会精神落到民生一线 山东青岛：党建引领 服务企业更好发展",
-          "summary": "【学习贯彻五中全会精神在基层】福建漳州：转变作风 把全会精神落到民生一线 山东青岛：党建引领 服务企业更好发展",
+          "date": "2026-11-30",
+          "title": "孙志洋任武汉市委书记，此前任广州市长（附简历）",
+          "summary": "据湖北日报消息，近日，中央批准：孙志洋同志任湖北省委委员、常委和武汉市委书记。盛阅春同志武汉市委换届时超过提名年龄界限，不再担任武汉市委书记职务。",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739497.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739983.shtml"
         },
         {
-          "date": "2026-11-29",
-          "title": "巴基斯坦总理与巴航天员天地通话并问候中国航天员",
-          "summary": "新华社伊斯兰堡11月28日电(记者杨恺)据巴基斯坦国家电视台报道，巴总理夏巴兹28日与在中国空间站执行神舟二十四号载人飞行任务的巴基斯坦航天员穆罕默德·齐尚·阿里进行了天地通话，祝贺他成为第一位绕地球轨道飞行的巴基斯坦航天员，并请他向中国航天员同伴们转达诚挚问候。",
-          "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739494.shtml"
+          "date": "2026-11-30",
+          "title": "突发：拉特群岛附近发生7.2级左右地震",
+          "summary": "中新网11月30日电 据中国地震台网自动测定，11月30日11时7分在拉特群岛附近(北纬51.69度，东经176.73度)发生7.2级左右地震，最终结果以正式速报为准。",
+          "source": "中国新闻网·国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739982.shtml"
         },
         {
-          "date": "2026-11-29",
-          "title": "湾区立潮头 亚太共扬帆（观沧海）",
-          "summary": "世界的目光，聚焦粤港澳大湾区。",
+          "date": "2026-11-30",
+          "title": "第二届新时代党的基层组织建设研讨会在京举办",
+          "summary": "中新网北京11月30日电 中国人民大学近日在北京举办第二届新时代党的基层组织建设研讨会。会议以“学习贯彻党的二十届五中全会精神，创新推进新形势下基层党组织建设”为主题，来自高校、党校系统的专家学者和各领域党组织代表、校内外师生代表七十余人参会。",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/11-29/10739491.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739968.shtml"
         }
       ]
     },
@@ -134,39 +134,39 @@
       "name": "世界新闻",
       "items": [
         {
-          "date": "2026-11-28",
-          "title": "Argentina's bid to stop Falklands oil drilling rejected",
-          "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
+          "date": "2026-11-30",
+          "title": "Kim Jong Un to visit China, says state media",
+          "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-11-28",
-          "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-          "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+          "date": "2026-11-30",
+          "title": "Watch: Questions remain as People's Party claims victory in Spain's election",
+          "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-11-28",
-          "title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
-          "summary": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them.",
+          "date": "2026-11-30",
+          "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
+          "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-11-28",
-          "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-          "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
+          "date": "2026-11-30",
+          "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
+          "summary": "Young West African migrants are taking a deadly gamble on the Atlantic crossing which can take up to two weeks.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-11-28",
-          "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-          "summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
+          "date": "2026-11-29",
+          "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
+          "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -176,38 +176,38 @@
       "items": [
         {
           "date": "GitHub Trending",
-          "title": "Marvisak/VIctory（⭐ 14181）",
-          "summary": "An attempt at running GTA VI on PC",
-          "source": "GitHub",
-          "url": "https://github.com/Marvisak/VIctory"
-        },
-        {
-          "date": "GitHub Trending",
-          "title": "trustno1-coder/VIctory-NVIDIA（⭐ 7181）",
+          "title": "trustno1-coder/VIctory-NVIDIA（⭐ 9637）",
           "summary": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
           "source": "GitHub",
           "url": "https://github.com/trustno1-coder/VIctory-NVIDIA"
         },
         {
           "date": "GitHub Trending",
-          "title": "fxceless/victory-fork（⭐ 3386）",
-          "summary": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
-          "source": "GitHub",
-          "url": "https://github.com/fxceless/victory-fork"
-        },
-        {
-          "date": "GitHub Trending",
-          "title": "ProjectLeonida/mandy（⭐ 3297）",
-          "summary": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
-          "source": "GitHub",
-          "url": "https://github.com/ProjectLeonida/mandy"
-        },
-        {
-          "date": "GitHub Trending",
-          "title": "alesha-pro/llm.asm（⭐ 3064）",
+          "title": "alesha-pro/llm.asm（⭐ 3781）",
           "summary": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
           "source": "GitHub",
           "url": "https://github.com/alesha-pro/llm.asm"
+        },
+        {
+          "date": "GitHub Trending",
+          "title": "nexu-io/opengame（⭐ 3714）",
+          "summary": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
+          "source": "GitHub",
+          "url": "https://github.com/nexu-io/opengame"
+        },
+        {
+          "date": "GitHub Trending",
+          "title": "Reukix/Reloc（⭐ 3508）",
+          "summary": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+          "source": "GitHub",
+          "url": "https://github.com/Reukix/Reloc"
+        },
+        {
+          "date": "GitHub Trending",
+          "title": "fxceless/victory-fork（⭐ 3397）",
+          "summary": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
+          "source": "GitHub",
+          "url": "https://github.com/fxceless/victory-fork"
         }
       ]
     }
@@ -229,17 +229,17 @@
     },
     {
       "channel": "夸克说",
-      "desc": "陈吉宁落马后，围绕习近平接班人、习家军和清华帮的猜测接连出现。一个被重用的人，为什么也会突然出局？同乡、同学和旧部，究竟算不算可靠的政治盟友？这期从几位高官的遭",
-      "video": "陈吉宁落马：他真是习近平的「自己人」吗？习近平到底想不想要接班人？夸克说|誇克说",
-      "date": "2026-11-27",
-      "url": "https://www.youtube.com/watch?v=XHfhJ5Efw7k"
+      "desc": "BBC深圳报道为什么引来官媒围攻？一边是机器人、无人机送餐和无人驾驶，另一边是送外卖的大姐与找不到全职工作的打工人。究竟是报道用了“阴间滤镜”，还是某些现实不该",
+      "video": "BBC报道深圳惹怒官媒：拍到穷人，就是抹黑中国？夸克说|誇克说",
+      "date": "2026-11-29",
+      "url": "https://www.youtube.com/watch?v=lvSfLV7ikd0"
     },
     {
       "channel": "May Fit",
-      "desc": "",
-      "video": "《銷魂雞肉飯食譜～天天想念的好味道😻Heavenly chicken rice》",
-      "date": "2026-10-21",
-      "url": "https://www.youtube.com/watch?v=ujsqfN36hF8"
+      "desc": "25 分鐘｜兩個啞鈴全身練 💪  只需要一對啞鈴就能練全身！ 🔹 初學者：2–4 公斤 🔹 進階者：4–6 公斤  暖身完後，從下半身臀腿開始，一路練到背",
+      "video": "不去健身房必做🔥25分鐘一對啞鈴全身練｜臀腿、背胸肩、核心挑戰  25min at-home dumbbell total body workout",
+      "date": "2026-11-29",
+      "url": "https://www.youtube.com/watch?v=XsmxS1WDeVM"
     },
     {
       "channel": "盈夏AI轻创业",
