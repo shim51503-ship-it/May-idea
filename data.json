@@ -1,9 +1,9 @@
 {
-  "issueDate": "2026-11-30",
-  "generatedAt": "2026-11-30T03:51:47.625Z",
+  "issueDate": "2026-12-01",
+  "generatedAt": "2026-12-01T11:22:45.176Z",
   "focus": {
     "title": "今日要览：4 个类目共 20 条更新",
-    "body": "【AI 最新信息】From smart contact lenses to smart bandages, tech is getting closer to the human body\n【金融新闻】金融滴灌算力 “中国芯”：宁波银行贴息贷款护航国产芯片企业攻坚创新\n【中国新闻】外媒：巴基斯坦西南部矿工车辆遇袭 11人死亡\n【世界新闻】Kim Jong Un to visit China, says state media"
+    "body": "【AI 最新信息】India leads Soket&#8217;s $27M round after VCs balked at its AI model ambitions\n【金融新闻】今年11月北京二手房网签量环比增长超14%\n【中国新闻】德中分子医学与分子药学学会举办2026年第二期德中学术交流会\n【世界新闻】Los Angeles braces for 'life-threatening' storms and flash floods"
   },
   "categories": [
     {
@@ -11,39 +11,39 @@
       "name": "AI 最新信息",
       "items": [
         {
-          "date": "2026-11-29",
-          "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-          "summary": "Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.",
+          "date": "2026-12-01",
+          "title": "India leads Soket&#8217;s $27M round after VCs balked at its AI model ambitions",
+          "summary": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/"
+          "url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
         },
         {
-          "date": "2026-11-29",
-          "title": "Whatever you do with AI, don’t use it to secretly record your dates",
-          "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+          "date": "2026-12-01",
+          "title": "AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst",
+          "summary": "Aries, which buys established software companies and overhauls them with AI, plans to use the fresh capital to pursue much larger deals.",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/"
+          "url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
         },
         {
-          "date": "2026-11-29",
-          "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
-          "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+          "date": "2026-11-30",
+          "title": "OpenAI echoes Anthropic&#8217;s call to pace AI, minus the details",
+          "summary": "A few hours after Anthropic's Dario Amodei proposed laws to pace AI, OpenAI's Sam Altman and Greg Brockman called for limits on superintelligence but offered no",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+          "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/"
         },
         {
-          "date": "2026-11-28",
-          "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-          "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+          "date": "2026-11-30",
+          "title": "OpenAI&#8217;s latest model cracked a historical mystery. That&#8217;s a warning for the future.",
+          "summary": "OpenAI's latest model found the obscure French nobleman behind an anonymous 1808 sketchbook.",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+          "url": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/"
         },
         {
-          "date": "2026-11-28",
-          "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-          "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+          "date": "2026-11-30",
+          "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+          "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+          "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
         }
       ]
     },
@@ -52,39 +52,39 @@
       "name": "金融新闻",
       "items": [
         {
-          "date": "2026-11-30",
-          "title": "金融滴灌算力 “中国芯”：宁波银行贴息贷款护航国产芯片企业攻坚创新",
-          "summary": "在深圳这片科创热土上，众多深耕硬科技赛道的企业，正以自主研发与持续创新，成为新质生产力版图中不可或缺的力量。BY科技股份有限公司(以下简称“BY科技”)便是国产算力芯片硬科技企业中的代表。该企业产品广泛应用于 AI智算、云计算等前沿领域，下游服务腾讯、中国移动等头部云厂商与运营商，研发投入强度高，流片、物料、人力等刚性",
+          "date": "2026-12-01",
+          "title": "今年11月北京二手房网签量环比增长超14%",
+          "summary": "中新社北京12月1日电 (记者 陈杭)记者12月1日从北京市住房和城乡建设委员会获悉，今年11月，北京二手住宅网签量达1.48万套，同比增长3.9%，环比增长14.4%。1月至11月，北京二手住宅网签量达16.32万套。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739986.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740788.shtml"
         },
         {
-          "date": "2026-11-30",
-          "title": "各界人士在沪共探AI赋能新材料 助力产业链自主可控",
-          "summary": "中新网上海11月30日电 (记者 许婧)新材料是培育新质生产力、保障我国产业链供应链安全稳定的战略性基础性产业。由中国国际经济技术合作促进会主办的“智启新程·创领国兴”新质生产力·AI+新材料智能创新发展大会29日在上海召开，科研院所、行业协会、产业链企业、投资机构代表等齐聚现场，共探人工智能赋能新材料、培育新质生产力",
+          "date": "2026-12-01",
+          "title": "渣打助力发行单笔规模最大的上海自贸区离岸债券",
+          "summary": "中新社上海12月1日电 (记者 姜煜)渣打集团12月1日透露，该集团11月30日支持先正达集团(香港)控股有限公司发行了全市场迄今为止单笔规模最大的上海自贸区离岸债券(下称“自贸离岸债”)。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739979.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740779.shtml"
         },
         {
-          "date": "2026-11-30",
-          "title": "工信部：10月户均流量25.28GB创新高",
-          "summary": "中新网11月30日电 据“工信微报”微信公众号消息，工业和信息化部30日发布2026年前10个月通信业经济运行情况。前10个月，通信业运行基本平稳。电信业务总量稳步增长，移动互联网接入流量延续较快增势，5G、千兆、物联网等新型基础设施建设持续推进。",
+          "date": "2026-12-01",
+          "title": "黑河自贸片区前11个月对俄跨境电商过境包裹突破1.2亿件",
+          "summary": "中新网黑河12月1日电 (孟莉莉)黑龙江自由贸易试验区黑河片区(以下简称“黑河自贸片区”)于12月1日对外发布，2026年1至11月，黑河自贸片区对俄跨境电商过境包裹突破1.2亿件，同比增长76%。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739971.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740771.shtml"
         },
         {
-          "date": "2026-11-30",
-          "title": "银价回撤近七成，幅度近黄金两倍，为何超跌？",
-          "summary": "作者：齐琦",
+          "date": "2026-12-01",
+          "title": "深圳前10月实际使用外资九成来自APEC成员经济体",
+          "summary": "中新社深圳12月1日电 (记者 索有为)记者12月1日从深圳市政府新闻办举行的2026深圳全球招商大会新闻发布会上获悉，深圳前10月实际使用外资超480亿元(人民币，下同)，其中九成来自APEC(亚太经合组织)成员经济体。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739972.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740812.shtml"
         },
         {
-          "date": "2026-11-30",
-          "title": "交通运输部：1—10月新能源重卡市场渗透率达39.8%",
-          "summary": "中新网11月30日电 交通运输部综合规划司副司长刘东30日表示，今年1—10月，新能源重卡市场渗透率已达39.8%，其中10月单月的渗透率已达57%。",
+          "date": "2026-12-01",
+          "title": "宁夏多举措提升粮食产能 筑牢塞上粮仓安全屏障",
+          "summary": "中新网银川12月1日电 (李佩珊 李琪梁)记者1日从宁夏农业农村厅获悉，宁夏抢抓国家新一轮千亿斤粮食产能提升行动机遇，扛牢粮食安全政治责任，以稳面积、提单产、夯基础、防灾害为抓手，持续提升粮食综合生产能力与质量效益，全方位夯实粮食安全根基。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/11-30/10739962.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-01/10740822.shtml"
         }
       ]
     },
@@ -93,39 +93,39 @@
       "name": "中国新闻",
       "items": [
         {
-          "date": "2026-11-30",
-          "title": "外媒：巴基斯坦西南部矿工车辆遇袭 11人死亡",
-          "summary": "中新网11月30日电 据路透社报道，巴基斯坦警方29日表示，两辆载有煤矿工人的小型卡车当天在该国西南部俾路支省遭不明身份的武装人员伏击，造成11名矿工死亡。",
+          "date": "2026-12-01",
+          "title": "德中分子医学与分子药学学会举办2026年第二期德中学术交流会",
+          "summary": "中新网柏林12月1日电 德中分子医学与分子药学学会(DCMP)2026年第二期德中学术交流会近日在柏林举办。会议采用线上线下相结合模式，汇聚海内外科研学者与产业投资人士，围绕 DDX6及 RNA调控分子机制、生物医药产业发展开展研讨，搭建基础科研与产业转化互通的中德学术交流平台。",
           "source": "中国新闻网·国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739994.shtml"
+          "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740781.shtml"
         },
         {
-          "date": "2026-11-30",
-          "title": "美国阿拉斯加附近海域发生7.4级地震",
-          "summary": "新华社快讯：据美国地质调查局地震信息网当地时间29日消息，阿拉斯加拉特群岛附近海域发生7.4级地震。",
+          "date": "2026-12-01",
+          "title": "印尼前10个月接待外国游客逾1333万人次 创2020年以来同期新高",
+          "summary": "中新社雅加达12月1日电 (记者 李志全)印度尼西亚中央统计局12月1日公布的数据显示，2026年1月至10月，印尼累计接待外国游客1333.24万人次，同比增长4.31%，为2020年以来同期最高水平。",
           "source": "中国新闻网·国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739985.shtml"
+          "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740789.shtml"
         },
         {
-          "date": "2026-11-30",
-          "title": "孙志洋任武汉市委书记，此前任广州市长（附简历）",
-          "summary": "据湖北日报消息，近日，中央批准：孙志洋同志任湖北省委委员、常委和武汉市委书记。盛阅春同志武汉市委换届时超过提名年龄界限，不再担任武汉市委书记职务。",
+          "date": "2026-12-01",
+          "title": "尼泊尔推出25项措施提振经济",
+          "summary": "中新社加德满都12月1日电 (记者 崔楠)尼泊尔财政部11月30日公布25项经济改革与复苏措施，涉及降低居民用电税负、支持购房和企业融资、援助受灾地区及吸引投资等。",
+          "source": "中国新闻网·国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740777.shtml"
+        },
+        {
+          "date": "2026-12-01",
+          "title": "马克龙呼吁特朗普不要干预法国总统选举",
+          "summary": "中新社巴黎12月1日电 法国总统马克龙11月30日呼吁美国总统特朗普不要干预法国总统选举。",
+          "source": "中国新闻网·国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-01/10740757.shtml"
+        },
+        {
+          "date": "2026-12-01",
+          "title": "四川省政府原副省长、省公安厅原厅长叶寒冰一审被判死缓",
+          "summary": "中新社北京12月1日电 (记者 张素)记者从中国最高人民法院获悉，12月1日，重庆市第五中级人民法院一审公开宣判四川省政府原党组成员、副省长，省公安厅原党委书记、厅长叶寒冰受贿案。",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739983.shtml"
-        },
-        {
-          "date": "2026-11-30",
-          "title": "突发：拉特群岛附近发生7.2级左右地震",
-          "summary": "中新网11月30日电 据中国地震台网自动测定，11月30日11时7分在拉特群岛附近(北纬51.69度，东经176.73度)发生7.2级左右地震，最终结果以正式速报为准。",
-          "source": "中国新闻网·国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/11-30/10739982.shtml"
-        },
-        {
-          "date": "2026-11-30",
-          "title": "第二届新时代党的基层组织建设研讨会在京举办",
-          "summary": "中新网北京11月30日电 中国人民大学近日在北京举办第二届新时代党的基层组织建设研讨会。会议以“学习贯彻党的二十届五中全会精神，创新推进新形势下基层党组织建设”为主题，来自高校、党校系统的专家学者和各领域党组织代表、校内外师生代表七十余人参会。",
-          "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/11-30/10739968.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-01/10740815.shtml"
         }
       ]
     },
@@ -134,39 +134,39 @@
       "name": "世界新闻",
       "items": [
         {
-          "date": "2026-11-30",
-          "title": "Kim Jong Un to visit China, says state media",
-          "summary": "This trip would mark Kim's second meeting with Xi this year, following Xi's visit to Pyongyang in June.",
+          "date": "2026-12-01",
+          "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
+          "summary": "Los Angeles is bracing for a powerful winter storm just days after California was rocked by a powerful earthquake and record-high tidal waves.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-12-01",
+          "title": "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
+          "summary": "This marks Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-11-30",
-          "title": "Watch: Questions remain as People's Party claims victory in Spain's election",
-          "summary": "Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.",
+          "date": "2026-12-01",
+          "title": "U2 say death of ex-manager Paul McGuinness is 'incalculable loss'",
+          "summary": "The 75-year-old, who managed the band for 35 years, died in London on Monday.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/c65y190jx9gqo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cjn50165p149o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-11-30",
-          "title": "What you need to know about Rodrigo Duterte’s historic ICC trial",
-          "summary": "The BBC's Jonathan Head explains why the former Philippine president is on trial for alleged crimes against humanity before the International Criminal Court.",
+          "date": "2026-12-01",
+          "title": "How Nvidia became a money-making machine worth trillions",
+          "summary": "In just a few years, the chipmaker has grown to become one of the world's most important technology companies. The BBC breaks down its spectacular rise.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/ckz74pv3q38no?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-11-30",
-          "title": "'I'm not going back - I nearly lost my life': Survivors tell of deadly Canary Islands crossings",
-          "summary": "Young West African migrants are taking a deadly gamble on the Atlantic crossing which can take up to two weeks.",
+          "date": "2026-12-01",
+          "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
+          "summary": "Nidal Hasan was scheduled to be executed Thursday for the 2009 attack in which he killed 13 unarmed soldiers.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm792ldwj01do?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "date": "2026-11-29",
-          "title": "North Korean barbecue boom points to cash influx from war and cyber-crime",
-          "summary": "A string of expensive new barbecue restaurants is seen as a sign of a burgeoning consumption class.",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c64gn0lkvzq9o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -176,38 +176,38 @@
       "items": [
         {
           "date": "GitHub Trending",
-          "title": "trustno1-coder/VIctory-NVIDIA（⭐ 9637）",
+          "title": "trustno1-coder/VIctory-NVIDIA（⭐ 11189）",
           "summary": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
           "source": "GitHub",
           "url": "https://github.com/trustno1-coder/VIctory-NVIDIA"
         },
         {
           "date": "GitHub Trending",
-          "title": "alesha-pro/llm.asm（⭐ 3781）",
+          "title": "alesha-pro/llm.asm（⭐ 4407）",
           "summary": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
           "source": "GitHub",
           "url": "https://github.com/alesha-pro/llm.asm"
         },
         {
           "date": "GitHub Trending",
-          "title": "nexu-io/opengame（⭐ 3714）",
-          "summary": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
-          "source": "GitHub",
-          "url": "https://github.com/nexu-io/opengame"
-        },
-        {
-          "date": "GitHub Trending",
-          "title": "Reukix/Reloc（⭐ 3508）",
+          "title": "Reukix/Reloc（⭐ 4366）",
           "summary": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
           "source": "GitHub",
           "url": "https://github.com/Reukix/Reloc"
         },
         {
           "date": "GitHub Trending",
-          "title": "fxceless/victory-fork（⭐ 3397）",
-          "summary": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
+          "title": "nexu-io/opengame（⭐ 4364）",
+          "summary": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
           "source": "GitHub",
-          "url": "https://github.com/fxceless/victory-fork"
+          "url": "https://github.com/nexu-io/opengame"
+        },
+        {
+          "date": "GitHub Trending",
+          "title": "gary23w/f-ck_data_brokers（⭐ 3428）",
+          "summary": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+          "source": "GitHub",
+          "url": "https://github.com/gary23w/f-ck_data_brokers"
         }
       ]
     }
@@ -243,10 +243,10 @@
     },
     {
       "channel": "盈夏AI轻创业",
-      "desc": "🔥 Black Friday Sale！Higgsfield 黑五限时优惠，AI视频和图片套餐最高65% OFF！ 👉 https://higgsfield",
-      "video": "我让2个AI替我做短剧，一集就赚$1万？！太离谱了... Higgsfield + Claude 全新赚钱模式 AI赚钱 AI副业 AI创业 AI视频 AI短剧 AI自动化工作流",
-      "date": "2026-11-23",
-      "url": "https://www.youtube.com/watch?v=jiFZsG6XfpA"
+      "desc": "🔗 OiiOii 官方体验链接： https://oiioii.ai/?via=Zvwpmls5Ho_WHiEE   哈喽大家好，我是盈夏，专注研究如何用最新",
+      "video": "AI漫剧最新赚钱流程！一人批量出短剧 OiiOii AI视频 AI短剧 AI赚钱 AI副业 AI创业 Seedance 2.5 赚钱 创业 副业 一人公司",
+      "date": "2026-11-30",
+      "url": "https://www.youtube.com/watch?v=9zp2Yu5Kh-g"
     },
     {
       "channel": "李厂长来了",
