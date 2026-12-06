@@ -1,15 +1,36 @@
 {
-  "issueDate": "2026-12-05",
-  "generatedAt": "2026-12-05T03:59:15.256Z",
+  "issueDate": "2026-12-06",
+  "generatedAt": "2026-12-06T03:37:31.422Z",
   "focus": {
     "title": "今日要览：4 个类目共 20 条更新",
-    "body": "【AI 最新信息】In new SEC filing, Nvidia faults its own bosses as Huang probe continues\n【金融新闻】11月中国大宗商品价格指数同比上涨15.5%\n【中国新闻】云南县乡两级人大换届选举集中启动 3700余万选民参与\n【世界新闻】Ex-Trump adviser John Bolton jailed for mishandling classified material"
+    "body": "【AI 最新信息】OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’\n【金融新闻】二手平台卖闲置要交税？官方给说法了！\n【中国新闻】学习手记｜维护宪法权威弘扬宪法精神\n【世界新闻】Three foreigners among eight killed in militant attack on Pakistan mine"
   },
   "categories": [
     {
       "id": "ai",
       "name": "AI 最新信息",
       "items": [
+        {
+          "date": "2026-12-05",
+          "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+          "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
+        },
+        {
+          "date": "2026-12-05",
+          "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+          "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+        },
+        {
+          "date": "2026-12-05",
+          "title": "Jensen Huang does not recall",
+          "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+        },
         {
           "date": "2026-12-05",
           "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
@@ -23,27 +44,6 @@
           "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be impro",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
-        },
-        {
-          "date": "2026-12-04",
-          "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-          "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
-        },
-        {
-          "date": "2026-12-04",
-          "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-          "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
-        },
-        {
-          "date": "2026-12-04",
-          "title": "Jensen Huang&#8217;s testimony has made Nvidia&#8217;s mess a lot bigger",
-          "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/"
         }
       ]
     },
@@ -52,39 +52,39 @@
       "name": "金融新闻",
       "items": [
         {
-          "date": "2026-12-05",
-          "title": "11月中国大宗商品价格指数同比上涨15.5%",
-          "summary": "中新社北京12月5日电 (记者 阮煜琳)中国物流与采购联合会5日发布的数据显示，11月份，中国大宗商品价格指数为131.9点，环比下降3.7%，同比上涨15.5%。",
+          "date": "2026-12-06",
+          "title": "二手平台卖闲置要交税？官方给说法了！",
+          "summary": "最近你有没有刷到这个聊天截图？闲鱼、转转这些二手平台的交易记录，都同步到个税App里了，卖个旧手机、旧包包，几百到上万的收入都要交税，不少人心里直打鼓：我就转手点家里闲置的旧东西，难不成还要掏一笔税钱？",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743212.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743624.shtml"
         },
         {
-          "date": "2026-12-05",
-          "title": "中国新型CR450动车组完成设计定型",
-          "summary": "视频：CR450动车组完成设计定型来源：中国新闻网",
+          "date": "2026-12-06",
+          "title": "以星航运美西电商快线ZX3首航厦门港",
+          "summary": "中新网厦门12月6日电 (吴冠标 卢颖臻)“以星梅丽娜”轮5日靠泊厦门港海天码头，预计于6日离泊，标志着由以星航运运营的美西电商快线ZX3首航厦门港。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743210.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743587.shtml"
         },
         {
-          "date": "2026-12-05",
-          "title": "甘肃亮出风光家底 明确延链强链",
-          "summary": "中新网兰州12月5日电 (刘薛梅)甘肃的家底厚，风能、太阳能技术可开发量分别达4.7亿千瓦、13.86亿千瓦，规模均居全国前列，“十五五”开局，大力发展新能源及新能源装备制造产业不仅是能源绿色转型的重要支撑，更是甘肃培育壮大新质生产力的主攻方向。",
+          "date": "2026-12-06",
+          "title": "我国海上风电装机容量突破5000万千瓦 占全球比重超过一半",
+          "summary": "中新网12月6日电 据国家能源局微信公众号消息，根据国家能源局统计数据，截至2026年10月底，我国海上风电累计装机容量达到5127万千瓦，新增装机容量和累计装机容量连续5年位居全球首位，累计装机已占全球比重超过一半。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743188.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743603.shtml"
         },
         {
-          "date": "2026-12-05",
-          "title": "数智赋能产教融合，启牛学堂携手河北金融学院共育金融人才",
-          "summary": "12月3日，河北金融学院、启牛学堂集团校企合作交流会暨校企合作签约仪式在河北保定举行。双方围绕深化产教融合和数智赋能、创新人才培养模式、拓展校企合作领域等方面进行深入交流，并签署校企合作备忘录，共同推动教育资源与产业资源优势互补，促进人才培养与行业需求有效衔接。",
+          "date": "2026-12-06",
+          "title": "贵阳车检集体涨价，是巧合还是串通垄断、操纵市场？",
+          "summary": "车辆年检是广大车主的刚性需求。按时给爱车做“体检”，图的是路上安心，也希望费用交得明白、检车少些折腾。近期，贵州贵阳不少车主反映，当地蓝牌小汽车的年检费用突然从200元左右集体涨到了400元以上，而且每逢周四、周五，多家检测站还出现了“限量检测”的情况。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743195.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743618.shtml"
         },
         {
-          "date": "2026-12-05",
-          "title": "机构调查：英国建筑业指数回落 住宅建造大幅走弱",
-          "summary": "中新网伦敦12月5日电 (记者 欧阳开宇)标普全球4日公布一项采购经理人指数(PMI)调查显示，11月英国建筑业PMI降至43.0，低于10月的43.6，为今年6月以来最低。",
+          "date": "2026-12-06",
+          "title": "海外短剧市场规模一年翻倍，但头部赚钱“更难了”？",
+          "summary": "作者：刘晓洁",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743177.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743599.shtml"
         }
       ]
     },
@@ -93,39 +93,39 @@
       "name": "中国新闻",
       "items": [
         {
-          "date": "2026-12-05",
-          "title": "云南县乡两级人大换届选举集中启动 3700余万选民参与",
-          "summary": "中新网昆明12月5日电 (罗婕)4日，记者从云南省县乡两级人大换届选举工作宣传报道通气会上获悉，该省换届选举集中于本月开展，3700余万选民参加，直接选举产生近10万名县乡两级人大代表。",
+          "date": "2026-12-06",
+          "title": "学习手记｜维护宪法权威弘扬宪法精神",
+          "summary": "12月4日是第十三个国家宪法日。连日来，各地干部群众通过多种形式在“宪法宣传周”活动中学习宪法知识、弘扬宪法精神、坚定宪法自信。",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743197.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743621.shtml"
         },
         {
-          "date": "2026-12-05",
-          "title": "大批“无人尖兵”即将登场！除了人形机器兵，本届航展无人装备看点拉满",
-          "summary": "距离第十六届中国航展开幕只有2天。人形机器兵、“飞鸿”97A、攻击-12……众多智能化的无人装备，成为本届航展最大看点之一。",
+          "date": "2026-12-06",
+          "title": "开局之年看规划落实进度条｜新质生产力加速发展",
+          "summary": "原标题：新质生产力加速发展(开局之年看规划落实进度条)",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743224.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743620.shtml"
         },
         {
-          "date": "2026-12-05",
-          "title": "日本民众发声反战反扩军 高市政府防卫费计划引争议",
-          "summary": "中新网12月5日电 综合日媒报道，随着高市政府日前推动强化防卫力量，防卫预算大幅增长及其资金来源引发日本政界和社会争议。",
+          "date": "2026-12-06",
+          "title": "从“算力网”到“裁判舞” 年度学科热词里的时代镜像",
+          "summary": "一张看不见的“网”，连接起分散各地的算力资源；一个源自安徽花鼓灯的舞蹈动作，因网友的模仿与演绎而广为人知。“算力网”与“闪身步”，两个看似毫不相干的词语，同时出现在2026年度学科研究前沿热点词名单中。",
+          "source": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743614.shtml"
+        },
+        {
+          "date": "2026-12-06",
+          "title": "美国费城发生枪击致10岁儿童身亡 疑似死者15岁哥哥开枪",
+          "summary": "中新网12月6日电 综合美媒报道，近日，美国多地发生枪击事件。美国宾夕法尼亚州警方称，当地时间5日上午费城东北部一处住宅区内发生枪击案，造成一名10岁儿童被枪杀。",
           "source": "中国新闻网·国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743213.shtml"
+          "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743607.shtml"
         },
         {
-          "date": "2026-12-05",
-          "title": "西藏拉萨举办志愿服务主题活动 志愿者服务群众3000余人次",
-          "summary": "中新网拉萨12月5日电 (记者 贡桑拉姆)在第13个国家宪法日、第41个国际志愿者日到来之际，“青春志愿耀雪域·携手共建新西藏”主题活动4日在拉萨师范学院举行。来自拉萨市直机关，西部计划志愿者代表，高校青年志愿者等齐聚校园，以法治宣传凝聚团结力量，以志愿服务助力基层治理。",
+          "date": "2026-12-06",
+          "title": "西工大牵头研制全无线脑机接口“霄遥” 随“小鼠航天员”开展在轨脑科学实验",
+          "summary": "中新网西安12月6日电 (记者 阿琳娜)记者5日从西北工业大学获悉，4只经该校三航脑科学与脑技术研究中心地面训练和科学选拔的“小鼠航天员”正在执行在轨脑科学实验任务，探索太空微重力环境对啮齿类哺乳动物的睡眠和情绪带来的影响，从而为人类未来长期驻留过程中的脑健康研究探路。",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-05/10743186.shtml"
-        },
-        {
-          "date": "2026-12-05",
-          "title": "美国前总统国家安全事务助理博尔顿获刑6个月 特朗普回应",
-          "summary": "中新网12月5日电 据美联社消息以及美国司法部当地时间12月4日发布的公告，曾在特朗普首个总统任期内担任总统国家安全事务助理的约翰·博尔顿因非法留存国防信息，被美国马里兰州联邦地区法院判处6个月监禁。",
-          "source": "中国新闻网·国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743209.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743601.shtml"
         }
       ]
     },
@@ -134,39 +134,39 @@
       "name": "世界新闻",
       "items": [
         {
-          "date": "2026-12-05",
-          "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-          "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
+          "date": "2026-12-06",
+          "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+          "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
         },
         {
           "date": "2026-12-05",
-          "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-          "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+          "title": "Watch: What we know about attack on Pakistan mine",
+          "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss"
         },
         {
           "date": "2026-12-05",
-          "title": "US Supreme Court will not stop Fort Hood attacker's execution",
-          "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the ",
+          "title": "US military executes Fort Hood attacker by firing squad",
+          "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
         },
         {
           "date": "2026-12-05",
-          "title": "Second US judge blocks Trump's plan to build giant arch",
-          "summary": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
+          "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
+          "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-04",
-          "title": "Trump posthumously pardons jazz legend Billie Holiday",
-          "summary": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
+          "date": "2026-12-05",
+          "title": "Greece tax site temporarily taken offline over cyber-attack",
+          "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -176,38 +176,38 @@
       "items": [
         {
           "date": "GitHub Trending",
-          "title": "wrong-nebula/forma（⭐ 7954）",
+          "title": "wrong-nebula/forma（⭐ 9996）",
           "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
           "source": "GitHub",
           "url": "https://github.com/wrong-nebula/forma"
         },
         {
           "date": "GitHub Trending",
-          "title": "mxhm11cr/WSM（⭐ 3286）",
+          "title": "mxhm11cr/WSM（⭐ 3806）",
           "summary": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
           "source": "GitHub",
           "url": "https://github.com/mxhm11cr/WSM"
         },
         {
           "date": "GitHub Trending",
-          "title": "luka0x12/Lyra（⭐ 1445）",
+          "title": "gamingwithhomie/larp（⭐ 2566）",
+          "summary": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+          "source": "GitHub",
+          "url": "https://github.com/gamingwithhomie/larp"
+        },
+        {
+          "date": "GitHub Trending",
+          "title": "openai/mcpfs（⭐ 1819）",
+          "summary": "MCP Filesystem Tools",
+          "source": "GitHub",
+          "url": "https://github.com/openai/mcpfs"
+        },
+        {
+          "date": "GitHub Trending",
+          "title": "luka0x12/Lyra（⭐ 1651）",
           "summary": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
           "source": "GitHub",
           "url": "https://github.com/luka0x12/Lyra"
-        },
-        {
-          "date": "GitHub Trending",
-          "title": "paipiange/uncensored-nsfw-ai-zh（⭐ 1221）",
-          "summary": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
-          "source": "GitHub",
-          "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
-        },
-        {
-          "date": "GitHub Trending",
-          "title": "Wangdev0/ebti（⭐ 1161）",
-          "summary": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
-          "source": "GitHub",
-          "url": "https://github.com/Wangdev0/ebti"
         }
       ]
     }
@@ -222,10 +222,10 @@
     },
     {
       "channel": "文昭思绪飞扬",
-      "desc": "中國男女為什麼越來越仇視彼此？從「胖貓事件」，楊笠的「普信男」爭議，笑果文化風波，到2026年重慶街頭的男女衝突，一場場網路罵戰，似乎正在演變成現實中的性別戰爭",
-      "video": "同樣是生活壓力，為什麼在中國，男女之間會鬥成這樣？【文昭思緒飛揚597】",
-      "date": "2026-12-04",
-      "url": "https://www.youtube.com/watch?v=x2geCyl2vlg"
+      "desc": "點擊 https://saily.com/wenzhao 或使用優惠碼 wenzhao 購買 Saily 數據方案，即享 85 折獨家優惠！  為什麼基努·李維",
+      "video": "基努・李維不懂佛教，導演為何三分鐘就選他演佛陀？僧人在片場請示了什麼神諭？【文昭思緒飛揚598】",
+      "date": "2026-12-06",
+      "url": "https://www.youtube.com/watch?v=7II7GwCs328"
     },
     {
       "channel": "夸克说",
@@ -236,10 +236,10 @@
     },
     {
       "channel": "May Fit",
-      "desc": "25 分鐘｜兩個啞鈴全身練 💪  只需要一對啞鈴就能練全身！ 🔹 初學者：2–4 公斤 🔹 進階者：4–6 公斤  暖身完後，從下半身臀腿開始，一路練到背",
-      "video": "不去健身房必做🔥25分鐘一對啞鈴全身練｜臀腿、背胸肩、核心挑戰  25min at-home dumbbell total body workout",
-      "date": "2026-11-29",
-      "url": "https://www.youtube.com/watch?v=XsmxS1WDeVM"
+      "desc": "Hello! 回台北都要跟Matt聚聚～每次見面都要一起鍛鍊並吃個美食 今天是背、肩、手臂訓練 VLOG 還坐下來聊聊我們對於個人成長、健身/健美/健力的定義以",
+      "video": "May和Matt 教練合體練上肢(背肩手臂💪+吃台北泰餐vlog｜我們怎麼看近年Hyrox, Pilates 熱潮？",
+      "date": "2026-12-05",
+      "url": "https://www.youtube.com/watch?v=z03yx31mIEI"
     },
     {
       "channel": "盈夏AI轻创业",
