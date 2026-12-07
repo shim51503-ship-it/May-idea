@@ -1,9 +1,9 @@
 {
-  "issueDate": "2026-12-06",
-  "generatedAt": "2026-12-06T03:37:31.422Z",
+  "issueDate": "2026-12-07",
+  "generatedAt": "2026-12-07T03:53:53.346Z",
   "focus": {
     "title": "今日要览：4 个类目共 20 条更新",
-    "body": "【AI 最新信息】OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’\n【金融新闻】二手平台卖闲置要交税？官方给说法了！\n【中国新闻】学习手记｜维护宪法权威弘扬宪法精神\n【世界新闻】Three foreigners among eight killed in militant attack on Pakistan mine"
+    "body": "【AI 最新信息】Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation\n【金融新闻】跨越山海谋合作 海南陵水携手陕西西安共拓发展空间\n【中国新闻】两岸观察丨“倚外谋独”终成空 “台独”大梦必破灭\n【世界新闻】New 23-hour-a-day Wall Street share trading kicks off in Asia"
   },
   "categories": [
     {
@@ -11,39 +11,39 @@
       "name": "AI 最新信息",
       "items": [
         {
+          "date": "2026-12-06",
+          "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+          "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+        },
+        {
+          "date": "2026-12-06",
+          "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+          "summary": "This was probably inevitable.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/"
+        },
+        {
+          "date": "2026-12-06",
+          "title": "Attorney General Todd Blanche doesn&#8217;t think Nvidia committed any crimes",
+          "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+        },
+        {
+          "date": "2026-12-06",
+          "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+          "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+        },
+        {
           "date": "2026-12-05",
           "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
           "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
-        },
-        {
-          "date": "2026-12-05",
-          "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-          "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
-        },
-        {
-          "date": "2026-12-05",
-          "title": "Jensen Huang does not recall",
-          "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
-        },
-        {
-          "date": "2026-12-05",
-          "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-          "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
-        },
-        {
-          "date": "2026-12-05",
-          "title": "OpenAI&#8217;s annualized revenue reportedly hovers at $50B",
-          "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be impro",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
         }
       ]
     },
@@ -52,39 +52,39 @@
       "name": "金融新闻",
       "items": [
         {
-          "date": "2026-12-06",
-          "title": "二手平台卖闲置要交税？官方给说法了！",
-          "summary": "最近你有没有刷到这个聊天截图？闲鱼、转转这些二手平台的交易记录，都同步到个税App里了，卖个旧手机、旧包包，几百到上万的收入都要交税，不少人心里直打鼓：我就转手点家里闲置的旧东西，难不成还要掏一笔税钱？",
+          "date": "2026-12-07",
+          "title": "跨越山海谋合作 海南陵水携手陕西西安共拓发展空间",
+          "summary": "中新网西安12月7日电 (记者 李一璠)“从长安到陵水，跨越的是千山万水，拉近的是合作距离。”海南省陵水黎族自治县副县长周小青6日在陕西西安表示。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743624.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744101.shtml"
         },
         {
-          "date": "2026-12-06",
-          "title": "以星航运美西电商快线ZX3首航厦门港",
-          "summary": "中新网厦门12月6日电 (吴冠标 卢颖臻)“以星梅丽娜”轮5日靠泊厦门港海天码头，预计于6日离泊，标志着由以星航运运营的美西电商快线ZX3首航厦门港。",
+          "date": "2026-12-07",
+          "title": "A股午评：超3600只个股飘绿，三大指数集体收跌",
+          "summary": "A股午评：超3600只个股飘绿，三大指数集体收跌；餐饮旅游、零售、贵金属上涨；航天军工、通信设备、银行、传媒、半导体下跌",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743587.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744106.shtml"
         },
         {
-          "date": "2026-12-06",
-          "title": "我国海上风电装机容量突破5000万千瓦 占全球比重超过一半",
-          "summary": "中新网12月6日电 据国家能源局微信公众号消息，根据国家能源局统计数据，截至2026年10月底，我国海上风电累计装机容量达到5127万千瓦，新增装机容量和累计装机容量连续5年位居全球首位，累计装机已占全球比重超过一半。",
+          "date": "2026-12-07",
+          "title": "“南菜北运”启动，今冬买菜贵不贵？",
+          "summary": "农业农村部最新发布，11月份，全国“菜篮子”指数为111.42，环比下降1.52个点，同比下降19.6个点。11月中旬，全国蔬菜在田面积9900多万亩，蔬菜供应充足，11月份全国蔬菜价格环比小幅下降。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743603.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744098.shtml"
         },
         {
-          "date": "2026-12-06",
-          "title": "贵阳车检集体涨价，是巧合还是串通垄断、操纵市场？",
-          "summary": "车辆年检是广大车主的刚性需求。按时给爱车做“体检”，图的是路上安心，也希望费用交得明白、检车少些折腾。近期，贵州贵阳不少车主反映，当地蓝牌小汽车的年检费用突然从200元左右集体涨到了400元以上，而且每逢周四、周五，多家检测站还出现了“限量检测”的情况。",
+          "date": "2026-12-07",
+          "title": "山东枣庄翼云机场正式通航 首航开通枣庄至深圳航线",
+          "summary": "中新网枣庄12月7日电 (刘驰原 张莉萍)山东枣庄翼云机场12月6日正式通航，首航航班由枣庄飞往深圳。该机场的投运结束了枣庄没有民用航空的历史，为这座资源型城市搭建起通向国内各地的空中通道。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743618.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744052.shtml"
         },
         {
-          "date": "2026-12-06",
-          "title": "海外短剧市场规模一年翻倍，但头部赚钱“更难了”？",
-          "summary": "作者：刘晓洁",
+          "date": "2026-12-07",
+          "title": "迈入千亿市场规模的微短剧如何回应青年需求",
+          "summary": "数据显示，全国微短剧累计用户规模突破8.5亿，市场规模迈入千亿量级。但关于“价值”的追问随之而来：它给观众留下了什么？它在商业上立住之外，还立住了什么？近日，广电总局部署微短剧专项治理，提出深入实施“微短剧精品创作传播计划”，把微短剧打造成为思想引领、道德培育、文化传承的重要载体。本次圆桌围绕如何进一步提升微短剧的价值",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-06/10743599.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744032.shtml"
         }
       ]
     },
@@ -93,39 +93,39 @@
       "name": "中国新闻",
       "items": [
         {
-          "date": "2026-12-06",
-          "title": "学习手记｜维护宪法权威弘扬宪法精神",
-          "summary": "12月4日是第十三个国家宪法日。连日来，各地干部群众通过多种形式在“宪法宣传周”活动中学习宪法知识、弘扬宪法精神、坚定宪法自信。",
+          "date": "2026-12-07",
+          "title": "两岸观察丨“倚外谋独”终成空 “台独”大梦必破灭",
+          "summary": "最近一周，“台独”顽固分子沈伯洋，又成为台湾社交媒体上的关注焦点。起因是有岛内媒体人披露，沈伯洋所创办的一家机构长期接受美国索罗斯基金会的直接巨额补助，在台湾进行所谓“抗中保台”认知作战。一套由境外资金供给、在地非政府组织执行的“金援网络”，就此浮上台面。",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743621.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744073.shtml"
         },
         {
-          "date": "2026-12-06",
-          "title": "开局之年看规划落实进度条｜新质生产力加速发展",
-          "summary": "原标题：新质生产力加速发展(开局之年看规划落实进度条)",
+          "date": "2026-12-07",
+          "title": "中国航展三十载 与珠海彼此成就",
+          "summary": "1996年深秋，第一届中国航展在珠海金湾的一片滩涂上开幕。三十年后的今天，第十六届中国航展如约启幕。首次以“一展三区”布局铺开，主展区、莲洲无人装备展示区、高栏港海上装备展示区连成一片，近50个国家和地区、1100余家企业在这里同台。",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743620.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744090.shtml"
         },
         {
-          "date": "2026-12-06",
-          "title": "从“算力网”到“裁判舞” 年度学科热词里的时代镜像",
-          "summary": "一张看不见的“网”，连接起分散各地的算力资源；一个源自安徽花鼓灯的舞蹈动作，因网友的模仿与演绎而广为人知。“算力网”与“闪身步”，两个看似毫不相干的词语，同时出现在2026年度学科研究前沿热点词名单中。",
-          "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743614.shtml"
-        },
-        {
-          "date": "2026-12-06",
-          "title": "美国费城发生枪击致10岁儿童身亡 疑似死者15岁哥哥开枪",
-          "summary": "中新网12月6日电 综合美媒报道，近日，美国多地发生枪击事件。美国宾夕法尼亚州警方称，当地时间5日上午费城东北部一处住宅区内发生枪击案，造成一名10岁儿童被枪杀。",
+          "date": "2026-12-07",
+          "title": "“绝不能动摇！”日本多个地方议会要求坚持“无核三原则”",
+          "summary": "中新网12月7日电 据日本《朝日新闻》7日报道，自高市早苗政府成立以来，日本多个地方议会接连通过意见书，要求政府坚持“无核三原则”。2026年相关意见书已达280件，创下历史新高。",
           "source": "中国新闻网·国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-06/10743607.shtml"
+          "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744097.shtml"
         },
         {
-          "date": "2026-12-06",
-          "title": "西工大牵头研制全无线脑机接口“霄遥” 随“小鼠航天员”开展在轨脑科学实验",
-          "summary": "中新网西安12月6日电 (记者 阿琳娜)记者5日从西北工业大学获悉，4只经该校三航脑科学与脑技术研究中心地面训练和科学选拔的“小鼠航天员”正在执行在轨脑科学实验任务，探索太空微重力环境对啮齿类哺乳动物的睡眠和情绪带来的影响，从而为人类未来长期驻留过程中的脑健康研究探路。",
+          "date": "2026-12-07",
+          "title": "豫北洞穴石笋-洪水沉积记录揭示特大暴雨洪水罕见程度",
+          "summary": "中新网北京12月7日电 (记者 孙自法)记者12月7日从中国科学院地球环境研究所获悉，该所极端气候事件及影响(EXCEIS)团队谭亮成研究员联合中外合作者，利用豫北淇县一处洞穴石笋-洪水沉积记录开展研究，揭示特大暴雨洪水的罕见程度。",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-06/10743601.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-07/10744088.shtml"
+        },
+        {
+          "date": "2026-12-07",
+          "title": "美国参议院民主党领袖舒默宣布不再寻求2028年连任",
+          "summary": "中新社纽约12月6日电 美国民主党参议员查克·舒默(Chuck Schumer)6日在纽约表示，他将不再寻求2028年竞选连任联邦参议员。",
+          "source": "中国新闻网·国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-07/10744066.shtml"
         }
       ]
     },
@@ -134,39 +134,39 @@
       "name": "世界新闻",
       "items": [
         {
-          "date": "2026-12-06",
-          "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-          "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+          "date": "2026-12-07",
+          "title": "New 23-hour-a-day Wall Street share trading kicks off in Asia",
+          "summary": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-05",
-          "title": "Watch: What we know about attack on Pakistan mine",
-          "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
+          "date": "2026-12-07",
+          "title": "Search for missing MH370 plane resumes, families say, as they 'remain hopeful'",
+          "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-05",
-          "title": "US military executes Fort Hood attacker by firing squad",
-          "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+          "date": "2026-12-07",
+          "title": "Eisenkot says he's ready to form Israeli government",
+          "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-05",
-          "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-          "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+          "date": "2026-12-07",
+          "title": "New plot lines and corners of Hogwarts – Harry Potter cast on the new TV show",
+          "summary": "The BBC sits down on set with the stars of the new Harry Potter TV series.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cq39g790rmngo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-05",
-          "title": "Greece tax site temporarily taken offline over cyber-attack",
-          "summary": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+          "date": "2026-12-07",
+          "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
+          "summary": "The pilot ejected and was rescued by a drone boat after the F-16 fighter jet was accidentally targeted by another US aircraft.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -176,35 +176,35 @@
       "items": [
         {
           "date": "GitHub Trending",
-          "title": "wrong-nebula/forma（⭐ 9996）",
+          "title": "wrong-nebula/forma（⭐ 11469）",
           "summary": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
           "source": "GitHub",
           "url": "https://github.com/wrong-nebula/forma"
         },
         {
           "date": "GitHub Trending",
-          "title": "mxhm11cr/WSM（⭐ 3806）",
+          "title": "larpcity/larp（⭐ 6309）",
+          "summary": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+          "source": "GitHub",
+          "url": "https://github.com/larpcity/larp"
+        },
+        {
+          "date": "GitHub Trending",
+          "title": "mxhm11cr/WSM（⭐ 4549）",
           "summary": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
           "source": "GitHub",
           "url": "https://github.com/mxhm11cr/WSM"
         },
         {
           "date": "GitHub Trending",
-          "title": "gamingwithhomie/larp（⭐ 2566）",
-          "summary": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
-          "source": "GitHub",
-          "url": "https://github.com/gamingwithhomie/larp"
-        },
-        {
-          "date": "GitHub Trending",
-          "title": "openai/mcpfs（⭐ 1819）",
+          "title": "openai/mcpfs（⭐ 2619）",
           "summary": "MCP Filesystem Tools",
           "source": "GitHub",
           "url": "https://github.com/openai/mcpfs"
         },
         {
           "date": "GitHub Trending",
-          "title": "luka0x12/Lyra（⭐ 1651）",
+          "title": "luka0x12/Lyra（⭐ 1737）",
           "summary": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
           "source": "GitHub",
           "url": "https://github.com/luka0x12/Lyra"
@@ -229,10 +229,10 @@
     },
     {
       "channel": "夸克说",
-      "desc": "巴菲特去世后，中国为什么出不了自己的“股神”？段永平、姚振华、吴小晖，都曾被拿来和他比较。但同样是拿钱投资，有人能熬过几十年的风浪，有人却很快走向另一条路。这期",
-      "video": "巴菲特去世，中国为啥出不了他这样的股神？夸克说|誇克说",
-      "date": "2026-12-04",
-      "url": "https://www.youtube.com/watch?v=mtpGK4yyyNE"
+      "desc": "中文时政频道这么多，哪些值得订阅，哪些我不再推荐？夏河、七七叭叭、蛋小黄、艾森、曹操说，这次我会拿具体节目说话，也聊聊王志安的访谈。再看王剑、世界苦茶、多伦多方",
+      "video": "拉黑？退订？推荐？我眼中的油管中文时政天梯榜！2026年，哪些大V还值得看？夸克说|誇克说",
+      "date": "2026-12-06",
+      "url": "https://www.youtube.com/watch?v=5p9dj-s5lfM"
     },
     {
       "channel": "May Fit",
