@@ -1,9 +1,9 @@
 {
-  "issueDate": "2026-12-10",
-  "generatedAt": "2026-12-10T10:58:02.220Z",
+  "issueDate": "2026-12-11",
+  "generatedAt": "2026-12-11T11:51:48.303Z",
   "focus": {
     "title": "今日要览：4 个类目共 20 条更新",
-    "body": "【AI 最新信息】Nothing plans to be more than a challenger in AI wearables, says Carl Pei\n【金融新闻】美的空调全球首创双系统与集成阀岛，与张雪机车签约2027赛季\n【中国新闻】宁夏财政厅原副厅长朱剑被提起公诉\n【世界新闻】Bodies fed to crocodiles by Ecuadorean drug gang, say officials"
+    "body": "【AI 最新信息】AI agent Instinct rolls out its own app ahead of WhatsApp removal\n【金融新闻】中国牵头制定的全球首个法定数字货币ISO国际标准发布\n【中国新闻】“通”当选2026海峡两岸年度汉字\n【世界新闻】Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on"
   },
   "categories": [
     {
@@ -11,39 +11,39 @@
       "name": "AI 最新信息",
       "items": [
         {
-          "date": "2026-12-10",
-          "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-          "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+          "date": "2026-12-11",
+          "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+          "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/"
+          "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+        },
+        {
+          "date": "2026-12-11",
+          "title": "Nvidia&#8217;s stock gives back its Huang bump entirely",
+          "summary": "Jensen Huang received a hero's welcome on Nov. 23. Less than three weeks later, Nvidia's stock has given back virtually all of the gains that came with it.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/"
         },
         {
           "date": "2026-12-10",
-          "title": "Nvidia just issued a slew of new warnings about problems with its business",
-          "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
+          "title": "Here is Jensen Huang&#8217;s plan to stop Nvidia chip diversion",
+          "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+          "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
         },
         {
-          "date": "2026-12-09",
-          "title": "Former product chief at X launches trust infrastructure startup called Foil",
-          "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life",
+          "date": "2026-12-10",
+          "title": "Google engineer resigns over ‘reckless pace of AI development’",
+          "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/"
+          "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
         },
         {
-          "date": "2026-12-09",
-          "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
-          "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 b",
+          "date": "2026-12-10",
+          "title": "Gemini in Chrome can now automatically apply saved AI skills",
+          "summary": "You can now have Chrome automatically apply skills, chat with Gemini to create a skill, and add reference files alongside your instructions.",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
-        },
-        {
-          "date": "2026-12-09",
-          "title": "Nvidia has reduced CEO Jensen Huang&#8217;s salary to $1",
-          "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the f",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+          "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"
         }
       ]
     },
@@ -52,39 +52,39 @@
       "name": "金融新闻",
       "items": [
         {
-          "date": "2026-12-10",
-          "title": "美的空调全球首创双系统与集成阀岛，与张雪机车签约2027赛季",
-          "summary": "12月9日，美的空调举办“全屋好空气，全球新坐标”2027年度科技发布会，全球首发领航者Ultra双系统中央空调、理想家V集成阀岛中央空调，同步推出乐享MAX客厅中央空调、御享全预混壁挂炉等新品，亮出面向高端市场的全新技术底牌。",
+          "date": "2026-12-11",
+          "title": "中国牵头制定的全球首个法定数字货币ISO国际标准发布",
+          "summary": "中新社北京12月11日电 (陶思阅)中国央行11日消息，经国际标准化组织(ISO)批准，由中国牵头制定的全球首个法定数字货币ISO国际标准，即《数字货币硬件钱包安全参考模型》(ISO13133:2026)于近日发布。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746345.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747109.shtml"
         },
         {
-          "date": "2026-12-10",
-          "title": "天津落地首单浮动利率“三农”专项金融债券 规模30亿元",
-          "summary": "中新网天津12月10日电 (孙翼飞)记者从中国人民银行天津市分行获悉，近日，渤海银行在全国银行间债券市场成功发行“三农”专项金融债券，这是天津市首单浮动利率“三农”专项金融债券。",
+          "date": "2026-12-11",
+          "title": "海外华人科技社团境内代表处集聚区（天津）交流活动举行 9组中外机构签约",
+          "summary": "中新网天津12月11日电 (记者 周亚强)2026年度海外华人科技社团境内代表处集聚区(天津)交流活动8日至11日在天开高教科创园举行。活动以“智联四海·创聚天津”为主题，9组中外机构现场集中签约，来自多个国家的海外华人科技社团代表及国内有关省市科协负责人等280余人参会。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746339.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747089.shtml"
         },
         {
-          "date": "2026-12-10",
-          "title": "上海打造国际组织落地发展首选地和集聚新高地",
-          "summary": "中新社上海12月10日电 (李姝徵 狄权)上海国际组织服务中心10日在浦东新区正式启动。",
+          "date": "2026-12-11",
+          "title": "（经济观察）中央经济工作会议为民营企业送三颗“定心丸”",
+          "summary": "中新社北京12月11日电 (记者 刘亮)中央经济工作会议12月9日至10日在北京举行。从优化金融供给到解决拖欠账款问题，一系列政策部署为明年民营企业发展送上“定心丸”。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746335.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747079.shtml"
         },
         {
-          "date": "2026-12-10",
-          "title": "2026年烟台港中非件杂货班轮发运量突破1000万吨",
-          "summary": "中新网烟台12月10日电 (王娇妮 曹稳)记者10日从山东港口烟台港获悉，一艘装载273台国产工程车辆的货轮近日从该港驶往非洲塞内加尔。至此，2026年烟台港中非件杂货班轮发运量突破1000万吨，同比增长91%。",
+          "date": "2026-12-11",
+          "title": "天津天开园融资观察：金融“接力”为硬科技打通转化关",
+          "summary": "中新网天津12月11日电 题：天津天开园融资观察：金融“接力”为硬科技打通转化关",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746338.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747075.shtml"
         },
         {
-          "date": "2026-12-10",
-          "title": "（粤港澳大湾区）南航开通广州至澳门往返客运航线",
-          "summary": "中新社广州12月10日电 (记者 郭军)12月10日7时38分，中国南方航空CZ5013航班从广州白云国际机场起飞，标志着广州至中国澳门航线正式开通。该航线的开通将进一步完善粤港澳大湾区航空运输网络，促进粤澳两地旅游资源共享和商贸交流合作。",
+          "date": "2026-12-11",
+          "title": "宁夏农特产品经空港腹舱前11月出口量增近两倍",
+          "summary": "中新网银川12月11日电 (记者 李佩珊)枸杞鲜果、葡萄酒、冷冻牛羊肉等宁夏特色农产品，正沿着空港腹舱通道加速出海。记者11日从银川海关获悉，今年1月至11月，银川空港口岸腹舱通道累计出口农特产品32.74吨，货值283.16万元(人民币，下同)，同比分别增长193.37%和161.56%。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-10/10746308.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-11/10747069.shtml"
         }
       ]
     },
@@ -93,39 +93,39 @@
       "name": "中国新闻",
       "items": [
         {
-          "date": "2026-12-10",
-          "title": "宁夏财政厅原副厅长朱剑被提起公诉",
-          "summary": "中新网银川12月10日电 (记者 杨迪)日前，宁夏回族自治区财政厅原党组成员、副厅长朱剑(副厅级)涉嫌受贿罪一案，由宁夏回族自治区监察委员会调查终结，移送检察机关审查起诉。经宁夏回族自治区人民检察院指定管辖，由固原市人民检察院依法向固原市中级人民法院提起公诉。案件正在进一步办理中。",
+          "date": "2026-12-11",
+          "title": "“通”当选2026海峡两岸年度汉字",
+          "summary": "中新社台北12月11日电 (记者 路梅)由两岸机构共同举办的2026海峡两岸年度汉字评选活动，11日在台北揭晓结果，“通”字以逾139万票当选。",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746350.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747107.shtml"
         },
         {
-          "date": "2026-12-10",
-          "title": "我国提出的IEC农业生产系统电气化技术委员会正式成立",
-          "summary": "记者今天从国家标准委了解到，国际电工委员会(IEC)正式批准我国提出的农业生产系统电气化技术委员会(IEC/TC135)，并将秘书处设在中国。这既是国际电工委员会时隔5年再次批准成立新技术委员会，也是我国能源电力标准国际化工作的又一标志性成果。",
+          "date": "2026-12-11",
+          "title": "安徽深化药品监管改革 一年来获批药品批准文号219个",
+          "summary": "中新网合肥12月11日电 (记者 储玮玮)安徽省药监局局长马旭升11日在安徽省人民政府新闻办公室举行的新闻发布会上介绍，《安徽省深化药品医疗器械监管全过程改革促进医药产业高质量发展的若干措施》实施一年来成效明显，全省获批药品批准文号219个。",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746351.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747087.shtml"
         },
         {
-          "date": "2026-12-10",
-          "title": "中央经济工作会议在北京举行 习近平发表重要讲话",
-          "summary": "原标题：中央经济工作会议在北京举行",
-          "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746346.shtml"
+          "date": "2026-12-11",
+          "title": "中国援莱索托医疗队多地义诊 普及慢病防治",
+          "summary": "中新网约翰内斯堡12月11日电 中国(湖北)第20批援莱索托医疗队全体队员近日赴古廷、马费滕地区开展巡诊义诊，把医疗服务送到当地居民家门口，并推介慢性病防治。",
+          "source": "中国新闻网·国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-11/10747074.shtml"
         },
         {
-          "date": "2026-12-10",
-          "title": "肖捷将出席马来西亚东海岸铁路运营启动仪式",
-          "summary": "中新社北京12月10日电 (记者 郭超凯)中国外交部发言人10日宣布，应马方邀请，全国人大常委会副委员长肖捷将代表中方出席12月12日在马来西亚举行的东海岸铁路运营启动仪式。(完)",
+          "date": "2026-12-11",
+          "title": "李强主持召开国务院常务会议",
+          "summary": "李强主持召开国务院常务会议",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746334.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747083.shtml"
         },
         {
-          "date": "2026-12-10",
-          "title": "《新花路放》节目镜头下新疆兵团边境团场的深情与荣光",
-          "summary": "中新网乌鲁木齐12月10日电 (胥强)在祖国版图最西北的角落，新疆生产建设兵团第十师一八五团静静伫立在界河之畔。这里一山一水皆故事，一草一木见初心。",
+          "date": "2026-12-11",
+          "title": "王沪宁出席纪念西安事变90周年座谈会并讲话",
+          "summary": "新华社北京12月11日电 纪念西安事变90周年座谈会11日在京举行。中共中央政治局常委、全国政协主席王沪宁出席并讲话。",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-10/10746336.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-11/10747077.shtml"
         }
       ]
     },
@@ -134,39 +134,39 @@
       "name": "世界新闻",
       "items": [
         {
-          "date": "2026-12-10",
-          "title": "Bodies fed to crocodiles by Ecuadorean drug gang, say officials",
-          "summary": "Ecuador's government launched a long-running security operation against gangs after murder rates soared.",
+          "date": "2026-12-11",
+          "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+          "summary": "The US president invites Gadi Eisenkot to visit the White House as the new Israeli government takes office after ousting Benjamin Netanyahu.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cx4gnymjrg78o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-10",
-          "title": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
-          "summary": "Huang's conduct has led to several investigations into Nvidia's operations.",
+          "date": "2026-12-11",
+          "title": "Huang testimony angers US lawmakers despite vow to overhaul Nvidia's chip sales",
+          "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-10",
-          "title": "Elephants join search for Indian tiger on the loose for six days",
-          "summary": "Hundreds of officials, commandos and wildlife trackers are already looking for the tiger in southern India.",
+          "date": "2026-12-11",
+          "title": "Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+          "summary": "Cyber-security analyst Eaton Zveare spoke to the BBC's Today programme to explain what he says he uncovered.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cq39gy0vg7ldo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-10",
-          "title": "Nigeria demands justice after citizen is shot dead by South African police",
-          "summary": "Xenophobic attacks targeting foreign nationals, including Nigerians, have risen in South Africa",
+          "date": "2026-12-11",
+          "title": "The woman erasing tattoos of her ex's name after saying he coerced her into them",
+          "summary": "Joke is in the process of removing around 250 tattoos, which she says were a result of coercion.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/videos/c54gnyklpjkvo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-10",
-          "title": "Gunmen kill teacher and abduct 25 students in Nigeria school raid",
-          "summary": "The latest abduction adds to growing concerns over the safety of schoolchildren in Nigeria, where armed groups have repeatedly targeted schools.",
+          "date": "2026-12-11",
+          "title": "Eritreans flee to the mountains as military call-up intensifies",
+          "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -176,38 +176,38 @@
       "items": [
         {
           "date": "GitHub Trending",
-          "title": "larpcity/larp（⭐ 14986）",
-          "summary": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+          "title": "larpcity/larp（⭐ 15855）",
+          "summary": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
           "source": "GitHub",
           "url": "https://github.com/larpcity/larp"
         },
         {
           "date": "GitHub Trending",
-          "title": "HKUDS/Game-Anything（⭐ 5513）",
-          "summary": "Game-Anything: Play Games. Learn Anything",
-          "source": "GitHub",
-          "url": "https://github.com/HKUDS/Game-Anything"
-        },
-        {
-          "date": "GitHub Trending",
-          "title": "RitOnchain/awesome-claude-trading（⭐ 4055）",
-          "summary": "Curated list of awesome Claude trading resources.",
-          "source": "GitHub",
-          "url": "https://github.com/RitOnchain/awesome-claude-trading"
-        },
-        {
-          "date": "GitHub Trending",
-          "title": "tiann/iDroid（⭐ 3225）",
+          "title": "tiann/iDroid（⭐ 6589）",
           "summary": "Open an app. You're in iOS.",
           "source": "GitHub",
           "url": "https://github.com/tiann/iDroid"
         },
         {
           "date": "GitHub Trending",
-          "title": "MiniMax-AI/MFlashKV（⭐ 2771）",
-          "summary": "（该仓库未填写描述）",
+          "title": "HKUDS/Game-Anything（⭐ 6060）",
+          "summary": "Game-Anything: Play Games. Learn Anything",
           "source": "GitHub",
-          "url": "https://github.com/MiniMax-AI/MFlashKV"
+          "url": "https://github.com/HKUDS/Game-Anything"
+        },
+        {
+          "date": "GitHub Trending",
+          "title": "RitOnchain/awesome-claude-trading（⭐ 4284）",
+          "summary": "Curated list of awesome Claude trading resources.",
+          "source": "GitHub",
+          "url": "https://github.com/RitOnchain/awesome-claude-trading"
+        },
+        {
+          "date": "GitHub Trending",
+          "title": "51bodila/all-uncensored-ai（⭐ 3153）",
+          "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+          "source": "GitHub",
+          "url": "https://github.com/51bodila/all-uncensored-ai"
         }
       ]
     }
@@ -215,17 +215,17 @@
   "youtube": [
     {
       "channel": "老周横眉",
-      "desc": "从硅谷集体营救，到总统向董事会施压，再到复职消息公布前的可疑交易，整件事远比表面上看到的复杂。当所有人都在为自己支持的一方欢呼时，我们是否忽略了某些比黄仁勋的去",
-      "video": "黄仁勋11天惊天大逆转：一场看似皆大欢喜，却没有赢家的闹剧 | 黄仁勋复职 | 黄仁勋听证会 | 英伟达 | 黄乐 | 芯片管制 | 老周横眉",
-      "date": "2026-12-03",
-      "url": "https://www.youtube.com/watch?v=COZHa7UXLPc"
+      "desc": "美国政府与九大科技巨头发出警告：AI已经发现人类加密系统里的漏洞，各行各业必须尽快将系统升级为后量子加密技术。这场与AI的时间赛跑，人类能赢吗？银行和金融系统会",
+      "video": "密码危机：AI即将攻破加密系统，你的钱放在银行还安全吗？比特币还有希望吗？ | 量子计算 | 后量子密码学 | PQC | 量子计算机 | RSA-2048 | AI革命 | 老周横眉",
+      "date": "2026-12-10",
+      "url": "https://www.youtube.com/watch?v=r0574fb-YYk"
     },
     {
       "channel": "文昭思绪飞扬",
-      "desc": "點擊 https://saily.com/wenzhao 或使用優惠碼 wenzhao 購買 Saily 數據方案，即享 85 折獨家優惠！  為什麼基努·李維",
-      "video": "基努・李維不懂佛教，導演為何三分鐘就選他演佛陀？僧人在片場請示了什麼神諭？【文昭思緒飛揚598】",
-      "date": "2026-12-06",
-      "url": "https://www.youtube.com/watch?v=7II7GwCs328"
+      "desc": "2027丁未紅羊年，台灣究竟是大凶，還是大吉？被稱為「國師」的命理師周映君，斷言台灣國運大好，其他命理師卻警告將有重大變局。從八百年前的神秘古籍預示紅羊劫，到台",
+      "video": "840年應驗率87%！2027「紅羊劫」台灣會有巨變？接連說中大事的預言師，她怎麼說？【文昭思緒飛揚599】",
+      "date": "2026-12-11",
+      "url": "https://www.youtube.com/watch?v=wcusWcIXAUQ"
     },
     {
       "channel": "夸克说",
@@ -243,10 +243,10 @@
     },
     {
       "channel": "盈夏AI轻创业",
-      "desc": "哈喽大家好，我是盈夏，专注研究如何用AI让普通人也能轻松搞钱。  一个今年4月才创建的YouTube频道，只发布了16条视频，半年就拿到了11万订阅、1700多",
-      "video": "6个月用AI暴赚22万美金？4个免费AI工具，在家做不露脸Youtube频道赚钱 AI视频 AI赚钱 AI副业 AI创业 AI教学 做Youtube AI小白 赚钱",
-      "date": "2026-12-03",
-      "url": "https://www.youtube.com/watch?v=dNlMHaC7D1M"
+      "desc": "哈喽大家好，我是盈夏，专注研究如何用最新科技让普通人也能轻松搞钱。  你是不是也遇到过这种情况？  辛辛苦苦做的视频，发出去只有几十个播放量，订阅不涨，YouT",
+      "video": "【警告⚠️】这9个YouTube设置没开，你的频道永远没流量！发再多视频都是白费... AI赚钱 AI做Youtube AI创业 AI副业 Youtube频道 AI搞钱 自媒体 个人IP",
+      "date": "2026-12-11",
+      "url": "https://www.youtube.com/watch?v=mG8pJ5thrJA"
     },
     {
       "channel": "李厂长来了",
