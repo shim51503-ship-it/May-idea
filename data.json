@@ -1,15 +1,36 @@
 {
-  "issueDate": "2026-12-12",
-  "generatedAt": "2026-12-12T12:01:58.581Z",
+  "issueDate": "2026-12-13",
+  "generatedAt": "2026-12-13T09:51:17.700Z",
   "focus": {
     "title": "今日要览：4 个类目共 20 条更新",
-    "body": "【AI 最新信息】Zoox co-founder&#8217;s newest project is a shape-shifting delivery robot\n【金融新闻】湾区速评丨三艘船里的外贸新答案\n【中国新闻】外媒：塞尔维亚爆炸事故已致超1000人受伤\n【世界新闻】'It's a catastrophe': Moment blast rips through Serbia explosives factory"
+    "body": "【AI 最新信息】Google may have paused its work with data labeling startup Mercor\n【金融新闻】2026中国设计智造大奖颁奖盛典在杭州举行\n【中国新闻】审判日本战犯专题展在中国人民抗日战争纪念馆举办\n【世界新闻】What we know about the deadly Serbia factory blast"
   },
   "categories": [
     {
       "id": "ai",
       "name": "AI 最新信息",
       "items": [
+        {
+          "date": "2026-12-12",
+          "title": "Google may have paused its work with data labeling startup Mercor",
+          "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
+        },
+        {
+          "date": "2026-12-12",
+          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+          "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the ",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+        },
+        {
+          "date": "2026-12-12",
+          "title": "OpenAI reportedly sees major revenue slowdown",
+          "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+        },
         {
           "date": "2026-12-12",
           "title": "Zoox co-founder&#8217;s newest project is a shape-shifting delivery robot",
@@ -23,27 +44,6 @@
           "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-          "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-          "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "Jensen Huang had another bad day in Congress",
-          "summary": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/"
         }
       ]
     },
@@ -52,39 +52,39 @@
       "name": "金融新闻",
       "items": [
         {
-          "date": "2026-12-12",
-          "title": "湾区速评丨三艘船里的外贸新答案",
-          "summary": "12月11日，根据海关总署广东分署发布的外贸数据，今年前11个月，广东货物贸易进出口达10.81万亿元，增长25.7%，占全国总值21.7%，成为全国首个外贸规模超10万亿元的省份。",
+          "date": "2026-12-13",
+          "title": "2026中国设计智造大奖颁奖盛典在杭州举行",
+          "summary": "中新网杭州12月13日电(曹丹)2026中国设计智造大奖(Design Intelligence Award，下称“DIA”)颁奖典礼12月12日晚在中国美术学院举行，仙工具身智能开放平台摘得年度全场大奖。为期两天的活动中，2026DIA总决赛答辩、创新孵化奖答辩、国际论坛、颁奖典礼和智造大展五大板块接续亮相，海内外8",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747549.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747887.shtml"
         },
         {
-          "date": "2026-12-12",
-          "title": "太原&#8652;海口&#8652;新加坡、海口&#8652;金边航线开通",
-          "summary": "中新网海口12月12日电 (蔡莲珠 王彩霜)海口美兰国际机场(简称美兰机场)12日介绍，12月11日和12日，该机场先后开通太原#8652;海口#8652;新加坡与海口#8652;金边两条国际客运航线，并计划于12月22日将海口#8652;金边航线延伸至太原，调整为太原#8652;海口#8652;金边客运航线。",
+          "date": "2026-12-13",
+          "title": "“国际纺都”浙江柯桥：20余万双手撑起一条产业链",
+          "summary": "中新网绍兴12月13日电 题：“国际纺都”浙江柯桥：20余万双手撑起一条产业链",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747524.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747886.shtml"
         },
         {
-          "date": "2026-12-12",
-          "title": "上下游配套技术集中亮相中国航展 国产航空产业链呈现哪些新特点？",
-          "summary": "逛航展，大家的目光总被天上呼啸而过的飞机牢牢吸住。但很多人不知道，展馆展台之间上演着另一场好戏！客商递名片、当场画图纸、追着问有没有现货……热闹的洽谈、实打实的合作意向，就在熙熙攘攘的展台间落地。",
+          "date": "2026-12-13",
+          "title": "从宁波到迈阿密：一个集装箱的跨洋之旅，藏着中美的“大生意”",
+          "summary": "近日，在美国佛罗里达州迈阿密大都会区经营国际货运代理生意的刘伟手机不时响起。尽管年末并非货运旺季，但还是有不少客户联系他，希望把货物从中国运至美国。他一边核对船期，一边协调装箱、报关与转运细节。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747529.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747871.shtml"
         },
         {
-          "date": "2026-12-12",
-          "title": "定调2027 中国经济这样干丨稳就业如何加力？用好服务业“蓄水池”",
-          "summary": "今年的中央经济工作会议提出要加力稳就业、稳企业、稳市场、稳预期，强化就业优先政策。明年的稳就业如何加力？",
+          "date": "2026-12-13",
+          "title": "土山货不“土” 重庆苗乡在深山刨“薯”光",
+          "summary": "中新网重庆12月13日电 题：土山货不“土” 重庆苗乡在深山刨“薯”光",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747525.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747841.shtml"
         },
         {
-          "date": "2026-12-12",
-          "title": "高位再增产，为何还要毫不放松抓好粮食生产",
-          "summary": "2026年全国粮食实现增产丰收。国家统计局数据显示，今年全国粮食总产量14447亿斤，比2025年增加149亿斤，增长1.0%。",
+          "date": "2026-12-13",
+          "title": "（乡村行·看振兴）福建泰宁建成种子加工共享平台 制种产业补链升级",
+          "summary": "中新网福建泰宁12月13日电 (熊明欢)近日，在福建省泰宁县朱口镇神后垅，县级种子加工共享平台车间机器轰鸣，收购、加工包装、仓储等功能区全线运转。这座共享平台，正为当地水稻制种产业补齐加工仓储短板，推动种业全链条升级。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-12/10747522.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747844.shtml"
         }
       ]
     },
@@ -93,39 +93,39 @@
       "name": "中国新闻",
       "items": [
         {
-          "date": "2026-12-12",
-          "title": "外媒：塞尔维亚爆炸事故已致超1000人受伤",
-          "summary": "中新网12月12日电 据英国广播公司(BBC)报道，当地时间12月12日，塞尔维亚卫生部最新通报称，贝尔格莱德各医疗机构已接诊巴里奇军工厂爆炸事故伤者超过1000人，其中122人留院接受“治疗和观察”。",
+          "date": "2026-12-13",
+          "title": "审判日本战犯专题展在中国人民抗日战争纪念馆举办",
+          "summary": "中新社北京12月13日电 (记者 徐婧)12月13日是第十三个南京大屠杀死难者国家公祭日。“正义昭昭——审判日本战犯专题展”当天在位于北京卢沟桥畔的中国人民抗日战争纪念馆开幕，通过160余张历史图片和15件(套)珍贵文物，真实反映世界反法西斯战争胜利后，国际社会对日本战犯开展正义审判的完整历史。",
+          "source": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747883.shtml"
+        },
+        {
+          "date": "2026-12-13",
+          "title": "黄河兰州段渐成国际候鸟“休闲乐园”",
+          "summary": "中新社兰州12月13日电 (记者 冯志军 高莹)12月中旬，黄河兰州段的水面渐显平缓而清澈，自北方来此越冬的大批国际候鸟迎来迁徙高峰，它们或在水中自在游弋、觅食休憩，或成群掠过水面，在芦苇与滩涂间起落。经过多年生态修复与治理，兰州黄河畔渐成国际候鸟的“休闲乐园”。",
+          "source": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747881.shtml"
+        },
+        {
+          "date": "2026-12-13",
+          "title": "以色列特拉维夫同时爆发支持和反对新政府示威",
+          "summary": "中新社北京12月13日电 综合消息：以色列中部城市特拉维夫12日晚同时举行支持新政府和反对新政府的示威活动。以色列警方13日通报称，5名警察在示威活动引发的骚乱中受伤，30名示威者被逮捕。",
           "source": "中国新闻网·国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747526.shtml"
+          "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747882.shtml"
         },
         {
-          "date": "2026-12-12",
-          "title": "两部门对皖豫鄂湘黔启动国家低温雨雪冰冻灾害四级应急响应",
-          "summary": "中新网12月12日电 据应急管理部网站消息，12月12日，国家防灾减灾救灾委员会、应急管理部针对安徽河南湖北湖南贵州五省，启动国家低温雨雪冰冻灾害四级应急响应。",
+          "date": "2026-12-13",
+          "title": "12·13特写：记忆为炬，时间为证",
+          "summary": "中新社南京12月13日电 题：12·13特写：记忆为炬，时间为证",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747506.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747878.shtml"
         },
         {
-          "date": "2026-12-12",
-          "title": "天天学习｜从G20一个个“首次” 感受大国担当",
-          "summary": "｜天天学习｜2026年12月14日至15日，二十国集团(G20)领导人第二十一次峰会将在美国迈阿密召开。作为国际经济合作主要论坛，G20汇聚了全球主要发达经济体和新兴市场经济体，肩负着推动世界经济增长、完善全球治理的重要使命。",
+          "date": "2026-12-13",
+          "title": "“南京大屠杀”正在日本消失",
+          "summary": "从历史教科书到公共展陈",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747385.shtml"
-        },
-        {
-          "date": "2026-12-12",
-          "title": "时政微观察丨从良好开局看中国经济的韧性与活力",
-          "summary": "（该来源未提供摘要，请点击查看原文）",
-          "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-12/10747491.shtml"
-        },
-        {
-          "date": "2026-12-12",
-          "title": "“回到废墟上的家”",
-          "summary": "中国新闻周刊作者：李知默",
-          "source": "中国新闻网·国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-12/10747501.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747867.shtml"
         }
       ]
     },
@@ -134,39 +134,39 @@
       "name": "世界新闻",
       "items": [
         {
-          "date": "2026-12-12",
-          "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-          "summary": "A number of people are dead and hundreds injured, local officials say.",
+          "date": "2026-12-13",
+          "title": "What we know about the deadly Serbia factory blast",
+          "summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 11 people and injured hundreds.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-12",
-          "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-          "summary": "The latest attacks have shattered a sense of cautious optimism at the arrival of Israel's new prime minister Gadi Eisenkot.",
+          "date": "2026-12-13",
+          "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+          "summary": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-12",
-          "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-          "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
+          "date": "2026-12-13",
+          "title": "Escaped tiger recaptured alive in India after a week on loose",
+          "summary": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-12",
-          "title": "Gotye sues Doechii over sample from Somebody That I Used To Know",
-          "summary": "The singer claims his song was never properly licensed for use in the rapper's hit Anxiety.",
+          "date": "2026-12-13",
+          "title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
+          "summary": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gnkrgk4p0o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-12",
-          "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-          "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
+          "date": "2026-12-13",
+          "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+          "summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -176,38 +176,38 @@
       "items": [
         {
           "date": "GitHub Trending",
-          "title": "tiann/iDroid（⭐ 9176）",
+          "title": "tiann/iDroid（⭐ 10729）",
           "summary": "Open an app. You're in iOS.",
           "source": "GitHub",
           "url": "https://github.com/tiann/iDroid"
         },
         {
           "date": "GitHub Trending",
-          "title": "HKUDS/Game-Anything（⭐ 6362）",
-          "summary": "Game-Anything: Play Games. Learn Anything",
-          "source": "GitHub",
-          "url": "https://github.com/HKUDS/Game-Anything"
-        },
-        {
-          "date": "GitHub Trending",
-          "title": "51bodila/all-uncensored-ai（⭐ 5448）",
+          "title": "51bodila/all-uncensored-ai（⭐ 5988）",
           "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
           "source": "GitHub",
           "url": "https://github.com/51bodila/all-uncensored-ai"
         },
         {
           "date": "GitHub Trending",
-          "title": "skuza-oss/vodka（⭐ 4418）",
-          "summary": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-          "source": "GitHub",
-          "url": "https://github.com/skuza-oss/vodka"
-        },
-        {
-          "date": "GitHub Trending",
-          "title": "RitOnchain/awesome-claude-trading（⭐ 4393）",
+          "title": "RitOnchain/awesome-claude-trading（⭐ 4482）",
           "summary": "Curated list of awesome Claude trading resources.",
           "source": "GitHub",
           "url": "https://github.com/RitOnchain/awesome-claude-trading"
+        },
+        {
+          "date": "GitHub Trending",
+          "title": "51bodila/quant-trading-math（⭐ 3694）",
+          "summary": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+          "source": "GitHub",
+          "url": "https://github.com/51bodila/quant-trading-math"
+        },
+        {
+          "date": "GitHub Trending",
+          "title": "Misakago/langcore-live2d-studio（⭐ 3009）",
+          "summary": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+          "source": "GitHub",
+          "url": "https://github.com/Misakago/langcore-live2d-studio"
         }
       ]
     }
@@ -222,10 +222,10 @@
     },
     {
       "channel": "文昭思绪飞扬",
-      "desc": "2027丁未紅羊年，台灣究竟是大凶，還是大吉？被稱為「國師」的命理師周映君，斷言台灣國運大好，其他命理師卻警告將有重大變局。從八百年前的神秘古籍預示紅羊劫，到台",
-      "video": "840年應驗率87%！2027「紅羊劫」台灣會有巨變？接連說中大事的預言師，她怎麼說？【文昭思緒飛揚599】",
-      "date": "2026-12-11",
-      "url": "https://www.youtube.com/watch?v=wcusWcIXAUQ"
+      "desc": "甲醛白菜、硫磺竹筍、假牛肉、地溝油……中國食品安全醜聞，為何二十多年來屢禁不止？從「科技與狠活」，到中南海神秘的特供農場，揭開食品造假背後的利益鏈與制度黑幕。當",
+      "video": "管食品安全的人，自己吃什麼？甲醛白菜、地溝油為何查了又有？【文昭思緒飛揚600】",
+      "date": "2026-12-13",
+      "url": "https://www.youtube.com/watch?v=xYBhsUnqQJo"
     },
     {
       "channel": "夸克说",
