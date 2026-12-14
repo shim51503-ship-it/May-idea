@@ -1,9 +1,9 @@
 {
-  "issueDate": "2026-12-13",
-  "generatedAt": "2026-12-13T09:51:17.700Z",
+  "issueDate": "2026-12-14",
+  "generatedAt": "2026-12-14T10:21:19.521Z",
   "focus": {
     "title": "今日要览：4 个类目共 20 条更新",
-    "body": "【AI 最新信息】Google may have paused its work with data labeling startup Mercor\n【金融新闻】2026中国设计智造大奖颁奖盛典在杭州举行\n【中国新闻】审判日本战犯专题展在中国人民抗日战争纪念馆举办\n【世界新闻】What we know about the deadly Serbia factory blast"
+    "body": "【AI 最新信息】In 2027, Apple could launch smart glasses and so many iPhones\n【金融新闻】中国科学家在二氧化碳合成液化石油气领域获重大突破\n【中国新闻】中国建设银行广东省分行副行长麦文盛接受审查调查\n【世界新闻】Nigeria ranks world's second-deadliest conflict nation after Ukraine"
   },
   "categories": [
     {
@@ -11,39 +11,39 @@
       "name": "AI 最新信息",
       "items": [
         {
+          "date": "2026-12-13",
+          "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+          "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/"
+        },
+        {
+          "date": "2026-12-13",
+          "title": "Claude users’ biggest request is AI safety",
+          "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
+        },
+        {
+          "date": "2026-12-13",
+          "title": "There&#8217;s more to the AI viking slop that&#8217;s circulating the internet",
+          "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/"
+        },
+        {
+          "date": "2026-12-13",
+          "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+          "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+        },
+        {
           "date": "2026-12-12",
           "title": "Google may have paused its work with data labeling startup Mercor",
           "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/"
-        },
-        {
-          "date": "2026-12-12",
-          "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-          "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the ",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
-        },
-        {
-          "date": "2026-12-12",
-          "title": "OpenAI reportedly sees major revenue slowdown",
-          "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
-        },
-        {
-          "date": "2026-12-12",
-          "title": "Zoox co-founder&#8217;s newest project is a shape-shifting delivery robot",
-          "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/"
-        },
-        {
-          "date": "2026-12-11",
-          "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-          "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
         }
       ]
     },
@@ -52,39 +52,39 @@
       "name": "金融新闻",
       "items": [
         {
-          "date": "2026-12-13",
-          "title": "2026中国设计智造大奖颁奖盛典在杭州举行",
-          "summary": "中新网杭州12月13日电(曹丹)2026中国设计智造大奖(Design Intelligence Award，下称“DIA”)颁奖典礼12月12日晚在中国美术学院举行，仙工具身智能开放平台摘得年度全场大奖。为期两天的活动中，2026DIA总决赛答辩、创新孵化奖答辩、国际论坛、颁奖典礼和智造大展五大板块接续亮相，海内外8",
+          "date": "2026-12-14",
+          "title": "中国科学家在二氧化碳合成液化石油气领域获重大突破",
+          "summary": "中新网合肥12月14日电 (记者 吴兰)记者14日获悉，安徽工业大学等单位科研人员研发出一种新型催化剂，成功以二氧化碳和氢气直接合成液化石油气。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747887.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748439.shtml"
         },
         {
-          "date": "2026-12-13",
-          "title": "“国际纺都”浙江柯桥：20余万双手撑起一条产业链",
-          "summary": "中新网绍兴12月13日电 题：“国际纺都”浙江柯桥：20余万双手撑起一条产业链",
+          "date": "2026-12-14",
+          "title": "降本提速拓新径 沈阳家具产品 “跨境电商 + 中欧班列” 直发俄罗斯",
+          "summary": "中新网沈阳12月14日电 (记者 赵桂华)汽笛鸣响、集装箱整装待发！记者12月14日由沈阳市获悉，4个标准集装箱、两千余件钢制工具柜组件已于12月12日从中欧班列(沈阳)集结中心启程奔赴莫斯科。这是沈阳市家具品类首单通过“跨境电商9710+中欧班列”模式直发俄罗斯，标志着沈阳“跨境电商+产业带+中欧班列”规模化出海通道",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747886.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748440.shtml"
         },
         {
-          "date": "2026-12-13",
-          "title": "从宁波到迈阿密：一个集装箱的跨洋之旅，藏着中美的“大生意”",
-          "summary": "近日，在美国佛罗里达州迈阿密大都会区经营国际货运代理生意的刘伟手机不时响起。尽管年末并非货运旺季，但还是有不少客户联系他，希望把货物从中国运至美国。他一边核对船期，一边协调装箱、报关与转运细节。",
+          "date": "2026-12-14",
+          "title": "（乡村行·看振兴）浙江云和：一片箬叶兴畲乡 村企合作促共富",
+          "summary": "中新网丽水12月14日电(傅飞扬)初冬时节，走进位于浙江省丽水市云和县安溪畲族乡安溪村的箬叶共富工坊(下称“工坊”)，机器声伴着阵阵清香，清洗机、分选机等有序运转，一筐筐野生箬叶经过清水冲洗、毛刷除尘，正反两面干净鲜亮，打包装车后即可送往粽子生产企业的车间。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747871.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748414.shtml"
         },
         {
-          "date": "2026-12-13",
-          "title": "土山货不“土” 重庆苗乡在深山刨“薯”光",
-          "summary": "中新网重庆12月13日电 题：土山货不“土” 重庆苗乡在深山刨“薯”光",
+          "date": "2026-12-14",
+          "title": "品牌“破圈”服务“下地” 浙江玉环助农跑出共富加速度",
+          "summary": "中新网台州12月14日电(周健 曹思思 程舒青)近日清晨，位于浙江台州玉环市的玉环丁丁果园薄雾未散，枝头挂满沉甸甸的葡萄柚。玉环供销土特产推荐官江郅浩、彭超越早早抵达，麻利套上绿色马甲，从背包中取出云台、麦克风等设备，拉上果园负责人阮黎明穿梭于果树之间，把田间地头最真实的样貌搬上网络。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747841.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748416.shtml"
         },
         {
-          "date": "2026-12-13",
-          "title": "（乡村行·看振兴）福建泰宁建成种子加工共享平台 制种产业补链升级",
-          "summary": "中新网福建泰宁12月13日电 (熊明欢)近日，在福建省泰宁县朱口镇神后垅，县级种子加工共享平台车间机器轰鸣，收购、加工包装、仓储等功能区全线运转。这座共享平台，正为当地水稻制种产业补齐加工仓储短板，推动种业全链条升级。",
+          "date": "2026-12-14",
+          "title": "山西晋中出台20条措施促进民营经济高质量发展",
+          "summary": "中新网晋中12月14日电 (记者 杨杰英)12月14日，山西省晋中市召开《晋中市促进民营经济高质量发展若干措施》政策解读新闻发布会。晋中市发展和改革委员会党组书记、主任韩亮介绍，晋中市委、市政府于近日印发《晋中市促进民营经济高质量发展若干措施》，围绕政策支持、要素支撑、政务提质、服务保障四方面提出20条具体举措。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-13/10747844.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-14/10748413.shtml"
         }
       ]
     },
@@ -93,39 +93,39 @@
       "name": "中国新闻",
       "items": [
         {
-          "date": "2026-12-13",
-          "title": "审判日本战犯专题展在中国人民抗日战争纪念馆举办",
-          "summary": "中新社北京12月13日电 (记者 徐婧)12月13日是第十三个南京大屠杀死难者国家公祭日。“正义昭昭——审判日本战犯专题展”当天在位于北京卢沟桥畔的中国人民抗日战争纪念馆开幕，通过160余张历史图片和15件(套)珍贵文物，真实反映世界反法西斯战争胜利后，国际社会对日本战犯开展正义审判的完整历史。",
+          "date": "2026-12-14",
+          "title": "中国建设银行广东省分行副行长麦文盛接受审查调查",
+          "summary": "中新网12月14日电 据中央纪委国家监委驻中国建设银行纪检监察组、浙江省纪委监委消息：中国建设银行广东省分行党委副书记、副行长麦文盛涉嫌严重违纪违法，主动投案，目前正接受中央纪委国家监委驻中国建设银行纪检监察组纪律审查和浙江省监察委员会监察调查。",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747883.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748447.shtml"
         },
         {
-          "date": "2026-12-13",
-          "title": "黄河兰州段渐成国际候鸟“休闲乐园”",
-          "summary": "中新社兰州12月13日电 (记者 冯志军 高莹)12月中旬，黄河兰州段的水面渐显平缓而清澈，自北方来此越冬的大批国际候鸟迎来迁徙高峰，它们或在水中自在游弋、觅食休憩，或成群掠过水面，在芦苇与滩涂间起落。经过多年生态修复与治理，兰州黄河畔渐成国际候鸟的“休闲乐园”。",
+          "date": "2026-12-14",
+          "title": "中央组织部从代中央管理党费中划拨7000万元用于支持甘肃、宁夏2省区抗震救灾工作",
+          "summary": "新华社北京12月14日电 为贯彻落实习近平总书记重要指示精神，近日，中央组织部从代中央管理党费中划拨专项资金7000万元，用于支持甘肃、宁夏2省区抗震救灾工作。",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747881.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748434.shtml"
         },
         {
-          "date": "2026-12-13",
-          "title": "以色列特拉维夫同时爆发支持和反对新政府示威",
-          "summary": "中新社北京12月13日电 综合消息：以色列中部城市特拉维夫12日晚同时举行支持新政府和反对新政府的示威活动。以色列警方13日通报称，5名警察在示威活动引发的骚乱中受伤，30名示威者被逮捕。",
+          "date": "2026-12-14",
+          "title": "韩国前行政安全部长官李祥敏涉内乱案被判有期徒刑9年",
+          "summary": "中新社首尔12月14日电 (金旭 陈艺玲)韩国大法院(最高法院)14日就韩国前行政安全部长官李祥敏涉内乱案作出终审判决，李祥敏被判处有期徒刑9年。",
           "source": "中国新闻网·国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-13/10747882.shtml"
+          "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748430.shtml"
         },
         {
-          "date": "2026-12-13",
-          "title": "12·13特写：记忆为炬，时间为证",
-          "summary": "中新社南京12月13日电 题：12·13特写：记忆为炬，时间为证",
+          "date": "2026-12-14",
+          "title": "经纬线·习近平主席在G20讲述的中国故事",
+          "summary": "“中国得益于改革开放，中国将坚定不移沿着这条路走下去”“弱鸟是可以先飞、高飞的”……回顾习近平主席在G20峰会上发表的重要讲话，一个个中国故事打动人心、引发共鸣。“中国可以成功，其他发展中国家同样可以成功”，跟随习近平主席的讲述，感受中国经验给世界带来的信心与启迪。",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747878.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748372.shtml"
         },
         {
-          "date": "2026-12-13",
-          "title": "“南京大屠杀”正在日本消失",
-          "summary": "从历史教科书到公共展陈",
+          "date": "2026-12-14",
+          "title": "聚焦中央经济工作会议丨中央财办有关负责同志详解2026年中央经济工作会议精神",
+          "summary": "新华社北京12月14日电 题：中央财办有关负责同志详解2026年中央经济工作会议精神",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-13/10747867.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-14/10748425.shtml"
         }
       ]
     },
@@ -134,39 +134,39 @@
       "name": "世界新闻",
       "items": [
         {
-          "date": "2026-12-13",
-          "title": "What we know about the deadly Serbia factory blast",
-          "summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 11 people and injured hundreds.",
+          "date": "2026-12-14",
+          "title": "Nigeria ranks world's second-deadliest conflict nation after Ukraine",
+          "summary": "Violence has also raised concerns ahead of the January 2027 presidential election.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-13",
-          "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
-          "summary": "The BBC's Tom Bateman looks at the impact of the Trump administration's so-called third country deportations programme, which deports migrants to countries they",
+          "date": "2026-12-14",
+          "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+          "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-13",
-          "title": "Escaped tiger recaptured alive in India after a week on loose",
-          "summary": "The escaped tiger triggered an intensive search using elephants, armed commandos, thermal drones and even live goats.",
+          "date": "2026-12-14",
+          "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+          "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6eq4ee2e997o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-13",
-          "title": "'It was never my intention to be patriarchal': Karan Johar on Kabhi Khushi Kabhie Gham at 25",
-          "summary": "The BBC speaks to Karan Johar as his epic Bollywood family drama celebrates its 25th anniversary.",
+          "date": "2026-12-14",
+          "title": "Scores killed as earthquake strikes mountainous Chinese region",
+          "summary": "Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm8682d68nl6o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-13",
-          "title": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
-          "summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
+          "date": "2026-12-14",
+          "title": "Burnham will call out Putin if he joins G20 via video",
+          "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -176,38 +176,38 @@
       "items": [
         {
           "date": "GitHub Trending",
-          "title": "tiann/iDroid（⭐ 10729）",
+          "title": "tiann/iDroid（⭐ 12237）",
           "summary": "Open an app. You're in iOS.",
           "source": "GitHub",
           "url": "https://github.com/tiann/iDroid"
         },
         {
           "date": "GitHub Trending",
-          "title": "51bodila/all-uncensored-ai（⭐ 5988）",
+          "title": "51bodila/all-uncensored-ai（⭐ 6469）",
           "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
           "source": "GitHub",
           "url": "https://github.com/51bodila/all-uncensored-ai"
         },
         {
           "date": "GitHub Trending",
-          "title": "RitOnchain/awesome-claude-trading（⭐ 4482）",
+          "title": "RitOnchain/awesome-claude-trading（⭐ 4542）",
           "summary": "Curated list of awesome Claude trading resources.",
           "source": "GitHub",
           "url": "https://github.com/RitOnchain/awesome-claude-trading"
         },
         {
           "date": "GitHub Trending",
-          "title": "51bodila/quant-trading-math（⭐ 3694）",
+          "title": "51bodila/quant-trading-math（⭐ 3848）",
           "summary": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
           "source": "GitHub",
           "url": "https://github.com/51bodila/quant-trading-math"
         },
         {
           "date": "GitHub Trending",
-          "title": "Misakago/langcore-live2d-studio（⭐ 3009）",
-          "summary": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+          "title": "anshpay/simbox（⭐ 3253）",
+          "summary": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
           "source": "GitHub",
-          "url": "https://github.com/Misakago/langcore-live2d-studio"
+          "url": "https://github.com/anshpay/simbox"
         }
       ]
     }
@@ -222,17 +222,17 @@
     },
     {
       "channel": "文昭思绪飞扬",
-      "desc": "甲醛白菜、硫磺竹筍、假牛肉、地溝油……中國食品安全醜聞，為何二十多年來屢禁不止？從「科技與狠活」，到中南海神秘的特供農場，揭開食品造假背後的利益鏈與制度黑幕。當",
-      "video": "管食品安全的人，自己吃什麼？甲醛白菜、地溝油為何查了又有？【文昭思緒飛揚600】",
+      "desc": "*注：片中所引用的關於中國癌症發病率的統計數據，來自National Library of Medicine :Cancer incidence and mor",
+      "video": "中國管食品安全的人，自己吃什麼？甲醛白菜、地溝油為何查了又有？【文昭思緒飛揚600】",
       "date": "2026-12-13",
       "url": "https://www.youtube.com/watch?v=xYBhsUnqQJo"
     },
     {
       "channel": "夸克说",
-      "desc": "谷爱凌回应梁杰才案，强调团结、反对分裂。可为什么这番话，让我想起了熟悉的“大局为重”？与此同时，我请ChatGPT处理上期稿件，发现观点被删改；那期节目上传Yo",
-      "video": "AI篡改我的稿子，YouTube给我黄标：梁杰才之死，为何总有人劝你大局为重？取消文化在取消谁的发言资格？夸克说|誇克说",
-      "date": "2026-12-11",
-      "url": "https://www.youtube.com/watch?v=44Nb0K1iWgE"
+      "desc": "东京地铁站推人案之后，净多与五岳散人对“华人该不该道歉”给出了不同的说法。没有义务道歉，是否等于不该道歉？犯罪率表格，能解释一个社会的恐惧吗？这期从两人的原话和",
+      "video": "东京地铁站推人案：净多与五岳散人谁说得对？海外华人该怎么做，才不会被中共收割？夸克说|誇克说",
+      "date": "2026-12-13",
+      "url": "https://www.youtube.com/watch?v=ppAWiFwnGQI"
     },
     {
       "channel": "May Fit",
