@@ -1,9 +1,9 @@
 {
-  "issueDate": "2026-12-16",
-  "generatedAt": "2026-12-16T10:01:12.179Z",
+  "issueDate": "2026-12-17",
+  "generatedAt": "2026-12-17T02:56:03.276Z",
   "focus": {
     "title": "今日要览：4 个类目共 20 条更新",
-    "body": "【AI 最新信息】Meta brings Muse to India after forcing Instinct off WhatsApp\n【金融新闻】辽宁铁岭立足区位优势打造区港直通模式\n【中国新闻】台湾退休教师区桂芝痛批“去中国化”课纲：让岛内学生分不清刘邦和刘备\n【世界新闻】Trump closes G20 summit saying Putin wants a deal, but Zelensky does not"
+    "body": "【AI 最新信息】Meta&#8217;s Muse can now make images and videos, so brace for holiday AI slop\n【金融新闻】中国人寿获“金标杆·新金融竞争力”“21世纪金融竞争力优秀案例”等多项荣誉\n【中国新闻】早期宇宙形成恒星为何大很多？天文研究发现迄今最贫金属星系揭秘\n【世界新闻】Two catchy songs, one familiar tune and a $10m dispute"
   },
   "categories": [
     {
@@ -11,39 +11,39 @@
       "name": "AI 最新信息",
       "items": [
         {
+          "date": "2026-12-17",
+          "title": "Meta&#8217;s Muse can now make images and videos, so brace for holiday AI slop",
+          "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+        },
+        {
+          "date": "2026-12-17",
+          "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+          "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce comp",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+        },
+        {
           "date": "2026-12-16",
-          "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
-          "summary": "Muse app will be available only on iOS in India at launch",
+          "title": "Google launches Titanium, its first dedicated frontier cyber model",
+          "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, t",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
+          "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
         },
         {
-          "date": "2026-12-15",
-          "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
-          "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+          "date": "2026-12-16",
+          "title": "State AGs say they don’t need new laws to rein in frontier AI",
+          "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rathe",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+          "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
         },
         {
-          "date": "2026-12-15",
-          "title": "Goodfire, one of OpenAI&#8217;s safety auditors, raises $200M at $2.1B valuation",
-          "summary": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+          "date": "2026-12-16",
+          "title": "The unfolding Jensen Huang scandal: a timeline",
+          "summary": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
-        },
-        {
-          "date": "2026-12-15",
-          "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
-          "summary": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision ",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
-        },
-        {
-          "date": "2026-12-15",
-          "title": "A new kind of cyberattack is targeting coding agents",
-          "summary": "The virus works by altering a target's configuration files, which are read every time an AI agent begins a session.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+          "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/"
         }
       ]
     },
@@ -52,39 +52,39 @@
       "name": "金融新闻",
       "items": [
         {
-          "date": "2026-12-16",
-          "title": "辽宁铁岭立足区位优势打造区港直通模式",
-          "summary": "中新网铁岭12月16日电 (王翕瞳)在铁岭保税物流中心，正在装货的中欧班列将于19日出发，经满洲里口岸驶往俄罗斯首都莫斯科。",
+          "date": "2026-12-17",
+          "title": "中国人寿获“金标杆·新金融竞争力”“21世纪金融竞争力优秀案例”等多项荣誉",
+          "summary": "近日，中国人寿保险股份有限公司(以下简称“中国人寿”，股票代码：601628.SH，2628.HK)斩获多项荣誉。在南方周末新金融大会发布的“金标杆·新金融竞争力测评”中，该公司位列“新金融力量寿险TOP5”，寿险数智理赔新范式荣获“年度新金融创新案例”；在《21世纪经济报道》发布的“21世纪金融竞争力优秀案例(202",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749859.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750146.shtml"
         },
         {
-          "date": "2026-12-16",
-          "title": "湖南新田红皮萝卜带动农户增收 种出乡村振兴好光景",
-          "summary": "中新网永州12月16日电(唐小晴 黄新 谢欣怡 邓茜丹)俗话说，冬吃萝卜夏吃姜。萝卜富含多种微量元素，是秋冬时节广受市民青睐的健康蔬菜。时下，湖南永州市新田县骥村镇的红皮萝卜迎来集中采收季，村民们忙着采收萝卜，田间地头处处洋溢着“红红火火”的丰收喜悦。",
+          "date": "2026-12-17",
+          "title": "护航企业出海 联通内外市场：交通银行锻造跨境金融新优势",
+          "summary": "刚刚闭幕的中央经济工作会议明确提出，推进百年变局下高水平对外开放，深入实施贸易投资一体化战略，健全海外综合服务体系，稳步推进人民币国际化，高质量共建“一带一路”，为下一阶段对外开放工作划定了清晰方向。随着中国企业从“商品出口”向“全球产业链布局”升级，跨境经营早已不止于一笔订单的汇款结算，融资调度、汇率避险、跨区域资金",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749865.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750144.shtml"
         },
         {
-          "date": "2026-12-16",
-          "title": "封关一年，海南民企享“获得感”",
-          "summary": "中新网海南澄迈12月16日电 题：封关一年，海南民企享“获得感”",
+          "date": "2026-12-17",
+          "title": "12月17日央行开展2625亿元隔夜逆回购操作",
+          "summary": "中新网12月17日电 据中国人民银行网站消息，2026年12月17日中国人民银行以固定利率、数量招标方式开展了2625亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下：",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749863.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750135.shtml"
         },
         {
-          "date": "2026-12-16",
-          "title": "聚焦AI落地与风险防控 资管大模型应用指南在上海发布",
-          "summary": "中新社上海12月16日电 (记者 李姝徵)《上海全球金融科技中心建设——资产管理大模型应用实践与指南2026》16日在沪发布，为资管机构应用人工智能、防范相关风险提供实践参考。",
+          "date": "2026-12-17",
+          "title": "11月国民经济成绩单公布 “新”在哪里？“优”在何处？",
+          "summary": "国家统计局15日公布消息，11月份，我国经济运行总体平稳，动能向新、结构向优态势明显。如何看待11月国民经济成绩单？“新”在哪里？“优”在何处？",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749845.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750124.shtml"
         },
         {
-          "date": "2026-12-16",
-          "title": "最新《世界品牌500强》：中国品牌入选数居第三",
-          "summary": "中新社香港12月16日电 最新发布的《世界品牌500强》研究报告显示，中国48个品牌上榜，数量居第三位，仅次于美国的188个和法国的50个。",
+          "date": "2026-12-17",
+          "title": "12月17日人民币对美元中间价报6.7087 下调26个基点",
+          "summary": "中新网12月17日电 据中国外汇交易中心网站消息，中国人民银行授权中国外汇交易中心公布，2026年12月17日银行间外汇市场人民币汇率中间价为：1美元对人民币6.7087元，下调26个基点。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-16/10749858.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750106.shtml"
         }
       ]
     },
@@ -93,39 +93,39 @@
       "name": "中国新闻",
       "items": [
         {
-          "date": "2026-12-16",
-          "title": "台湾退休教师区桂芝痛批“去中国化”课纲：让岛内学生分不清刘邦和刘备",
-          "summary": "中新网12月16日电(燕新台)“刘邦、刘备分不清楚，赤壁之战跟楚汉相争混在一起……只要稍微读过历史的人，怎么可能搞错？可在台湾，的确就会出现这样的情况，而且是在最好的高中里。”15日，台湾退休教师区桂芝受访时直指民进党当局推动“去中国化”课纲造成的恶果。",
-          "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749840.shtml"
+          "date": "2026-12-17",
+          "title": "早期宇宙形成恒星为何大很多？天文研究发现迄今最贫金属星系揭秘",
+          "summary": "中新网北京12月17日电 (记者 孙自法)为何早期宇宙形成的恒星比近期形成的恒星要大得多？天文学家最新研究发现来自宇宙大爆炸后10亿年、迄今所知最贫金属星系，为破解这一宇宙谜题提供了直接证据。",
+          "source": "中国新闻网·国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750174.shtml"
         },
         {
-          "date": "2026-12-16",
-          "title": "航空工业沈阳所高级工程师于浩：把战鹰送上蓝天，让报国基因代代相传",
-          "summary": "总师面对面·大思政课",
-          "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749759.shtml"
+          "date": "2026-12-17",
+          "title": "日本扩军野心盯上民企 “军产官学复合体”持续扩张引警惕",
+          "summary": "视频丨日本扩军野心盯上民企 “军产官学复合体”持续扩张引警惕",
+          "source": "中国新闻网·国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750158.shtml"
         },
         {
-          "date": "2026-12-16",
-          "title": "“文气”融入烟火气 台胞南京访古寻“新”",
-          "summary": "“触摸六朝古都的千年文脉，对我今后参与两岸交流带来很多启发。”“作为文旅从业者，体验当地文化消费新场景，为我们投身两岸融合发展提供了新的思路。”12月11日至13日，北京市台联举办的2026年在京台籍中青年社会实践活动走进江苏南京。为期三天的行程结束时，20余名在京台胞分享访古探今的收获，共话文化传承、融合发展等两岸交",
+          "date": "2026-12-17",
+          "title": "展览场馆服务两项新国标发布 明年3月起实施",
+          "summary": "记者今天了解到，市场监管总局修订发布《展览场馆服务管理规范》《展览物流服务基本要求》两项国家标准，新版标准将于2027年3月1日起实施。",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749829.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750171.shtml"
         },
         {
-          "date": "2026-12-16",
-          "title": "微视频｜月季连中美 情越太平洋",
-          "summary": "视频：微视频｜月季连中美 情越太平洋来源：新华社",
+          "date": "2026-12-17",
+          "title": "湖南省生态环境厅原党组副书记、副厅长黄宇被“双开”",
+          "summary": "中新网12月17日电 据湖南省纪委监委消息：经湖南省委批准，湖南省纪委监委对湖南省生态环境厅原党组副书记、副厅长黄宇严重违纪违法问题进行了立案审查调查。",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749797.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-17/10750148.shtml"
         },
         {
-          "date": "2026-12-16",
-          "title": "农工党长春市委会“百千万健康工程”4年惠及近5万人次",
-          "summary": "中新网长春12月16日电 (记者 郭佳)让大医院专家走进社区、县区医院，为群众提供免费诊疗；在义诊之外，为基层医务工作者开展业务指导；进一步推动三甲医院与县区医疗机构建立长期合作……近年来，农工党长春市委会通过“百千万健康工程”，探索将医疗人才优势转化为基层健康服务能力。",
-          "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749831.shtml"
+          "date": "2026-12-17",
+          "title": "中柬音乐交流专场活动在柬埔寨金边举行",
+          "summary": "中新网金边12月17日电(张安琪 杨强)当地时间16日，“澜湄民心相通·中柬音乐交流专场”在柬埔寨王家农业大学举行，柬农林渔业部副国务秘书苏恩·塞雷、王家农业大学校长吴文檀，以及该校师生和各界代表约500人出席活动。",
+          "source": "中国新闻网·国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-17/10750160.shtml"
         }
       ]
     },
@@ -134,39 +134,39 @@
       "name": "世界新闻",
       "items": [
         {
-          "date": "2026-12-16",
-          "title": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-          "summary": "As the two-day event came to a close, Ukraine dominated discussions but there was little progress on AI regulation.",
+          "date": "2026-12-17",
+          "title": "Two catchy songs, one familiar tune and a $10m dispute",
+          "summary": "The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use his song Somebody That I Used to Know.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-16",
-          "title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
-          "summary": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise.",
+          "date": "2026-12-17",
+          "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+          "summary": "Radhika was 10 when the BBC first met her in India's Jharkhand state in 2021. Five years on, she still struggles to read.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-16",
-          "title": "Why Trump's G20 press conference remarks matter for Ukraine",
-          "summary": "BBC's Tom Bateman was in the room for US President's news conference as the final day in Florida drew to a close.",
+          "date": "2026-12-17",
+          "title": "Young Africans hired to play video games for Chinese players",
+          "summary": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/cmlyw0z38xzqo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-16",
-          "title": "G20 exposes rifts between Trump and allies on Russia",
-          "summary": "The BBC's Sarah Smith highlights key moments from the summit - and the disagreements that surfaced between the US and its closest partners.",
+          "date": "2026-12-17",
+          "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+          "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-16",
-          "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
-          "summary": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum.",
+          "date": "2026-12-17",
+          "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+          "summary": "New documents released by the Cabinet Office shed light on Tony Blair's dealings with global leaders.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -176,38 +176,38 @@
       "items": [
         {
           "date": "GitHub Trending",
-          "title": "walidboulanouar/freefall（⭐ 12113）",
+          "title": "walidboulanouar/freefall（⭐ 19362）",
           "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
           "source": "GitHub",
           "url": "https://github.com/walidboulanouar/freefall"
         },
         {
           "date": "GitHub Trending",
-          "title": "51bodila/all-uncensored-ai（⭐ 7068）",
-          "summary": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+          "title": "saadkamal/opensky（⭐ 3150）",
+          "summary": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
           "source": "GitHub",
-          "url": "https://github.com/51bodila/all-uncensored-ai"
+          "url": "https://github.com/saadkamal/opensky"
         },
         {
           "date": "GitHub Trending",
-          "title": "RitOnchain/awesome-free-ai-apis（⭐ 3018）",
-          "summary": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
-          "source": "GitHub",
-          "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
-        },
-        {
-          "date": "GitHub Trending",
-          "title": "ACE-Music/ACE-Music-V1-Flash（⭐ 2812）",
+          "title": "ACE-Music/ACE-Music-V1-Flash（⭐ 2960）",
           "summary": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
           "source": "GitHub",
           "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
         },
         {
           "date": "GitHub Trending",
-          "title": "anomalyco/blood（⭐ 2151）",
+          "title": "anomalyco/blood（⭐ 2274）",
           "summary": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
           "source": "GitHub",
           "url": "https://github.com/anomalyco/blood"
+        },
+        {
+          "date": "GitHub Trending",
+          "title": "petergpt/cpp-3d-styles（⭐ 2115）",
+          "summary": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+          "source": "GitHub",
+          "url": "https://github.com/petergpt/cpp-3d-styles"
         }
       ]
     }
@@ -243,10 +243,10 @@
     },
     {
       "channel": "盈夏AI轻创业",
-      "desc": "哈喽大家好，我是盈夏，专注研究如何用最新科技让普通人也能轻松搞钱。  你是不是也遇到过这种情况？  辛辛苦苦做的视频，发出去只有几十个播放量，订阅不涨，YouT",
-      "video": "【警告⚠️】这9个YouTube设置没用AI优化，频道永远没流量！教你AI快速优化 AI赚钱 AI做Youtube AI创业 AI副业 Youtube频道 AI搞钱 自媒体 个人IP",
-      "date": "2026-12-11",
-      "url": "https://www.youtube.com/watch?v=mG8pJ5thrJA"
+      "desc": "哈喽大家好，我是盈夏，专注研究如何用最新科技让普通人也能轻松搞钱。  你是不是还在用 ChatGPT 写写文案、翻译文章、查查资料？  但现在的 ChatGPT",
+      "video": "ChatGPT最新全能使用手册！核心必学15个核心用法+最全场景实测 Dot, Work, Codex, Skills 一次学会，从小白到高手！零基础也能用它赚钱 AI赚钱 6.3 Astra",
+      "date": "2026-12-16",
+      "url": "https://www.youtube.com/watch?v=To6_dTjbiVQ"
     },
     {
       "channel": "李厂长来了",
