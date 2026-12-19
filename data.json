@@ -1,9 +1,9 @@
 {
-  "issueDate": "2026-12-18",
-  "generatedAt": "2026-12-18T01:52:15.934Z",
+  "issueDate": "2026-12-19",
+  "generatedAt": "2026-12-19T01:48:08.702Z",
   "focus": {
     "title": "今日要览：4 个类目共 20 条更新",
-    "body": "【AI 最新信息】Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it\n【金融新闻】12月18日央行开展2465亿元隔夜逆回购操作\n【中国新闻】专属通道上线 我国首个科考船专用口岸今天落地启用\n【世界新闻】Analysis: Trump faces onslaught from Congress in preview of what's to come"
+    "body": "【AI 最新信息】a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse\n【金融新闻】三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况\n【中国新闻】纪念黄纬禄院士诞辰110周年座谈会在北京举办\n【世界新闻】'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony"
   },
   "categories": [
     {
@@ -12,38 +12,38 @@
       "items": [
         {
           "date": "2026-12-18",
-          "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-          "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+          "title": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
+          "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+          "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
         },
         {
           "date": "2026-12-18",
-          "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-          "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+          "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+          "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
+          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
         },
         {
-          "date": "2026-12-17",
-          "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-          "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims ",
+          "date": "2026-12-18",
+          "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+          "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of deve",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+          "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
         },
         {
-          "date": "2026-12-17",
-          "title": "Mercor acknowledges customers paused projects after security incident",
-          "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
+          "date": "2026-12-18",
+          "title": "OpenAI adds live video chat to ChatGPT",
+          "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
         },
         {
-          "date": "2026-12-17",
-          "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
-          "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put",
+          "date": "2026-12-18",
+          "title": "Thinking Machines launches its real-time AI model in limited preview",
+          "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/"
+          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
         }
       ]
     },
@@ -52,39 +52,39 @@
       "name": "金融新闻",
       "items": [
         {
-          "date": "2026-12-18",
-          "title": "12月18日央行开展2465亿元隔夜逆回购操作",
-          "summary": "中新网12月18日电 据中国人民银行网站消息，2026年12月18日中国人民银行以固定利率、数量招标方式开展了2465亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下：",
+          "date": "2026-12-19",
+          "title": "三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况",
+          "summary": "中新网12月19日电 据“工信微报”微信公众号消息，针对网络反映的尊界V800汽车制动踏板总成支架断裂问题，2026年10月15日，工业和信息化部、中央网信办、市场监管总局(以下统称三部门)在前期调查工作基础上，成立联合调查组，认真细致开展核查和技术分析论证，形成了调查结论。现通报如下：",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750789.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751474.shtml"
         },
         {
-          "date": "2026-12-18",
-          "title": "12月18日人民币对美元中间价报6.7060 上调27个基点",
-          "summary": "中新网12月18日电 据中国外汇交易中心网站消息，中国人民银行授权中国外汇交易中心公布，2026年12月18日银行间外汇市场人民币汇率中间价为：1美元对人民币6.7060元，上调27个基点。",
+          "date": "2026-12-19",
+          "title": "拖鞋也引入AI了？全国每10双棉拖就有8双产自慈溪，探访中国拖鞋之乡",
+          "summary": "什么是当代年轻人的松弛感？",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750787.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751468.shtml"
         },
         {
-          "date": "2026-12-18",
-          "title": "九部门印发《国家人形机器人产业标准体系建设指南（2026版）》",
-          "summary": "中新网12月18日电 据工信部网站消息，12月18日，工业和信息化部、中央网信办、国家发展改革委、民政部、交通运输部、文化和旅游部、国家卫生健康委、市场监管总局、国家数据局九部门印发《国家人形机器人产业标准体系建设指南(2026版)》。",
+          "date": "2026-12-19",
+          "title": "西藏政银联合发布“非遗振兴贷” 现场首次授信金额达1.2亿元",
+          "summary": "中新网拉萨12月19日电 (卢鑫)18日，西藏自治区文化和旅游厅与中国农业银行西藏自治区分行在拉萨联合举行“非遗振兴贷”发布仪式。发布会现场还举行了现场授信仪式，现场首次授信53笔，金额达1.2亿元(人民币，下同)。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750785.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751467.shtml"
         },
         {
-          "date": "2026-12-18",
-          "title": "千万别错过！多项民生补贴12月底即将截止申报",
-          "summary": "最近",
+          "date": "2026-12-19",
+          "title": "封关一年，中外学者建言海南自贸港提速开放",
+          "summary": "中新网海口12月19日电 (记者 王子谦)12月18日，海南自贸港全岛封关运作满一年。一年来，海南从“搭建制度框架”迈入“优化制度、落地见效”新阶段。立足新起点，多位学者建言海南如何提速制度型开放，加快吸引全球优质要素集聚，更好为中国高水平开放探路。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750788.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751460.shtml"
         },
         {
-          "date": "2026-12-17",
-          "title": "中国把发展承诺变成全球增量",
-          "summary": "“中国真了不起。”",
+          "date": "2026-12-19",
+          "title": "“剧宿”火了！住酒店还能当演员？",
+          "summary": "29年前，电影《甲方乙方》讲述了几名普通人不惜花重金，在“好梦一日游”公司帮助下圆一天角色扮演梦的故事。如今，一种名为“剧宿”的沉浸式文旅新业态在年轻消费群体中迅速走红。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-18/10750757.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751454.shtml"
         }
       ]
     },
@@ -93,39 +93,39 @@
       "name": "中国新闻",
       "items": [
         {
-          "date": "2026-12-18",
-          "title": "专属通道上线 我国首个科考船专用口岸今天落地启用",
-          "summary": "今天(18日)，我国首个科考船专用口岸在青岛港“梦想”号北部码头落地启用，并将迎来口岸开放后首艘入关船舶——“向阳红01”科考船，这标志着科考船出入境从此拥有了“专属通道”。",
+          "date": "2026-12-19",
+          "title": "纪念黄纬禄院士诞辰110周年座谈会在北京举办",
+          "summary": "中新网北京12月19日电 (记者 马帅莎)12月18日，是“两弹一星”元勋、中国科学院院士黄纬禄诞辰110周年纪念日。中国航天科工二院当天在北京举办纪念黄纬禄院士诞辰110周年座谈会。",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750798.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751477.shtml"
         },
         {
-          "date": "2026-12-18",
-          "title": "九部门印发《国家人形机器人产业标准体系建设指南（2026版）》",
-          "summary": "12月18日，工业和信息化部等九部门印发《国家人形机器人产业标准体系建设指南(2026版)》。指南提出，到2028年，建成系统科学、协调配套的人形机器人产业标准体系，完成至少100项关键标准制定，开展标准宣贯和实施推广的企事业单位超过200家，为人形机器人产业高质量发展提供坚实支撑。",
+          "date": "2026-12-19",
+          "title": "中国成功发射遥感五十号05星",
+          "summary": "中新社北京12月19日电 (记者 马帅莎)据中国航天科技集团消息，北京时间12月19日1时12分，中国在太原卫星发射中心使用长征六号改运载火箭，成功将遥感五十号05星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-18/10750783.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751478.shtml"
         },
         {
-          "date": "2026-12-18",
-          "title": "美参众两院推翻特朗普对公开更多爱泼斯坦案文件法案的否决",
-          "summary": "中新社华盛顿12月17日电 (记者 沙晗汀)美国国会参议院和众议院当地时间17日均投票推翻美国总统特朗普对公开更多爱泼斯坦案文件法案的否决，这意味着该法案将成为法律。",
+          "date": "2026-12-19",
+          "title": "新“安保三文件”遭多方批评：日本民众集会 抗议政府“罔顾民生”",
+          "summary": "中新网12月19日电 综合报道，日本政府18日召开内阁会议，正式通过旨在进一步扩军备武的新版“安保三文件”，提出推动所谓“防卫力变革”，谋求增强持续作战能力，并称将研究是否引进核动力潜艇。这一动向引发日本国内担忧和国际社会高度警惕。",
           "source": "中国新闻网·国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750740.shtml"
+          "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751480.shtml"
         },
         {
-          "date": "2026-12-18",
-          "title": "美国30年期贷款利率降至7.15% 为5周来最低值",
-          "summary": "中新社华盛顿12月17日电 (记者 沙晗汀)美国住房金融机构房地美(Freddie Mac)当地时间17日公布数据显示，美国30年期固定抵押贷款平均利率降至7.15%，是近5周以来的最低值。",
-          "source": "中国新闻网·国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750762.shtml"
+          "date": "2026-12-19",
+          "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车",
+          "summary": "日前，安徽江淮汽车集团股份有限公司根据《缺陷汽车产品召回管理条例》、《缺陷汽车产品召回管理条例实施办法》的要求，向国家市场监督管理总局备案了召回计划。",
+          "source": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751473.shtml"
         },
         {
-          "date": "2026-12-18",
-          "title": "法国出生大熊猫双胞胎“欢黎黎”和“圆嘟嘟”启程回国",
-          "summary": "中新社巴黎12月17日电 (记者 李洋)法国出生的大熊猫双胞胎“欢黎黎”和“圆嘟嘟”当地时间17日启程回国。",
-          "source": "中国新闻网·国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-18/10750766.shtml"
+          "date": "2026-12-19",
+          "title": "“尊界V800事件”调查结果发布 总台记者独家采访检验机构",
+          "summary": "日前，国内某平台发布视频，三台尊界V800在每小时100公里到0紧急制动测试中，出现制动踏板支架断裂，迅速引发广泛关注。今天，工业和信息化部、中央网信办、市场监管总局联合成立的调查组公布了此次事件的调查结果。",
+          "source": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751472.shtml"
         }
       ]
     },
@@ -134,39 +134,39 @@
       "name": "世界新闻",
       "items": [
         {
-          "date": "2026-12-18",
-          "title": "Analysis: Trump faces onslaught from Congress in preview of what's to come",
-          "summary": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like",
+          "date": "2026-12-19",
+          "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+          "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-18",
-          "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
-          "summary": "Inés Mendoza's family said she died because of trauma she suffered due to her work as a moderator.",
+          "date": "2026-12-19",
+          "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+          "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cjdx13drg319o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-18",
-          "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
-          "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+          "date": "2026-12-19",
+          "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+          "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-18",
-          "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
-          "summary": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
+          "date": "2026-12-19",
+          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+          "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-18",
-          "title": "Amazon versus Walmart – the race for faster delivery",
-          "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+          "date": "2026-12-19",
+          "title": "A little boy's thank you letter takes this Indian film to Oscars",
+          "summary": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -176,38 +176,38 @@
       "items": [
         {
           "date": "GitHub Trending",
-          "title": "walidboulanouar/freefall（⭐ 26145）",
+          "title": "walidboulanouar/freefall（⭐ 30766）",
           "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
           "source": "GitHub",
           "url": "https://github.com/walidboulanouar/freefall"
         },
         {
           "date": "GitHub Trending",
-          "title": "saadkamal/opensky（⭐ 4873）",
+          "title": "anthropics/rattle（⭐ 9206）",
+          "summary": "（该仓库未填写描述）",
+          "source": "GitHub",
+          "url": "https://github.com/anthropics/rattle"
+        },
+        {
+          "date": "GitHub Trending",
+          "title": "saadkamal/opensky（⭐ 5703）",
           "summary": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
           "source": "GitHub",
           "url": "https://github.com/saadkamal/opensky"
         },
         {
           "date": "GitHub Trending",
-          "title": "anomalyco/blood（⭐ 2390）",
-          "summary": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-          "source": "GitHub",
-          "url": "https://github.com/anomalyco/blood"
-        },
-        {
-          "date": "GitHub Trending",
-          "title": "lymvista/DeskDive（⭐ 2320）",
+          "title": "lymvista/DeskDive（⭐ 3345）",
           "summary": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
           "source": "GitHub",
           "url": "https://github.com/lymvista/DeskDive"
         },
         {
           "date": "GitHub Trending",
-          "title": "azakhary/humanoit（⭐ 1642）",
-          "summary": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+          "title": "jonathanmuller/NoModem（⭐ 2517）",
+          "summary": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
           "source": "GitHub",
-          "url": "https://github.com/azakhary/humanoit"
+          "url": "https://github.com/jonathanmuller/NoModem"
         }
       ]
     }
@@ -223,16 +223,16 @@
     {
       "channel": "文昭思绪飞扬",
       "desc": "宇宙之外究竟有什麼？如果人類乘坐超光速飛船，抵達可觀測宇宙邊緣，將會看到怎樣的景象？  從愛因斯坦的無邊界宇宙、林德的永恆暴脹理論，到霍金生前最後一篇宇宙學論文",
-      "video": "飛到宇宙的盡頭，你會看到什麼？霍金最後的遺作，想告訴我們什麼？【文昭思緒飛揚601】",
+      "video": "飛到宇宙的外面，你會看到什麼？霍金最後的遺作，竟然與佛經相通！【文昭思緒飛揚601】",
       "date": "2026-12-18",
       "url": "https://www.youtube.com/watch?v=3udR4Vg9mDE"
     },
     {
       "channel": "夸克说",
-      "desc": "美国政府搜查龙泉寺，神韵前演员提出的种种指控，再次把李洪志和法轮功推到聚光灯下。扣护照、不让谈恋爱、生病靠意志力硬扛——这些规矩，为什么不少中国人听着格外熟悉？",
-      "video": "美国搜查龙泉寺：法轮功的那些规矩，咱们小时候不都经历过吗？夸克说|誇克说",
-      "date": "2026-12-15",
-      "url": "https://www.youtube.com/watch?v=gTqMvMI3aOA"
+      "desc": "AI抢饭碗，让许多人重新打量考公、考编和国企工作。BBC《上岸》里，花钱求稳的年轻人碰了壁；冯骥谈AI的一番话，又引出了“睡大觉”的争论。同样面对技术变化，有人",
+      "video": "AI时代，中国年轻人还有必要考公考编吗？夸克说|誇克说",
+      "date": "2026-12-18",
+      "url": "https://www.youtube.com/watch?v=ucMzapyA6VQ"
     },
     {
       "channel": "May Fit",
@@ -250,10 +250,10 @@
     },
     {
       "channel": "李厂长来了",
-      "desc": "📝 ChatGPT Dots 快速上手指南：https://pages.lichangzhang.ai/chatgptdots  🚀 想进一步搭建适合自己工",
-      "video": "ChatGPT Dots 新手教學，15 分鐘學會！",
-      "date": "2026-12-12",
-      "url": "https://www.youtube.com/watch?v=m-rrJG0hk_Y"
+      "desc": "🚀 想进一步搭建适合自己工作和生意的AI自动化系统？欢迎加入李厂长 AI 实战圈：https://www.skool.com/lichangzhangai/a",
+      "video": "OpenAI強勢回歸！GPT-6.3 Astra比想像中強太多了！",
+      "date": "2026-12-18",
+      "url": "https://www.youtube.com/watch?v=50axxQnpi3A"
     }
   ]
 }
