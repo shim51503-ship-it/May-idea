@@ -1,15 +1,29 @@
 {
-  "issueDate": "2026-12-19",
-  "generatedAt": "2026-12-19T01:48:08.702Z",
+  "issueDate": "2026-12-20",
+  "generatedAt": "2026-12-20T01:33:53.531Z",
   "focus": {
     "title": "今日要览：4 个类目共 20 条更新",
-    "body": "【AI 最新信息】a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse\n【金融新闻】三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况\n【中国新闻】纪念黄纬禄院士诞辰110周年座谈会在北京举办\n【世界新闻】'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony"
+    "body": "【AI 最新信息】FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’\n【金融新闻】奕境注册资本增至55亿元 战略加码落地\n【中国新闻】美国空军学院附近发生枪击案 嫌疑人已死亡\n【世界新闻】Hiking boom draws more Kenyans to the mountains despite safety concerns"
   },
   "categories": [
     {
       "id": "ai",
       "name": "AI 最新信息",
       "items": [
+        {
+          "date": "2026-12-19",
+          "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+          "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “c",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+        },
+        {
+          "date": "2026-12-19",
+          "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+          "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+        },
         {
           "date": "2026-12-18",
           "title": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
@@ -30,20 +44,6 @@
           "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of deve",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "OpenAI adds live video chat to ChatGPT",
-          "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
-        },
-        {
-          "date": "2026-12-18",
-          "title": "Thinking Machines launches its real-time AI model in limited preview",
-          "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
         }
       ]
     },
@@ -52,39 +52,39 @@
       "name": "金融新闻",
       "items": [
         {
-          "date": "2026-12-19",
-          "title": "三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况",
-          "summary": "中新网12月19日电 据“工信微报”微信公众号消息，针对网络反映的尊界V800汽车制动踏板总成支架断裂问题，2026年10月15日，工业和信息化部、中央网信办、市场监管总局(以下统称三部门)在前期调查工作基础上，成立联合调查组，认真细致开展核查和技术分析论证，形成了调查结论。现通报如下：",
+          "date": "2026-12-20",
+          "title": "奕境注册资本增至55亿元 战略加码落地",
+          "summary": "天眼查显示，近日，东风乘用车科技(成都)有限公司发生工商变更，注册资本由1亿元增至约55亿元。该公司是奕境品牌的运营主体，此次注册资本调整，是东风集团围绕奕境品牌西南产业布局和中长期发展规划作出的部署。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751474.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751845.shtml"
         },
         {
           "date": "2026-12-19",
-          "title": "拖鞋也引入AI了？全国每10双棉拖就有8双产自慈溪，探访中国拖鞋之乡",
-          "summary": "什么是当代年轻人的松弛感？",
+          "title": "解读中央经济工作会议：进出口增长如何延续？",
+          "summary": "中国经济面面观丨解读中央经济工作会议：进出口增长如何延续？",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751468.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751817.shtml"
         },
         {
           "date": "2026-12-19",
-          "title": "西藏政银联合发布“非遗振兴贷” 现场首次授信金额达1.2亿元",
-          "summary": "中新网拉萨12月19日电 (卢鑫)18日，西藏自治区文化和旅游厅与中国农业银行西藏自治区分行在拉萨联合举行“非遗振兴贷”发布仪式。发布会现场还举行了现场授信仪式，现场首次授信53笔，金额达1.2亿元(人民币，下同)。",
+          "title": "中外专家共议具身智能落地“最后一公里”",
+          "summary": "中新社北京12月19日电 (记者 陈杭)“2026北京人形全球生态伙伴大会暨品牌焕新发布”19日在北京举行，中外专家与产业人士围绕具身智能从实验室、赛场走向真实场景的“最后一公里”展开对话。与会专家判断，具身智能模型泛化能力有望在2027年大幅提升，真实场景中的可靠性是落地关键。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751467.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751807.shtml"
         },
         {
           "date": "2026-12-19",
-          "title": "封关一年，中外学者建言海南自贸港提速开放",
-          "summary": "中新网海口12月19日电 (记者 王子谦)12月18日，海南自贸港全岛封关运作满一年。一年来，海南从“搭建制度框架”迈入“优化制度、落地见效”新阶段。立足新起点，多位学者建言海南如何提速制度型开放，加快吸引全球优质要素集聚，更好为中国高水平开放探路。",
+          "title": "大国重器 科技强国的坚实底气（院士讲科普·年终特别报道）",
+          "summary": "习近平总书记在国家科学技术奖励大会、两院院士大会、中国科协十一大上强调，一体部署重大工程和重大项目，统筹推进原始创新和关键核心技术攻关。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751460.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751805.shtml"
         },
         {
           "date": "2026-12-19",
-          "title": "“剧宿”火了！住酒店还能当演员？",
-          "summary": "29年前，电影《甲方乙方》讲述了几名普通人不惜花重金，在“好梦一日游”公司帮助下圆一天角色扮演梦的故事。如今，一种名为“剧宿”的沉浸式文旅新业态在年轻消费群体中迅速走红。",
+          "title": "我国邮政行业保持稳定增长 寄递服务“小切口”持续撬动消费“大市场”",
+          "summary": "央视网消息：12月18日，国家邮政局举行新闻发布会，发布前11个月邮政行业主要指标数据。今年以来，我国邮政行业继续保持稳定增长。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751454.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751802.shtml"
         }
       ]
     },
@@ -93,39 +93,39 @@
       "name": "中国新闻",
       "items": [
         {
-          "date": "2026-12-19",
-          "title": "纪念黄纬禄院士诞辰110周年座谈会在北京举办",
-          "summary": "中新网北京12月19日电 (记者 马帅莎)12月18日，是“两弹一星”元勋、中国科学院院士黄纬禄诞辰110周年纪念日。中国航天科工二院当天在北京举办纪念黄纬禄院士诞辰110周年座谈会。",
-          "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751477.shtml"
-        },
-        {
-          "date": "2026-12-19",
-          "title": "中国成功发射遥感五十号05星",
-          "summary": "中新社北京12月19日电 (记者 马帅莎)据中国航天科技集团消息，北京时间12月19日1时12分，中国在太原卫星发射中心使用长征六号改运载火箭，成功将遥感五十号05星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。",
-          "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751478.shtml"
-        },
-        {
-          "date": "2026-12-19",
-          "title": "新“安保三文件”遭多方批评：日本民众集会 抗议政府“罔顾民生”",
-          "summary": "中新网12月19日电 综合报道，日本政府18日召开内阁会议，正式通过旨在进一步扩军备武的新版“安保三文件”，提出推动所谓“防卫力变革”，谋求增强持续作战能力，并称将研究是否引进核动力潜艇。这一动向引发日本国内担忧和国际社会高度警惕。",
+          "date": "2026-12-20",
+          "title": "美国空军学院附近发生枪击案 嫌疑人已死亡",
+          "summary": "中新网12月20日电 据美国哥伦比亚广播公司(CBS)报道，当地时间12月19日，位于科罗拉多州的美国空军学院附近发生一起枪击事件。报道称，一名男性嫌疑人已死亡。",
           "source": "中国新闻网·国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-19/10751480.shtml"
+          "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751841.shtml"
+        },
+        {
+          "date": "2026-12-20",
+          "title": "美军在东太平洋再打击“贩毒船” 累计已致至少256人死亡",
+          "summary": "中新网12月20日电 据美国《国会山报》当地时间19日报道，美军18日在东太平洋打击一艘所谓“贩毒船”。美军南方司令部发言人证实，有三人在此次打击中幸存。",
+          "source": "中国新闻网·国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751840.shtml"
+        },
+        {
+          "date": "2026-12-20",
+          "title": "辽宁省委宣传部召开机关干部大会 许昆林出席会议并讲话",
+          "summary": "省委宣传部召开机关干部大会",
+          "source": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-20/10751839.shtml"
         },
         {
           "date": "2026-12-19",
-          "title": "安徽江淮汽车集团股份有限公司召回部分尊界汽车",
-          "summary": "日前，安徽江淮汽车集团股份有限公司根据《缺陷汽车产品召回管理条例》、《缺陷汽车产品召回管理条例实施办法》的要求，向国家市场监督管理总局备案了召回计划。",
+          "title": "正牌官网也会藏“毒”？国家安全部提示",
+          "summary": "正牌官网也会藏“毒”？",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751473.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-20/10751831.shtml"
         },
         {
           "date": "2026-12-19",
-          "title": "“尊界V800事件”调查结果发布 总台记者独家采访检验机构",
-          "summary": "日前，国内某平台发布视频，三台尊界V800在每小时100公里到0紧急制动测试中，出现制动踏板支架断裂，迅速引发广泛关注。今天，工业和信息化部、中央网信办、市场监管总局联合成立的调查组公布了此次事件的调查结果。",
-          "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-19/10751472.shtml"
+          "title": "土耳其发生5.5级地震 震源深度10千米",
+          "summary": "中新网12月20日电 据中国地震台网微博消息，中国地震台网正式测定：12月20日5时36分在土耳其(北纬38.95度，东经43.75度)发生5.5级地震，震源深度10千米。",
+          "source": "中国新闻网·国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751828.shtml"
         }
       ]
     },
@@ -134,39 +134,39 @@
       "name": "世界新闻",
       "items": [
         {
-          "date": "2026-12-19",
-          "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-          "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+          "date": "2026-12-20",
+          "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
+          "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-12-20",
+          "title": "This family share a home with young offenders - and say it's tougher than regular prison",
+          "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss"
         },
         {
           "date": "2026-12-19",
-          "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
-          "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
+          "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+          "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss"
         },
         {
           "date": "2026-12-19",
-          "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
-          "summary": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+          "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
+          "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information ",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
         },
         {
           "date": "2026-12-19",
-          "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-          "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+          "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+          "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "date": "2026-12-19",
-          "title": "A little boy's thank you letter takes this Indian film to Oscars",
-          "summary": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -176,38 +176,38 @@
       "items": [
         {
           "date": "GitHub Trending",
-          "title": "walidboulanouar/freefall（⭐ 30766）",
+          "title": "walidboulanouar/freefall（⭐ 33881）",
           "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
           "source": "GitHub",
           "url": "https://github.com/walidboulanouar/freefall"
         },
         {
           "date": "GitHub Trending",
-          "title": "anthropics/rattle（⭐ 9206）",
+          "title": "anthropics/rattle（⭐ 21130）",
           "summary": "（该仓库未填写描述）",
           "source": "GitHub",
           "url": "https://github.com/anthropics/rattle"
         },
         {
           "date": "GitHub Trending",
-          "title": "saadkamal/opensky（⭐ 5703）",
+          "title": "saadkamal/opensky（⭐ 6207）",
           "summary": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
           "source": "GitHub",
           "url": "https://github.com/saadkamal/opensky"
         },
         {
           "date": "GitHub Trending",
-          "title": "lymvista/DeskDive（⭐ 3345）",
-          "summary": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
-          "source": "GitHub",
-          "url": "https://github.com/lymvista/DeskDive"
-        },
-        {
-          "date": "GitHub Trending",
-          "title": "jonathanmuller/NoModem（⭐ 2517）",
+          "title": "jonathanmuller/NoModem（⭐ 5539）",
           "summary": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
           "source": "GitHub",
           "url": "https://github.com/jonathanmuller/NoModem"
+        },
+        {
+          "date": "GitHub Trending",
+          "title": "azakhary/humanoit（⭐ 4180）",
+          "summary": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+          "source": "GitHub",
+          "url": "https://github.com/azakhary/humanoit"
         }
       ]
     }
@@ -222,10 +222,10 @@
     },
     {
       "channel": "文昭思绪飞扬",
-      "desc": "宇宙之外究竟有什麼？如果人類乘坐超光速飛船，抵達可觀測宇宙邊緣，將會看到怎樣的景象？  從愛因斯坦的無邊界宇宙、林德的永恆暴脹理論，到霍金生前最後一篇宇宙學論文",
-      "video": "飛到宇宙的外面，你會看到什麼？霍金最後的遺作，竟然與佛經相通！【文昭思緒飛揚601】",
-      "date": "2026-12-18",
-      "url": "https://www.youtube.com/watch?v=3udR4Vg9mDE"
+      "desc": "花23萬元買一份國企工作，入職後月薪竟然只有3000多元！蘭州特大招聘詐騙案，400多名大學畢業生被騙走8000多萬元。成都煙草局的真辦公室裡，竟然上演了一場假",
+      "video": "花23萬買一份月薪3000元的工作！專坑中國父母的新產業，比電詐還狠？【文昭思緒飛揚602】",
+      "date": "2026-12-20",
+      "url": "https://www.youtube.com/watch?v=IW00YCPv1X8"
     },
     {
       "channel": "夸克说",
@@ -236,10 +236,10 @@
     },
     {
       "channel": "May Fit",
-      "desc": "Hello! 回台北都要跟Matt聚聚～每次見面都要一起鍛鍊並吃個美食 今天是背、肩、手臂訓練 VLOG 還坐下來聊聊我們對於個人成長、健身/健美/健力的定義以",
-      "video": "May和Matt 教練合體練上肢(背肩手臂💪+吃台北泰餐vlog｜我們怎麼看近年Hyrox, Pilates 熱潮？",
-      "date": "2026-12-05",
-      "url": "https://www.youtube.com/watch?v=z03yx31mIEI"
+      "desc": "路易莎咖啡是我高中、大學時期的最愛😍 沒想到隨著台灣健身風氣盛行，路易莎也推出自己的健身房品牌 Selfroom Work Out Place！  風格時髦新",
+      "video": "開箱路易莎460坪精品健身房!!😍臀、背、胸肩器材教學+新手女性一週兩練課表",
+      "date": "2026-12-19",
+      "url": "https://www.youtube.com/watch?v=rM55RHyXK48"
     },
     {
       "channel": "盈夏AI轻创业",
