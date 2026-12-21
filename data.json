@@ -1,9 +1,9 @@
 {
-  "issueDate": "2026-12-20",
-  "generatedAt": "2026-12-20T01:33:53.531Z",
+  "issueDate": "2026-12-21",
+  "generatedAt": "2026-12-21T01:43:20.153Z",
   "focus": {
     "title": "今日要览：4 个类目共 20 条更新",
-    "body": "【AI 最新信息】FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’\n【金融新闻】奕境注册资本增至55亿元 战略加码落地\n【中国新闻】美国空军学院附近发生枪击案 嫌疑人已死亡\n【世界新闻】Hiking boom draws more Kenyans to the mountains despite safety concerns"
+    "body": "【AI 最新信息】In India, astrology apps have overtaken dating apps, with a boost from AI\n【金融新闻】贵阳：老城烟火里长出新消费\n【中国新闻】当AI接手基础工作，年轻人如何成长\n【世界新闻】Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says"
   },
   "categories": [
     {
@@ -11,39 +11,39 @@
       "name": "AI 最新信息",
       "items": [
         {
-          "date": "2026-12-19",
-          "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-          "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “c",
+          "date": "2026-12-21",
+          "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+          "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+          "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
         },
         {
-          "date": "2026-12-19",
-          "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-          "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+          "date": "2026-12-20",
+          "title": "&#8216;Dune&#8217; director says &#8216;there’s no AI in the film’",
+          "summary": "\"If it replaces human creativity, then there's a problem.\"",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
+          "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
         },
         {
-          "date": "2026-12-18",
-          "title": "a16z star Martin Casado on why we shouldn&#8217;t fear an AI security apocalypse",
-          "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+          "date": "2026-12-20",
+          "title": "US Senate passes new chip export controls",
+          "summary": "The House could take up the bill on Monday.",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
         },
         {
-          "date": "2026-12-18",
-          "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-          "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+          "date": "2026-12-20",
+          "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+          "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+          "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
         },
         {
-          "date": "2026-12-18",
-          "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-          "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of deve",
+          "date": "2026-12-20",
+          "title": "a16z&#8217;s Martin Casado has been so successful in AI, he&#8217;s building his own Westworld",
+          "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it bui",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+          "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
         }
       ]
     },
@@ -52,39 +52,39 @@
       "name": "金融新闻",
       "items": [
         {
-          "date": "2026-12-20",
-          "title": "奕境注册资本增至55亿元 战略加码落地",
-          "summary": "天眼查显示，近日，东风乘用车科技(成都)有限公司发生工商变更，注册资本由1亿元增至约55亿元。该公司是奕境品牌的运营主体，此次注册资本调整，是东风集团围绕奕境品牌西南产业布局和中长期发展规划作出的部署。",
+          "date": "2026-12-21",
+          "title": "贵阳：老城烟火里长出新消费",
+          "summary": "本报记者 王新伟 吴秉泽",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-20/10751845.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752213.shtml"
         },
         {
-          "date": "2026-12-19",
-          "title": "解读中央经济工作会议：进出口增长如何延续？",
-          "summary": "中国经济面面观丨解读中央经济工作会议：进出口增长如何延续？",
+          "date": "2026-12-21",
+          "title": "10所高校留学生齐聚广西汽车城比拼新能源技术",
+          "summary": "中新网柳州12月21日电(梁双逢 肖梦妮)12月20日，广西高校国际学生第三届新能源大赛在柳州铁道职业技术学院(下称“柳铁职院”)举办，来自广西10所高校的68支国际学生参赛队齐聚广西汽车城同台竞技，比拼新能源技术。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751817.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752183.shtml"
         },
         {
-          "date": "2026-12-19",
-          "title": "中外专家共议具身智能落地“最后一公里”",
-          "summary": "中新社北京12月19日电 (记者 陈杭)“2026北京人形全球生态伙伴大会暨品牌焕新发布”19日在北京举行，中外专家与产业人士围绕具身智能从实验室、赛场走向真实场景的“最后一公里”展开对话。与会专家判断，具身智能模型泛化能力有望在2027年大幅提升，真实场景中的可靠性是落地关键。",
+          "date": "2026-12-21",
+          "title": "12月21日央行开展3960亿元隔夜逆回购操作",
+          "summary": "中新网12月21日电 据中国人民银行网站消息，2026年12月21日中国人民银行以固定利率、数量招标方式开展了3960亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下：",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751807.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752205.shtml"
         },
         {
-          "date": "2026-12-19",
-          "title": "大国重器 科技强国的坚实底气（院士讲科普·年终特别报道）",
-          "summary": "习近平总书记在国家科学技术奖励大会、两院院士大会、中国科协十一大上强调，一体部署重大工程和重大项目，统筹推进原始创新和关键核心技术攻关。",
+          "date": "2026-12-21",
+          "title": "12月21日人民币对美元中间价报6.7083 下调23个基点",
+          "summary": "中新网12月21日电 据中国外汇交易中心网站消息，中国人民银行授权中国外汇交易中心公布，2026年12月21日银行间外汇市场人民币汇率中间价为：1美元对人民币6.7083元，下调23个基点。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751805.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752198.shtml"
         },
         {
-          "date": "2026-12-19",
-          "title": "我国邮政行业保持稳定增长 寄递服务“小切口”持续撬动消费“大市场”",
-          "summary": "央视网消息：12月18日，国家邮政局举行新闻发布会，发布前11个月邮政行业主要指标数据。今年以来，我国邮政行业继续保持稳定增长。",
+          "date": "2026-12-21",
+          "title": "12月LPR报价出炉：1年期LPR为3.0%，5年期以上LPR为3.5%",
+          "summary": "中新网12月21日电 据央行网站消息，中国人民银行授权全国银行间同业拆借中心公布，2026年12月21日贷款市场报价利率(LPR)为：1年期LPR为3.0%，5年期以上LPR为3.5%。以上LPR在下一次发布LPR之前有效。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751802.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752180.shtml"
         }
       ]
     },
@@ -93,39 +93,39 @@
       "name": "中国新闻",
       "items": [
         {
-          "date": "2026-12-20",
-          "title": "美国空军学院附近发生枪击案 嫌疑人已死亡",
-          "summary": "中新网12月20日电 据美国哥伦比亚广播公司(CBS)报道，当地时间12月19日，位于科罗拉多州的美国空军学院附近发生一起枪击事件。报道称，一名男性嫌疑人已死亡。",
-          "source": "中国新闻网·国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751841.shtml"
-        },
-        {
-          "date": "2026-12-20",
-          "title": "美军在东太平洋再打击“贩毒船” 累计已致至少256人死亡",
-          "summary": "中新网12月20日电 据美国《国会山报》当地时间19日报道，美军18日在东太平洋打击一艘所谓“贩毒船”。美军南方司令部发言人证实，有三人在此次打击中幸存。",
-          "source": "中国新闻网·国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751840.shtml"
-        },
-        {
-          "date": "2026-12-20",
-          "title": "辽宁省委宣传部召开机关干部大会 许昆林出席会议并讲话",
-          "summary": "省委宣传部召开机关干部大会",
+          "date": "2026-12-21",
+          "title": "当AI接手基础工作，年轻人如何成长",
+          "summary": "◎本报记者 张盖伦 吴叶凡",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-20/10751839.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752209.shtml"
         },
         {
-          "date": "2026-12-19",
-          "title": "正牌官网也会藏“毒”？国家安全部提示",
-          "summary": "正牌官网也会藏“毒”？",
+          "date": "2026-12-21",
+          "title": "中国农业发展银行总行专家委员会原委员杜晓力被“双开”",
+          "summary": "中新网12月21日电 据中央纪委国家监委驻中国农业发展银行纪检监察组、贵州省纪委监委消息：日前，经中央纪委国家监委批准，中央纪委国家监委驻中国农业发展银行纪检监察组和贵州省遵义市监委对中国农业发展银行总行专家委员会原委员杜晓力严重违纪违法问题进行了立案审查调查。",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-20/10751831.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752181.shtml"
         },
         {
-          "date": "2026-12-19",
-          "title": "土耳其发生5.5级地震 震源深度10千米",
-          "summary": "中新网12月20日电 据中国地震台网微博消息，中国地震台网正式测定：12月20日5时36分在土耳其(北纬38.95度，东经43.75度)发生5.5级地震，震源深度10千米。",
-          "source": "中国新闻网·国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-20/10751828.shtml"
+          "date": "2026-12-21",
+          "title": "内蒙古银行股份有限公司原党委书记洪少平被“双开”",
+          "summary": "中新网12月21日电 据内蒙古自治区纪委监委消息：经内蒙古自治区党委批准，内蒙古自治区纪委监委对内蒙古银行股份有限公司原党委书记、董事长洪少平严重违纪违法问题进行了立案审查调查。",
+          "source": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752162.shtml"
+        },
+        {
+          "date": "2026-12-21",
+          "title": "西南证券公司原二级专务彭世斌被“双开”",
+          "summary": "中新网12月21日电 据重庆市纪委监委消息：经重庆市委批准，重庆市纪委监委对西南证券公司原二级专务彭世斌严重违纪违法问题进行了立案审查调查。",
+          "source": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752161.shtml"
+        },
+        {
+          "date": "2026-12-21",
+          "title": "安徽省委巡视组原副厅级巡视专员刘云接受审查调查",
+          "summary": "中新网12月21日电 据安徽省纪委监委消息：安徽省委巡视组原副厅级巡视专员刘云涉嫌严重违纪违法，目前正接受安徽省纪委监委纪律审查和监察调查。",
+          "source": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752160.shtml"
         }
       ]
     },
@@ -135,38 +135,38 @@
       "items": [
         {
           "date": "2026-12-20",
-          "title": "Hiking boom draws more Kenyans to the mountains despite safety concerns",
-          "summary": "As more and more Kenyans take up hiking, the number of accidents and even fatalities is also rising.",
+          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/crgj3p62pw05o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
         },
         {
           "date": "2026-12-20",
-          "title": "This family share a home with young offenders - and say it's tougher than regular prison",
-          "summary": "Can some young men be stopped from reoffending if they experience family life rather than prison life?",
+          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cjy5x549lenro?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-19",
-          "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-          "summary": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "date": "2026-12-19",
+          "date": "2026-12-20",
           "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-          "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information ",
+          "summary": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
           "source": "BBC World",
           "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-19",
-          "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
-          "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+          "date": "2026-12-20",
+          "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
+          "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-12-20",
+          "title": "Vance calls out hecklers as he's booed at conservative conference",
+          "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -176,35 +176,35 @@
       "items": [
         {
           "date": "GitHub Trending",
-          "title": "walidboulanouar/freefall（⭐ 33881）",
+          "title": "walidboulanouar/freefall（⭐ 36242）",
           "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
           "source": "GitHub",
           "url": "https://github.com/walidboulanouar/freefall"
         },
         {
           "date": "GitHub Trending",
-          "title": "anthropics/rattle（⭐ 21130）",
+          "title": "anthropics/rattle（⭐ 25909）",
           "summary": "（该仓库未填写描述）",
           "source": "GitHub",
           "url": "https://github.com/anthropics/rattle"
         },
         {
           "date": "GitHub Trending",
-          "title": "saadkamal/opensky（⭐ 6207）",
-          "summary": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+          "title": "the-shop/mitnc（⭐ 12772）",
+          "summary": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
           "source": "GitHub",
-          "url": "https://github.com/saadkamal/opensky"
+          "url": "https://github.com/the-shop/mitnc"
         },
         {
           "date": "GitHub Trending",
-          "title": "jonathanmuller/NoModem（⭐ 5539）",
+          "title": "jonathanmuller/NoModem（⭐ 7690）",
           "summary": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
           "source": "GitHub",
           "url": "https://github.com/jonathanmuller/NoModem"
         },
         {
           "date": "GitHub Trending",
-          "title": "azakhary/humanoit（⭐ 4180）",
+          "title": "azakhary/humanoit（⭐ 5457）",
           "summary": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
           "source": "GitHub",
           "url": "https://github.com/azakhary/humanoit"
@@ -223,16 +223,16 @@
     {
       "channel": "文昭思绪飞扬",
       "desc": "花23萬元買一份國企工作，入職後月薪竟然只有3000多元！蘭州特大招聘詐騙案，400多名大學畢業生被騙走8000多萬元。成都煙草局的真辦公室裡，竟然上演了一場假",
-      "video": "花23萬買一份月薪3000元的工作！專坑中國父母的新產業，比電詐還狠？【文昭思緒飛揚602】",
+      "video": "從煙草到軍隊，什麼職位都敢賣！400人被騙8000多萬！求職詐騙有多狂？【文昭思緒飛揚602】",
       "date": "2026-12-20",
       "url": "https://www.youtube.com/watch?v=IW00YCPv1X8"
     },
     {
       "channel": "夸克说",
-      "desc": "AI抢饭碗，让许多人重新打量考公、考编和国企工作。BBC《上岸》里，花钱求稳的年轻人碰了壁；冯骥谈AI的一番话，又引出了“睡大觉”的争论。同样面对技术变化，有人",
-      "video": "AI时代，中国年轻人还有必要考公考编吗？夸克说|誇克说",
-      "date": "2026-12-18",
-      "url": "https://www.youtube.com/watch?v=ucMzapyA6VQ"
+      "desc": "华春莹已经当上了外交部副部长，怎么又回来当新闻发言人了？翻开2027年这份名单，教育部、财政部、商务部也都把副部长推到了台前。以前，底下的人写稿，领导批完，发言",
+      "video": "华春莹再任外交部发言人，习近平为什么要把一批副部长推到台前？夸克说|誇克说",
+      "date": "2026-12-20",
+      "url": "https://www.youtube.com/watch?v=V8IcoVdFtLo"
     },
     {
       "channel": "May Fit",
