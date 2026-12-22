@@ -1,9 +1,9 @@
 {
-  "issueDate": "2026-12-21",
-  "generatedAt": "2026-12-21T01:43:20.153Z",
+  "issueDate": "2026-12-22",
+  "generatedAt": "2026-12-22T03:37:30.644Z",
   "focus": {
     "title": "今日要览：4 个类目共 20 条更新",
-    "body": "【AI 最新信息】In India, astrology apps have overtaken dating apps, with a boost from AI\n【金融新闻】贵阳：老城烟火里长出新消费\n【中国新闻】当AI接手基础工作，年轻人如何成长\n【世界新闻】Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says"
+    "body": "【AI 最新信息】Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it\n【金融新闻】中国快递年业务量首次突破2000亿件\n【中国新闻】闪评丨高市政府不支持率创新高 扩军与民生形成零和博弈\n【世界新闻】Thousands without power in northwest US as winter storm threatens Christmas travel"
   },
   "categories": [
     {
@@ -12,38 +12,38 @@
       "items": [
         {
           "date": "2026-12-21",
-          "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-          "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+          "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of thei",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/"
+          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
         },
         {
-          "date": "2026-12-20",
-          "title": "&#8216;Dune&#8217; director says &#8216;there’s no AI in the film’",
-          "summary": "\"If it replaces human creativity, then there's a problem.\"",
+          "date": "2026-12-21",
+          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+          "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/"
+          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
         },
         {
-          "date": "2026-12-20",
-          "title": "US Senate passes new chip export controls",
-          "summary": "The House could take up the bill on Monday.",
+          "date": "2026-12-21",
+          "title": "Google blames &#8216;editorial lapse&#8217; for deleted blog post on AI search and traffic declines",
+          "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+          "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
         },
         {
-          "date": "2026-12-20",
-          "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-          "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+          "date": "2026-12-21",
+          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+          "summary": "Pricing will remain the same for both models.",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/"
+          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
         },
         {
-          "date": "2026-12-20",
-          "title": "a16z&#8217;s Martin Casado has been so successful in AI, he&#8217;s building his own Westworld",
-          "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it bui",
+          "date": "2026-12-21",
+          "title": "Another AI employee leaves Google over frontier pacing concerns",
+          "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/"
+          "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
         }
       ]
     },
@@ -52,39 +52,39 @@
       "name": "金融新闻",
       "items": [
         {
-          "date": "2026-12-21",
-          "title": "贵阳：老城烟火里长出新消费",
-          "summary": "本报记者 王新伟 吴秉泽",
+          "date": "2026-12-22",
+          "title": "中国快递年业务量首次突破2000亿件",
+          "summary": "中新社北京12月22日电 (记者 王梦瑶)记者22日从中国国家邮政局获悉，12月21日，2026年中国第2000亿件快件产生，是一票从浙江杭州发往内蒙古乌兰察布的算力服务器。从2021年快递年业务量首次突破1000亿件，到2026年迈上2000亿件新台阶，中国邮政快递市场规模持续壮大，发展质量稳步提升。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752213.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752796.shtml"
         },
         {
-          "date": "2026-12-21",
-          "title": "10所高校留学生齐聚广西汽车城比拼新能源技术",
-          "summary": "中新网柳州12月21日电(梁双逢 肖梦妮)12月20日，广西高校国际学生第三届新能源大赛在柳州铁道职业技术学院(下称“柳铁职院”)举办，来自广西10所高校的68支国际学生参赛队齐聚广西汽车城同台竞技，比拼新能源技术。",
+          "date": "2026-12-22",
+          "title": "一个雪季挣两三万，雪场来了群“候鸟”教练",
+          "summary": "一个雪季挣两三万，雪场来了群“候鸟”教练",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752183.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752802.shtml"
         },
         {
-          "date": "2026-12-21",
-          "title": "12月21日央行开展3960亿元隔夜逆回购操作",
-          "summary": "中新网12月21日电 据中国人民银行网站消息，2026年12月21日中国人民银行以固定利率、数量招标方式开展了3960亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下：",
+          "date": "2026-12-22",
+          "title": "2026年度热词，为何偏偏是“人”？",
+          "summary": "羊城晚报记者 王丹阳",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752205.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752776.shtml"
         },
         {
-          "date": "2026-12-21",
-          "title": "12月21日人民币对美元中间价报6.7083 下调23个基点",
-          "summary": "中新网12月21日电 据中国外汇交易中心网站消息，中国人民银行授权中国外汇交易中心公布，2026年12月21日银行间外汇市场人民币汇率中间价为：1美元对人民币6.7083元，下调23个基点。",
+          "date": "2026-12-22",
+          "title": "宏观政策保持力度更重效能",
+          "summary": "宏观政策是护航经济持续平稳运行的重要手段。中央经济工作会议在部署明年经济工作时提出，“实施积极有为的宏观政策”，并就财政、货币、就业等政策进行了具体安排。总的来看，我国将提高宏观经济治理效能，加力稳就业、稳企业、稳市场、稳预期。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752198.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752753.shtml"
         },
         {
-          "date": "2026-12-21",
-          "title": "12月LPR报价出炉：1年期LPR为3.0%，5年期以上LPR为3.5%",
-          "summary": "中新网12月21日电 据央行网站消息，中国人民银行授权全国银行间同业拆借中心公布，2026年12月21日贷款市场报价利率(LPR)为：1年期LPR为3.0%，5年期以上LPR为3.5%。以上LPR在下一次发布LPR之前有效。",
+          "date": "2026-12-22",
+          "title": "一串甜、一室暖、一池汤，藏着冬日消费新形态",
+          "summary": "这个冬天，谁上网还没刷到过“超长咒语糖葫芦”",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752180.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752756.shtml"
         }
       ]
     },
@@ -93,39 +93,39 @@
       "name": "中国新闻",
       "items": [
         {
-          "date": "2026-12-21",
-          "title": "当AI接手基础工作，年轻人如何成长",
-          "summary": "◎本报记者 张盖伦 吴叶凡",
-          "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752209.shtml"
+          "date": "2026-12-22",
+          "title": "闪评丨高市政府不支持率创新高 扩军与民生形成零和博弈",
+          "summary": "日本多项最新民调显示，高市内阁的不支持率屡创新高，而支持率已降至组阁以来最低水平。",
+          "source": "中国新闻网·国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752782.shtml"
         },
         {
-          "date": "2026-12-21",
-          "title": "中国农业发展银行总行专家委员会原委员杜晓力被“双开”",
-          "summary": "中新网12月21日电 据中央纪委国家监委驻中国农业发展银行纪检监察组、贵州省纪委监委消息：日前，经中央纪委国家监委批准，中央纪委国家监委驻中国农业发展银行纪检监察组和贵州省遵义市监委对中国农业发展银行总行专家委员会原委员杜晓力严重违纪违法问题进行了立案审查调查。",
+          "date": "2026-12-22",
+          "title": "联影：把高端医疗装备的“命门”握在自己手中",
+          "summary": "中新网上海12月22日电 题：联影：把高端医疗装备的“命门”握在自己手中",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752181.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752803.shtml"
         },
         {
-          "date": "2026-12-21",
-          "title": "内蒙古银行股份有限公司原党委书记洪少平被“双开”",
-          "summary": "中新网12月21日电 据内蒙古自治区纪委监委消息：经内蒙古自治区党委批准，内蒙古自治区纪委监委对内蒙古银行股份有限公司原党委书记、董事长洪少平严重违纪违法问题进行了立案审查调查。",
+          "date": "2026-12-22",
+          "title": "攻坚，向着高原病！",
+          "summary": "本报深壹度工作室",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752162.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752795.shtml"
         },
         {
-          "date": "2026-12-21",
-          "title": "西南证券公司原二级专务彭世斌被“双开”",
-          "summary": "中新网12月21日电 据重庆市纪委监委消息：经重庆市委批准，重庆市纪委监委对西南证券公司原二级专务彭世斌严重违纪违法问题进行了立案审查调查。",
-          "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752161.shtml"
+          "date": "2026-12-22",
+          "title": "日本多方反对新版“安保三文件”：朝危险方向越走越远",
+          "summary": "中新网12月22日电 综合日媒报道，日本政府近日通过内阁决议确定新版“安保三文件”，提出推动“防卫力变革”，增强持续作战能力。连日来，日本各界持续发声，对此表达强烈担忧和反对。",
+          "source": "中国新闻网·国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752794.shtml"
         },
         {
-          "date": "2026-12-21",
-          "title": "安徽省委巡视组原副厅级巡视专员刘云接受审查调查",
-          "summary": "中新网12月21日电 据安徽省纪委监委消息：安徽省委巡视组原副厅级巡视专员刘云涉嫌严重违纪违法，目前正接受安徽省纪委监委纪律审查和监察调查。",
+          "date": "2026-12-22",
+          "title": "王沪宁对越南进行正式友好访问",
+          "summary": "中新社北京12月22日电 应越南共产党邀请，中共中央政治局常委、全国政协主席王沪宁于12月20日至22日率中共代表团对越南进行正式友好访问，在河内分别同越共中央总书记、国家主席苏林，政府总理黎明兴，国会主席陈青敏，越共中央书记处常务书记陈锦绣会见，同祖国阵线中央委员会主席裴氏明怀举行会谈。",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-21/10752160.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752785.shtml"
         }
       ]
     },
@@ -134,39 +134,39 @@
       "name": "世界新闻",
       "items": [
         {
-          "date": "2026-12-20",
-          "title": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-          "summary": "Services across the bridge have been suspended as officials inspect the structure for damage.",
+          "date": "2026-12-22",
+          "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
+          "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-20",
-          "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-          "summary": "The protest by the armed group's supporters comes amid the worst confrontation with the Lebanese state in almost two decades.",
+          "date": "2026-12-22",
+          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+          "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-20",
-          "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-          "summary": "Thomas Massie does not back down on Sunday, calling the first lady's comments a political \"distraction\".",
+          "date": "2026-12-21",
+          "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+          "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-20",
-          "title": "Hezbollah supporters protest in Beirut amid stand-off with Lebanese government",
-          "summary": "More than 150,000 Hezbollah supporters took part in the protest, AFP news agency reported, citing an unnamed security source.",
+          "date": "2026-12-21",
+          "title": "Why Canada is asking citizens to keep cash on hand",
+          "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-20",
-          "title": "Vance calls out hecklers as he's booed at conservative conference",
-          "summary": "The vice-president hits out at \"ankle-biters\" as protesters in the crowd chant against the Iran war.",
+          "date": "2026-12-21",
+          "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+          "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -176,38 +176,38 @@
       "items": [
         {
           "date": "GitHub Trending",
-          "title": "walidboulanouar/freefall（⭐ 36242）",
-          "summary": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-          "source": "GitHub",
-          "url": "https://github.com/walidboulanouar/freefall"
-        },
-        {
-          "date": "GitHub Trending",
-          "title": "anthropics/rattle（⭐ 25909）",
+          "title": "anthropics/rattle（⭐ 30007）",
           "summary": "（该仓库未填写描述）",
           "source": "GitHub",
           "url": "https://github.com/anthropics/rattle"
         },
         {
           "date": "GitHub Trending",
-          "title": "the-shop/mitnc（⭐ 12772）",
+          "title": "the-shop/mitnc（⭐ 19959）",
           "summary": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
           "source": "GitHub",
           "url": "https://github.com/the-shop/mitnc"
         },
         {
           "date": "GitHub Trending",
-          "title": "jonathanmuller/NoModem（⭐ 7690）",
+          "title": "jonathanmuller/NoModem（⭐ 9710）",
           "summary": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
           "source": "GitHub",
           "url": "https://github.com/jonathanmuller/NoModem"
         },
         {
           "date": "GitHub Trending",
-          "title": "azakhary/humanoit（⭐ 5457）",
-          "summary": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+          "title": "Bndrwe/bob（⭐ 2856）",
+          "summary": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
           "source": "GitHub",
-          "url": "https://github.com/azakhary/humanoit"
+          "url": "https://github.com/Bndrwe/bob"
+        },
+        {
+          "date": "GitHub Trending",
+          "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release（⭐ 2839）",
+          "summary": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+          "source": "GitHub",
+          "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release"
         }
       ]
     }
@@ -222,7 +222,7 @@
     },
     {
       "channel": "文昭思绪飞扬",
-      "desc": "花23萬元買一份國企工作，入職後月薪竟然只有3000多元！蘭州特大招聘詐騙案，400多名大學畢業生被騙走8000多萬元。成都煙草局的真辦公室裡，竟然上演了一場假",
+      "desc": "中國大學生畢業即失業，竟催生出暴利的「付費入職」黑產？本期節目從蘭州8000萬特大招聘詐騙案、成都煙草局大樓假面試切入，結合BBC臥底紀錄片《上岸》揭秘的「國家",
       "video": "從煙草到軍隊，什麼職位都敢賣！400人被騙8000多萬！求職詐騙有多狂？【文昭思緒飛揚602】",
       "date": "2026-12-20",
       "url": "https://www.youtube.com/watch?v=IW00YCPv1X8"
@@ -251,9 +251,9 @@
     {
       "channel": "李厂长来了",
       "desc": "🚀 想进一步搭建适合自己工作和生意的AI自动化系统？欢迎加入李厂长 AI 实战圈：https://www.skool.com/lichangzhangai/a",
-      "video": "OpenAI強勢回歸！GPT-6.3 Astra比想像中強太多了！",
-      "date": "2026-12-18",
-      "url": "https://www.youtube.com/watch?v=50axxQnpi3A"
+      "video": "ChatGPT Skydive 真的太疯狂了！彻底改变了我们使用电脑的方式！",
+      "date": "2026-12-21",
+      "url": "https://www.youtube.com/watch?v=9qDcLgXUzlI"
     }
   ]
 }
