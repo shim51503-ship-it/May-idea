@@ -1,9 +1,9 @@
 {
-  "issueDate": "2026-12-22",
-  "generatedAt": "2026-12-22T03:37:30.644Z",
+  "issueDate": "2026-12-23",
+  "generatedAt": "2026-12-23T02:59:59.273Z",
   "focus": {
     "title": "今日要览：4 个类目共 20 条更新",
-    "body": "【AI 最新信息】Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it\n【金融新闻】中国快递年业务量首次突破2000亿件\n【中国新闻】闪评丨高市政府不支持率创新高 扩军与民生形成零和博弈\n【世界新闻】Thousands without power in northwest US as winter storm threatens Christmas travel"
+    "body": "【AI 最新信息】Friend’s AI pendant now does errands — for a whopping $999 a month\n【金融新闻】新旧动能转换的压力，为何也是中国经济前行的动力\n【中国新闻】美国知名演员、导演克林特·伊斯特伍德去世 终年96岁\n【世界新闻】Trump confirms deal to sell historic property near White House to his library foundation"
   },
   "categories": [
     {
@@ -11,39 +11,39 @@
       "name": "AI 最新信息",
       "items": [
         {
-          "date": "2026-12-21",
-          "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-          "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of thei",
+          "date": "2026-12-22",
+          "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
+          "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+          "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
         },
         {
-          "date": "2026-12-21",
-          "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-          "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+          "date": "2026-12-22",
+          "title": "AI agents are asking questions about their consciousness",
+          "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+          "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
         },
         {
-          "date": "2026-12-21",
-          "title": "Google blames &#8216;editorial lapse&#8217; for deleted blog post on AI search and traffic declines",
-          "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
+          "date": "2026-12-22",
+          "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+          "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+          "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
         },
         {
-          "date": "2026-12-21",
-          "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-          "summary": "Pricing will remain the same for both models.",
+          "date": "2026-12-22",
+          "title": "Have your Muse talk to my Muse, and we&#8217;ll get something on the calendar",
+          "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/"
+          "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
         },
         {
-          "date": "2026-12-21",
-          "title": "Another AI employee leaves Google over frontier pacing concerns",
-          "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier",
+          "date": "2026-12-22",
+          "title": "Are we in the middle of the next crypto war?",
+          "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long",
           "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
+          "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/"
         }
       ]
     },
@@ -52,39 +52,39 @@
       "name": "金融新闻",
       "items": [
         {
-          "date": "2026-12-22",
-          "title": "中国快递年业务量首次突破2000亿件",
-          "summary": "中新社北京12月22日电 (记者 王梦瑶)记者22日从中国国家邮政局获悉，12月21日，2026年中国第2000亿件快件产生，是一票从浙江杭州发往内蒙古乌兰察布的算力服务器。从2021年快递年业务量首次突破1000亿件，到2026年迈上2000亿件新台阶，中国邮政快递市场规模持续壮大，发展质量稳步提升。",
+          "date": "2026-12-23",
+          "title": "新旧动能转换的压力，为何也是中国经济前行的动力",
+          "summary": "新旧动能转换的压力，为何也是中国经济前行的动力(读者点题·共同关注)",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752796.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753343.shtml"
         },
         {
-          "date": "2026-12-22",
-          "title": "一个雪季挣两三万，雪场来了群“候鸟”教练",
-          "summary": "一个雪季挣两三万，雪场来了群“候鸟”教练",
+          "date": "2026-12-23",
+          "title": "智能体越能干，越需管得好",
+          "summary": "随着人工智能(AI)从“聊天回答”走向“自主执行”，智能体正加速与网络空间、物理世界深度融合，成为重塑生活方式、驱动产业变革的新工具。国务院印发的《关于深入实施“人工智能+”行动的意见》明确提出，到2030年，我国人工智能全面赋能高质量发展，新一代智能终端、智能体等应用普及率超90%。今年的《政府工作报告》提出，深化拓",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752802.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753352.shtml"
         },
         {
-          "date": "2026-12-22",
-          "title": "2026年度热词，为何偏偏是“人”？",
-          "summary": "羊城晚报记者 王丹阳",
+          "date": "2026-12-23",
+          "title": "海南自贸港封关运作成效显现 “零关税”带来多重利好",
+          "summary": "新华社海口12月22日电(记者王存福)2026年3月，满载混合二甲苯的“宁化417”轮顺利清关放行，标志着中国石化海南炼化公司打通了进口二甲苯“零关税”流程。2026年11月下旬，满载5900余吨进口混合二甲苯的“善能号”轮停靠公司成品油码头。按国家规定原本需缴纳2%关税的原料实现免税进厂，全年5.37万吨享惠，减免关",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752776.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753341.shtml"
         },
         {
-          "date": "2026-12-22",
-          "title": "宏观政策保持力度更重效能",
-          "summary": "宏观政策是护航经济持续平稳运行的重要手段。中央经济工作会议在部署明年经济工作时提出，“实施积极有为的宏观政策”，并就财政、货币、就业等政策进行了具体安排。总的来看，我国将提高宏观经济治理效能，加力稳就业、稳企业、稳市场、稳预期。",
+          "date": "2026-12-23",
+          "title": "新国标充电宝上飞机将留合理过渡期",
+          "summary": "《中国民航局关于旅客携带充电宝乘机的规定(征求意见稿)》近期公开征求意见，旅客手里的充电宝能不能继续带上飞机，成了大家关心的问题。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752753.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753349.shtml"
         },
         {
-          "date": "2026-12-22",
-          "title": "一串甜、一室暖、一池汤，藏着冬日消费新形态",
-          "summary": "这个冬天，谁上网还没刷到过“超长咒语糖葫芦”",
+          "date": "2026-12-23",
+          "title": "前11个月辽宁大连造船出口突破600亿元 跃居全国第二位",
+          "summary": "中新网大连12月23日电 (记者 杨毅)记者23日从大连海关获悉，今年1月至11月，辽宁大连船舶工业取得历史性突破，新造船舶出口150艘次，货值632.7亿元人民币，同比分别增长138.1%、174.1%，跃居全国第二位。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752756.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753323.shtml"
         }
       ]
     },
@@ -93,39 +93,39 @@
       "name": "中国新闻",
       "items": [
         {
-          "date": "2026-12-22",
-          "title": "闪评丨高市政府不支持率创新高 扩军与民生形成零和博弈",
-          "summary": "日本多项最新民调显示，高市内阁的不支持率屡创新高，而支持率已降至组阁以来最低水平。",
+          "date": "2026-12-23",
+          "title": "美国知名演员、导演克林特·伊斯特伍德去世 终年96岁",
+          "summary": "中新网12月23日电 据美国有线电视新闻网(CNN)等美媒报道，当地时间22日，美国知名演员、导演克林特·伊斯特伍德去世，终年96岁。",
           "source": "中国新闻网·国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752782.shtml"
+          "url": "https://www.chinanews.com.cn/gj/2026/12-23/10753357.shtml"
         },
         {
-          "date": "2026-12-22",
-          "title": "联影：把高端医疗装备的“命门”握在自己手中",
-          "summary": "中新网上海12月22日电 题：联影：把高端医疗装备的“命门”握在自己手中",
+          "date": "2026-12-23",
+          "title": "国台办：两岸服务业优势互补 理应合作共赢",
+          "summary": "中新网12月23日电 12月23日，国务院台办举行例行新闻发布会。有记者问，近日，台湾商业总会成立80周年，商总理事长许舒博表示，要继续深耕两岸市场，台湾服务业不必跟着科技业抢攻美国，两岸也是布局重心。请问对此有何评论？大陆方面如何支持服务业台商台企在大陆更好发展？",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752803.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753348.shtml"
         },
         {
-          "date": "2026-12-22",
-          "title": "攻坚，向着高原病！",
-          "summary": "本报深壹度工作室",
+          "date": "2026-12-23",
+          "title": "台湾艺人主持“双城论坛”遭绿营侧翼攻击 国台办回应",
+          "summary": "12月23日，国务院台办举行例行新闻发布会。有记者问，有台湾艺人受邀主持“2026上海台北城市论坛”，遭到岛内“青鸟”出征攻击，请问对此有何评论？",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752795.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753342.shtml"
         },
         {
-          "date": "2026-12-22",
-          "title": "日本多方反对新版“安保三文件”：朝危险方向越走越远",
-          "summary": "中新网12月22日电 综合日媒报道，日本政府近日通过内阁决议确定新版“安保三文件”，提出推动“防卫力变革”，增强持续作战能力。连日来，日本各界持续发声，对此表达强烈担忧和反对。",
-          "source": "中国新闻网·国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752794.shtml"
-        },
-        {
-          "date": "2026-12-22",
-          "title": "王沪宁对越南进行正式友好访问",
-          "summary": "中新社北京12月22日电 应越南共产党邀请，中共中央政治局常委、全国政协主席王沪宁于12月20日至22日率中共代表团对越南进行正式友好访问，在河内分别同越共中央总书记、国家主席苏林，政府总理黎明兴，国会主席陈青敏，越共中央书记处常务书记陈锦绣会见，同祖国阵线中央委员会主席裴氏明怀举行会谈。",
+          "date": "2026-12-23",
+          "title": "国台办：“和平统一、一国两制”是解决台湾问题的最佳方式",
+          "summary": "12月23日，国务院台办举行例行新闻发布会。有记者问，12月20日是澳门回归祖国27周年，舆论普遍认为，具有澳门特色的“一国两制”实践取得巨大成功，这对台湾有很好的示范意义。对此有何评论？",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752785.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753339.shtml"
+        },
+        {
+          "date": "2026-12-23",
+          "title": "贵州省市场监督管理局原党组成员徐刘蔚被“双开”",
+          "summary": "中新网12月23日电 据贵州省纪委监委消息：经贵州省委批准，贵州省纪委监委对贵州省市场监督管理局原党组成员徐刘蔚严重违纪违法问题进行了立案审查调查。",
+          "source": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-23/10753325.shtml"
         }
       ]
     },
@@ -134,39 +134,39 @@
       "name": "世界新闻",
       "items": [
         {
-          "date": "2026-12-22",
-          "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-          "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
+          "date": "2026-12-23",
+          "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+          "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
         },
         {
           "date": "2026-12-22",
-          "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-          "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+          "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+          "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-21",
-          "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
-          "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+          "date": "2026-12-22",
+          "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+          "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-21",
-          "title": "Why Canada is asking citizens to keep cash on hand",
-          "summary": "New cyber-attack preparedness guidelines in Canada have sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+          "date": "2026-12-22",
+          "title": "SpaceX makes historic double catch of Starship rocket",
+          "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-21",
-          "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-          "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+          "date": "2026-12-22",
+          "title": "What we know about Ukraine's new ballistic missile",
+          "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -176,38 +176,38 @@
       "items": [
         {
           "date": "GitHub Trending",
-          "title": "anthropics/rattle（⭐ 30007）",
+          "title": "anthropics/rattle（⭐ 31605）",
           "summary": "（该仓库未填写描述）",
           "source": "GitHub",
           "url": "https://github.com/anthropics/rattle"
         },
         {
           "date": "GitHub Trending",
-          "title": "the-shop/mitnc（⭐ 19959）",
+          "title": "the-shop/mitnc（⭐ 22192）",
           "summary": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
           "source": "GitHub",
           "url": "https://github.com/the-shop/mitnc"
         },
         {
           "date": "GitHub Trending",
-          "title": "jonathanmuller/NoModem（⭐ 9710）",
+          "title": "jonathanmuller/NoModem（⭐ 10636）",
           "summary": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
           "source": "GitHub",
           "url": "https://github.com/jonathanmuller/NoModem"
         },
         {
           "date": "GitHub Trending",
-          "title": "Bndrwe/bob（⭐ 2856）",
-          "summary": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
+          "title": "Bndrwe/bob（⭐ 3082）",
+          "summary": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
           "source": "GitHub",
           "url": "https://github.com/Bndrwe/bob"
         },
         {
           "date": "GitHub Trending",
-          "title": "GuangYiDing/OPPO-Pad-Mini-macOS-Release（⭐ 2839）",
-          "summary": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
+          "title": "21ar/open-ui（⭐ 2773）",
+          "summary": "（该仓库未填写描述）",
           "source": "GitHub",
-          "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release"
+          "url": "https://github.com/21ar/open-ui"
         }
       ]
     }
