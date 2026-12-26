@@ -1,15 +1,22 @@
 {
-  "issueDate": "2026-12-25",
-  "generatedAt": "2026-12-25T02:51:10.418Z",
+  "issueDate": "2026-12-26",
+  "generatedAt": "2026-12-26T02:41:53.977Z",
   "focus": {
     "title": "今日要览：4 个类目共 20 条更新",
-    "body": "【AI 最新信息】In defense of OpenAI&#8217;s anti-capitalist poet AI agents\n【金融新闻】降价了！部分机票价格，低至1折→\n【中国新闻】父子接力筑梦新疆 河南教师播撒希望种子\n【世界新闻】Christmas Eve storm bring flight chaos and flood warnings to US"
+    "body": "【AI 最新信息】2026 was the year AI pace-quitting became a thing\n【金融新闻】一条运河改写向海版图 广西从“一片海”走向“全域兴”\n【中国新闻】厄瓜多尔北部沿海遭强降雨已致8人死亡\n【世界新闻】Russia launches missile attack on Kyiv after Christmas ceasefire expires"
   },
   "categories": [
     {
       "id": "ai",
       "name": "AI 最新信息",
       "items": [
+        {
+          "date": "2026-12-25",
+          "title": "2026 was the year AI pace-quitting became a thing",
+          "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could res",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+        },
         {
           "date": "2026-12-24",
           "title": "In defense of OpenAI&#8217;s anti-capitalist poet AI agents",
@@ -37,13 +44,6 @@
           "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
-        },
-        {
-          "date": "2026-12-23",
-          "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-          "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two ne",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
         }
       ]
     },
@@ -52,39 +52,39 @@
       "name": "金融新闻",
       "items": [
         {
-          "date": "2026-12-25",
-          "title": "降价了！部分机票价格，低至1折→",
-          "summary": "元旦假期临近，多地机票价格出现下降。机票销售平台显示，截至目前，元旦假期部分热门航线仍有机票“捡漏”机会，如北京飞往武汉、西安、长春等航线票价低至1折起。",
+          "date": "2026-12-26",
+          "title": "一条运河改写向海版图 广西从“一片海”走向“全域兴”",
+          "summary": "中新网南宁12月26日电 (记者 黄艳梅)2026年的广西，向海图强的叙事发生了根本性转折。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754529.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755125.shtml"
         },
         {
           "date": "2026-12-25",
-          "title": "销量或飙升500%！年夜饭“新宠”，是它→",
-          "summary": "随着元旦、春节双节临近，各地海鲜贸易企业抓紧备货。吉林珲春口岸是我国进口帝王蟹的主要通道，最近，这里的冰冻和鲜活帝王蟹进口量都大幅增加。有企业负责人表示，春节前的半个月的订单销量可能会翻到平常的5倍。",
+          "title": "中国人民银行：推动货币政策操作框架改革完善",
+          "summary": "中国人民银行12月25日发布消息称，要继续实施适度宽松的货币政策，加强宏观政策统筹协调，提高政策效能。推动货币政策操作框架改革完善。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754527.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755116.shtml"
         },
         {
           "date": "2026-12-25",
-          "title": "太火爆！一天能挣上千元！这一职业，人才紧缺→",
-          "summary": "今年，国家围绕求职者意愿和市场需求，聚焦冰雪经济、养老托育等行业的紧缺用人需求，开展针对性职业技能提升培训。“冰雪雕塑工”，这门靠师傅带、靠自己琢磨的小众手艺，如今走进培训课堂，学员日薪普遍在500元到800元，成熟的雕刻师可达千元。",
+          "title": "各地陆续推出跨年迎新消费季活动 年终购物车有啥新变化",
+          "summary": "各地陆续推出跨年迎新消费季活动——",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754523.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755115.shtml"
         },
         {
           "date": "2026-12-25",
-          "title": "万亿风口下的新职业！女子给机器人当老师，却担心被它淘汰",
-          "summary": "万亿风口下的新职业！时薪35元，女子给造价上万元机器人当老师，一天工作8小时，有效时长有时仅2小时；教会机器人，却担心被它淘汰",
+          "title": "金价今年跌超16% 明年或将怎么走？",
+          "summary": "今年以来国际金价累计下跌超过16%。如果这一跌势延续，金价今年可能创下2013年以来最大年度跌幅。今年地缘冲突持续发酵，全球通胀维持高位。黄金通常被视作避险、抗通胀资产，按常理金价应当获得支撑，但金价却反而大幅走弱，背后原因是什么？",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754578.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755112.shtml"
         },
         {
           "date": "2026-12-25",
-          "title": "A股三大指数集体火速翻红，超3400只个股下跌",
-          "summary": "25日，A股三大指数低开高走，集体翻红。截至发稿，沪指涨0.38%，深成指涨0.13%，创业板指涨0.18%。全市超3400只个股下跌。",
+          "title": "尺素金声｜超2.6亿款消费品，积蓄超大规模市场势能",
+          "summary": "市场监管总局日前发布数据，截至2026年12月15日，我国消费品品种总量超2.6亿。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-25/10754569.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755104.shtml"
         }
       ]
     },
@@ -93,39 +93,39 @@
       "name": "中国新闻",
       "items": [
         {
-          "date": "2026-12-25",
-          "title": "父子接力筑梦新疆 河南教师播撒希望种子",
-          "summary": "中新网郑州12月25日电 题：父子接力筑梦新疆 河南教师播撒希望种子",
-          "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754603.shtml"
-        },
-        {
-          "date": "2026-12-25",
-          "title": "内塔尼亚胡称自己无意竞选以色列总统",
-          "summary": "中新网12月25日电 据以色列媒体报道，以色列前总理内塔尼亚胡24日表示，自己无意竞选总统。",
+          "date": "2026-12-26",
+          "title": "厄瓜多尔北部沿海遭强降雨已致8人死亡",
+          "summary": "中新社北京12月26日电 据厄瓜多尔媒体当地时间25日报道，该国北部沿海埃斯梅拉达斯省近两日遭遇强降雨，引发山体滑坡、洪水等灾害，造成至少8人死亡。搜救工作仍在进行。",
           "source": "中国新闻网·国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-25/10754614.shtml"
+          "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755126.shtml"
+        },
+        {
+          "date": "2026-12-26",
+          "title": "日本扩军备武遭多方批评：军费持续暴涨，政府漠视民生",
+          "summary": "中新网12月26日电 综合报道，日本政府25日在内阁会议上通过了2027财年预算案，其中防卫费超13万亿日元，创下新高，此举持续引发日本社会的广泛批评和担忧。舆论认为，高市政府扩军备武，轻视民生诉求，日本正走向一条危险道路。",
+          "source": "中国新闻网·国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755121.shtml"
+        },
+        {
+          "date": "2026-12-26",
+          "title": "习言道｜领导干部要时时处处抵住“围猎”和侵蚀",
+          "summary": "12月24日至25日，中共中央政治局召开民主生活会，中共中央总书记习近平主持会议并发表重要讲话。习近平指出——",
+          "source": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755119.shtml"
+        },
+        {
+          "date": "2026-12-26",
+          "title": "国宝合璧 子弹库战国帛书《四时令》回归祖国",
+          "summary": "记者从国家文物局12月26日举行的新闻发布会上获悉，流失美国80年的子弹库战国帛书第一卷《四时令》已回归祖国。至此，子弹库帛书三卷全部回归，国宝终得合璧。",
+          "source": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755120.shtml"
         },
         {
           "date": "2026-12-25",
-          "title": "最高人民法院印发《人民法院工作发展“十五五”规划（2026—2030年）》",
-          "summary": "中新网12月25日电 据最高人民法院微信公众号消息，为扎实推进“十五五”时期人民法院各项工作，更好发挥司法服务保障经济社会发展职能作用，结合人民法院工作实际，最高人民法院近日印发《人民法院工作发展“十五五”规划(2026—2030年)》。",
-          "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754607.shtml"
-        },
-        {
-          "date": "2026-12-25",
-          "title": "中国式现代化的底座愈加坚实（大国小家这一年）",
-          "summary": "在枫未农事服务中心，种粮大户邱守先(右)在手机上查看农情信息。承亚波摄 秦皇岛在旗生态食品有限公司成型车间生产杂粮豆包。孟宪凤摄 从化区荔博园里的华农智慧巡园系统。邓小玲摄 数据来源：农业农村部",
-          "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754599.shtml"
-        },
-        {
-          "date": "2026-12-25",
-          "title": "第21届联合国互联网治理论坛在内罗毕召开 武汉大学主办闪电分论坛推动AI治理从共识走向行动",
-          "summary": "12月14日，第21届联合国互联网治理论坛(IGF2026)在肯尼亚内罗毕开幕。来自165个国家的5000余名代表线下参会，共商人工智能时代互联网治理责任，联合国秘书长古特雷斯发表视频致辞。",
-          "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-25/10754610.shtml"
+          "title": "普京签署总统令征召28.6万人入伍",
+          "summary": "中新社莫斯科12月25日电 俄罗斯总统普京25日签署总统令，规定2027年将征召28.6万名俄罗斯公民入伍服义务兵役。俄法律信息网站当天已公布相应文件。",
+          "source": "中国新闻网·国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755111.shtml"
         }
       ]
     },
@@ -134,39 +134,39 @@
       "name": "世界新闻",
       "items": [
         {
+          "date": "2026-12-26",
+          "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+          "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "date": "2026-12-25",
-          "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
-          "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+          "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+          "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-24",
-          "title": "Australian mainland set for first white Christmas in 20 years",
-          "summary": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+          "date": "2026-12-25",
+          "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+          "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-24",
-          "title": "Where's Santa? Trump answers kids' calls to Norad tracker",
-          "summary": "The Norad tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+          "date": "2026-12-25",
+          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+          "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-24",
-          "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-          "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+          "date": "2026-12-25",
+          "title": "Why are tensions high between the US and Cuba right now?",
+          "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "date": "2026-12-24",
-          "title": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
-          "summary": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -176,38 +176,38 @@
       "items": [
         {
           "date": "GitHub Trending",
-          "title": "the-shop/mitnc（⭐ 24198）",
-          "summary": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+          "title": "yetone/alma（⭐ 5038）",
+          "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
           "source": "GitHub",
-          "url": "https://github.com/the-shop/mitnc"
+          "url": "https://github.com/yetone/alma"
         },
         {
           "date": "GitHub Trending",
-          "title": "21ar/open-ui（⭐ 4275）",
+          "title": "21ar/open-ui（⭐ 4680）",
           "summary": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
           "source": "GitHub",
           "url": "https://github.com/21ar/open-ui"
         },
         {
           "date": "GitHub Trending",
-          "title": "PycKamil/skyfall（⭐ 2679）",
-          "summary": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+          "title": "fursonek/smooth（⭐ 3017）",
+          "summary": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
           "source": "GitHub",
-          "url": "https://github.com/PycKamil/skyfall"
+          "url": "https://github.com/fursonek/smooth"
         },
         {
           "date": "GitHub Trending",
-          "title": "khanhduytran0/3uFPSync（⭐ 2162）",
-          "summary": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
-          "source": "GitHub",
-          "url": "https://github.com/khanhduytran0/3uFPSync"
-        },
-        {
-          "date": "GitHub Trending",
-          "title": "cvhris144/uncensored-ai-photo-video-generators（⭐ 2089）",
+          "title": "cvhris144/uncensored-ai-photo-video-generators（⭐ 2594）",
           "summary": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
           "source": "GitHub",
           "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators"
+        },
+        {
+          "date": "GitHub Trending",
+          "title": "vunokfertoas/codex-jailbreak（⭐ 1581）",
+          "summary": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
+          "source": "GitHub",
+          "url": "https://github.com/vunokfertoas/codex-jailbreak"
         }
       ]
     }
@@ -229,10 +229,10 @@
     },
     {
       "channel": "夸克说",
-      "desc": "53岁的李芳遇害后，三个女儿整理遗物，发现母亲留下了近百万元存款。两个姐姐已经硕士毕业，小妹还在读博。姐妹仨曾经商量，每人每月拿出500元，让妈妈换份工作。后来",
-      "video": "53岁母亲遇害，两个女儿硕士毕业，一个在读博。她明明存了近百万，为什么还在接客？",
-      "date": "2026-12-23",
-      "url": "https://www.youtube.com/watch?v=iTF9gi_LfjU"
+      "desc": "普通人想移民，手里没多少钱，能去哪儿？一位40岁的老观众给我写了将近一万字。他做建材，太太开网店，生意最好的时候，家里有三套房。十年前就想移民，如今只剩一套自住",
+      "video": "2027中国人逃生指南：普通人没多少钱，该怎么移民？我筛出了17个地方 夸克说|誇克说",
+      "date": "2026-12-25",
+      "url": "https://www.youtube.com/watch?v=0zspROuLYXw"
     },
     {
       "channel": "May Fit",
