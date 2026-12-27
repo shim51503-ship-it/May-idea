@@ -1,15 +1,29 @@
 {
-  "issueDate": "2026-12-26",
-  "generatedAt": "2026-12-26T02:41:53.977Z",
+  "issueDate": "2026-12-27",
+  "generatedAt": "2026-12-27T02:07:51.853Z",
   "focus": {
     "title": "今日要览：4 个类目共 20 条更新",
-    "body": "【AI 最新信息】2026 was the year AI pace-quitting became a thing\n【金融新闻】一条运河改写向海版图 广西从“一片海”走向“全域兴”\n【中国新闻】厄瓜多尔北部沿海遭强降雨已致8人死亡\n【世界新闻】Russia launches missile attack on Kyiv after Christmas ceasefire expires"
+    "body": "【AI 最新信息】North Korean crypto hacks are reportedly powered by AI and social engineering\n【金融新闻】国家统计局：1—11月份规模以上工业企业利润继续较快增长\n【中国新闻】我国成功发射吉利星座07组卫星\n【世界新闻】Scores injured as Pro-Netanyahu protesters clash with Israeli police"
   },
   "categories": [
     {
       "id": "ai",
       "name": "AI 最新信息",
       "items": [
+        {
+          "date": "2026-12-26",
+          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+          "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers ",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+        },
+        {
+          "date": "2026-12-26",
+          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+          "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+        },
         {
           "date": "2026-12-25",
           "title": "2026 was the year AI pace-quitting became a thing",
@@ -30,20 +44,6 @@
           "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
-        },
-        {
-          "date": "2026-12-24",
-          "title": "Popular to-do app Things now works with ChatGPT and Claude",
-          "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
-        },
-        {
-          "date": "2026-12-23",
-          "title": "Sam Altman proposes a new federal agency, says AI safety &#8216;requires the attention of the federal government&#8217;",
-          "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
         }
       ]
     },
@@ -52,39 +52,39 @@
       "name": "金融新闻",
       "items": [
         {
-          "date": "2026-12-26",
-          "title": "一条运河改写向海版图 广西从“一片海”走向“全域兴”",
-          "summary": "中新网南宁12月26日电 (记者 黄艳梅)2026年的广西，向海图强的叙事发生了根本性转折。",
+          "date": "2026-12-27",
+          "title": "国家统计局：1—11月份规模以上工业企业利润继续较快增长",
+          "summary": "中新网12月27日电 据国家统计局网站消息，国家统计局工业司首席统计师于卫宁解读2026年1—11月份工业企业利润数据：",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755125.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755466.shtml"
         },
         {
-          "date": "2026-12-25",
-          "title": "中国人民银行：推动货币政策操作框架改革完善",
-          "summary": "中国人民银行12月25日发布消息称，要继续实施适度宽松的货币政策，加强宏观政策统筹协调，提高政策效能。推动货币政策操作框架改革完善。",
+          "date": "2026-12-27",
+          "title": "国家统计局：1—11月份全国规模以上工业企业利润增长14.8%",
+          "summary": "中新网12月27日电 据国家统计局网站消息，1—11月份，全国规模以上工业企业实现利润总额74548.5亿元，同比增长14.8%(按可比口径计算)。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755116.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755464.shtml"
         },
         {
-          "date": "2026-12-25",
-          "title": "各地陆续推出跨年迎新消费季活动 年终购物车有啥新变化",
-          "summary": "各地陆续推出跨年迎新消费季活动——",
+          "date": "2026-12-27",
+          "title": "武宜高铁开通一周年 宜昌北站客流超200万",
+          "summary": "中新网武汉12月27电(苏文睿 余哲)2025年12月26日，武宜高铁开通运营，宜昌北站同步投用。一年来，这条高铁不仅改变宜昌出行版图，也为沿线城市承接产业、汇聚人才、拓展文旅市场打开新空间。对宜昌车务段而言，武宜高铁既是运输线，更是服务地方发展的责任线。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755115.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755455.shtml"
         },
         {
-          "date": "2026-12-25",
-          "title": "金价今年跌超16% 明年或将怎么走？",
-          "summary": "今年以来国际金价累计下跌超过16%。如果这一跌势延续，金价今年可能创下2013年以来最大年度跌幅。今年地缘冲突持续发酵，全球通胀维持高位。黄金通常被视作避险、抗通胀资产，按常理金价应当获得支撑，但金价却反而大幅走弱，背后原因是什么？",
+          "date": "2026-12-27",
+          "title": "暨南大学举办第二届全球变革与中国企业高质量出海论坛",
+          "summary": "中新网广州12月27日电 (记者 郭军)第二届全球变革与中国企业高质量出海论坛26日在暨南大学举行。论坛聚焦华商经济发展与中国企业高质量出海，围绕全球变革下的产业结构演进、产业政策、企业竞争力、品牌全球化和国际化路径等议题展开研讨。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-26/10755112.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755451.shtml"
         },
         {
-          "date": "2026-12-25",
-          "title": "尺素金声｜超2.6亿款消费品，积蓄超大规模市场势能",
-          "summary": "市场监管总局日前发布数据，截至2026年12月15日，我国消费品品种总量超2.6亿。",
+          "date": "2026-12-27",
+          "title": "南防铁路钦防段增建二线全线开通",
+          "summary": "中新网南宁12月27日电(黄有贤 罗婕 陈宙)12月26日5时32分，一列货运列车平稳驶过防城港北站普速场新铺设的股道。以此为标志，防城港北站改造工程圆满完成，南宁至防城港铁路钦州至防城港段增建二线(以下简称“钦防增建二线”)全线贯通，西部陆海新通道运输能力进一步提升。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-25/10755104.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-27/10755448.shtml"
         }
       ]
     },
@@ -93,39 +93,39 @@
       "name": "中国新闻",
       "items": [
         {
-          "date": "2026-12-26",
-          "title": "厄瓜多尔北部沿海遭强降雨已致8人死亡",
-          "summary": "中新社北京12月26日电 据厄瓜多尔媒体当地时间25日报道，该国北部沿海埃斯梅拉达斯省近两日遭遇强降雨，引发山体滑坡、洪水等灾害，造成至少8人死亡。搜救工作仍在进行。",
-          "source": "中国新闻网·国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755126.shtml"
-        },
-        {
-          "date": "2026-12-26",
-          "title": "日本扩军备武遭多方批评：军费持续暴涨，政府漠视民生",
-          "summary": "中新网12月26日电 综合报道，日本政府25日在内阁会议上通过了2027财年预算案，其中防卫费超13万亿日元，创下新高，此举持续引发日本社会的广泛批评和担忧。舆论认为，高市政府扩军备武，轻视民生诉求，日本正走向一条危险道路。",
-          "source": "中国新闻网·国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755121.shtml"
-        },
-        {
-          "date": "2026-12-26",
-          "title": "习言道｜领导干部要时时处处抵住“围猎”和侵蚀",
-          "summary": "12月24日至25日，中共中央政治局召开民主生活会，中共中央总书记习近平主持会议并发表重要讲话。习近平指出——",
+          "date": "2026-12-27",
+          "title": "我国成功发射吉利星座07组卫星",
+          "summary": "中新网北京12月27日电 (马帅莎 李宸)北京时间12月27日8时51分，我国太原卫星发射中心在山东海阳附近海域使用捷龙三号运载火箭，成功将吉利星座07组卫星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755119.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755463.shtml"
+        },
+        {
+          "date": "2026-12-27",
+          "title": "海军四川舰试验稳步推进 创新设计带来哪些新能力？",
+          "summary": "今天(12月27日)，海军四川舰迎来下水两周年。从下水命名到首次海试，从攻击-21舰载察打一体隐身无人机成功起降，到按计划即将加入人民海军战斗序列，这艘新一代两栖攻击舰一路稳步成长。一起通过短片回顾这两年的重要时刻。",
+          "source": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755462.shtml"
+        },
+        {
+          "date": "2026-12-27",
+          "title": "古巴国家主席：古巴不会投降 也不会措手不及",
+          "summary": "当地时间26日，古巴国家主席迪亚斯-卡内尔表示，古巴非常清楚面临的挑战和可能遭受侵略的潜在危险，一直在为此做准备。古巴不会投降，也不会措手不及。",
+          "source": "中国新闻网·国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755461.shtml"
+        },
+        {
+          "date": "2026-12-27",
+          "title": "我国成功发射吉利星座07组卫星",
+          "summary": "新华社山东海阳12月27日电(李国利、李宸)12月27日8时51分，我国太原卫星发射中心在山东海阳附近海域使用捷龙三号运载火箭，成功将吉利星座07组卫星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。",
+          "source": "中国新闻网·时政",
+          "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755460.shtml"
         },
         {
           "date": "2026-12-26",
-          "title": "国宝合璧 子弹库战国帛书《四时令》回归祖国",
-          "summary": "记者从国家文物局12月26日举行的新闻发布会上获悉，流失美国80年的子弹库战国帛书第一卷《四时令》已回归祖国。至此，子弹库帛书三卷全部回归，国宝终得合璧。",
-          "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-26/10755120.shtml"
-        },
-        {
-          "date": "2026-12-25",
-          "title": "普京签署总统令征召28.6万人入伍",
-          "summary": "中新社莫斯科12月25日电 俄罗斯总统普京25日签署总统令，规定2027年将征召28.6万名俄罗斯公民入伍服义务兵役。俄法律信息网站当天已公布相应文件。",
+          "title": "以军称打死黎真主党武装总参谋长",
+          "summary": "以色列国防军26日晚间发表声明称，以军在对黎巴嫩代希耶地区发动的袭击中，打死了黎巴嫩真主党武装总参谋长比拉尔·阿布·伊萨。",
           "source": "中国新闻网·国际",
-          "url": "https://www.chinanews.com.cn/gj/2026/12-26/10755111.shtml"
+          "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755434.shtml"
         }
       ]
     },
@@ -134,39 +134,39 @@
       "name": "世界新闻",
       "items": [
         {
+          "date": "2026-12-27",
+          "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+          "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-12-27",
+          "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+          "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-12-27",
+          "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+          "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "date": "2026-12-26",
-          "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
-          "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+          "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+          "summary": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-25",
-          "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
-          "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+          "date": "2026-12-26",
+          "title": "Korean food is having a global moment - but is struggling at home",
+          "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "date": "2026-12-25",
-          "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-          "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "date": "2026-12-25",
-          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
-          "summary": "The pontiff spoke of the darkness of ongoing conflicts, as well as that experienced by the lonely and the homeless.",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "date": "2026-12-25",
-          "title": "Why are tensions high between the US and Cuba right now?",
-          "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -176,38 +176,38 @@
       "items": [
         {
           "date": "GitHub Trending",
-          "title": "yetone/alma（⭐ 5038）",
-          "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-          "source": "GitHub",
-          "url": "https://github.com/yetone/alma"
-        },
-        {
-          "date": "GitHub Trending",
-          "title": "21ar/open-ui（⭐ 4680）",
-          "summary": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
-          "source": "GitHub",
-          "url": "https://github.com/21ar/open-ui"
-        },
-        {
-          "date": "GitHub Trending",
-          "title": "fursonek/smooth（⭐ 3017）",
+          "title": "fursonek/smooth（⭐ 6375）",
           "summary": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
           "source": "GitHub",
           "url": "https://github.com/fursonek/smooth"
         },
         {
           "date": "GitHub Trending",
-          "title": "cvhris144/uncensored-ai-photo-video-generators（⭐ 2594）",
-          "summary": "Completely uncensored AI image & video generator for adults (18+) with natural voice and text. Choose the best generator here: https://aicompaniondesk.com",
+          "title": "yetone/alma（⭐ 6175）",
+          "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
           "source": "GitHub",
-          "url": "https://github.com/cvhris144/uncensored-ai-photo-video-generators"
+          "url": "https://github.com/yetone/alma"
         },
         {
           "date": "GitHub Trending",
-          "title": "vunokfertoas/codex-jailbreak（⭐ 1581）",
-          "summary": "Codex 破甲（codex jailbreak）：codex 破甲提示词 / 破甲指令 / 破甲 skill，兼容 codex 破甲 github、codex 破限破甲、codex 接入 deepseek 破甲、gpt 破甲、codex jailbreak prompt / guide。",
+          "title": "21ar/open-ui（⭐ 4995）",
+          "summary": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
           "source": "GitHub",
-          "url": "https://github.com/vunokfertoas/codex-jailbreak"
+          "url": "https://github.com/21ar/open-ui"
+        },
+        {
+          "date": "GitHub Trending",
+          "title": "anomalyco/bloodshot（⭐ 3039）",
+          "summary": "A code-first film studio written in Blood",
+          "source": "GitHub",
+          "url": "https://github.com/anomalyco/bloodshot"
+        },
+        {
+          "date": "GitHub Trending",
+          "title": "context-dot-dev/blood-browser（⭐ 2143）",
+          "summary": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+          "source": "GitHub",
+          "url": "https://github.com/context-dot-dev/blood-browser"
         }
       ]
     }
@@ -215,17 +215,17 @@
   "youtube": [
     {
       "channel": "老周横眉",
-      "desc": "达赖喇嘛的一件袍子，怎么就让中共和小粉红破防了？究竟是好莱坞离不开中国，还是中国离不开好莱坞？  💛 如果喜欢老周横眉的节目，欢迎加入频道会员，支持我继续制作",
-      "video": "《沙丘3》辱华：达赖喇嘛的袍子惹谁了？抵制美国大片，砸的是谁的饭碗？ | 沙丘3服装设计师争议 | 中国点映取消 | 好莱坞 | 小粉红 | 玻璃心 | 老周横眉",
-      "date": "2026-12-24",
-      "url": "https://www.youtube.com/watch?v=o1tp4BmFKVg"
+      "desc": "美国几百年来欠黑人的债，凭什么要梁杰财拿命来还？那几个施暴者欠梁杰财的血债，又凭什么要一个在纽约街头送外卖的黑人小伙子来还？  #梁杰财 #纽约地铁 #美国黑人",
+      "video": "梁杰财之死，为什么让我重新思考种族歧视？",
+      "date": "2026-12-26",
+      "url": "https://www.youtube.com/watch?v=qvd_UfJ-cY8"
     },
     {
       "channel": "文昭思绪飞扬",
-      "desc": "2027年丁未紅羊年，習近平能否成功連任？六十年前的赤馬紅羊劫，讓少年習近平的家庭陷入政治風暴，六十年後，已站在權力巔峰的他，再次迎來這個特殊的歷史週期。  《",
-      "video": "20年大運走到盡頭！2027習近平的紅羊劫：兩道命運關口【文昭思緒飛揚603】",
-      "date": "2026-12-25",
-      "url": "https://www.youtube.com/watch?v=DwsgdMroF8A"
+      "desc": "一碗辛拉麵，竟然讓韓國兩位財閥親兄弟反目成仇，半個多世紀老死不相往來！  從白手起家創立樂天集團的辛格浩，到不顧兄長反對、將農心打造成韓國泡麵巨頭的辛春浩，兩兄",
+      "video": "「天下第一麵」背後，親兄弟反目半世紀！辛拉麵的豪門恩怨，比韓劇更狗血【文昭思緒飛揚604】",
+      "date": "2026-12-27",
+      "url": "https://www.youtube.com/watch?v=oEPwrSjxevk"
     },
     {
       "channel": "夸克说",
