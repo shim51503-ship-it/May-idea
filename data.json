@@ -1,15 +1,36 @@
 {
-  "issueDate": "2026-12-28",
-  "generatedAt": "2026-12-28T02:32:12.234Z",
+  "issueDate": "2026-12-29",
+  "generatedAt": "2026-12-29T04:31:01.718Z",
   "focus": {
     "title": "今日要览：4 个类目共 20 条更新",
-    "body": "【AI 最新信息】Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’\n【金融新闻】A股周一开盘：超4000只个股飘绿，三大指数集体低开\n【中国新闻】托育服务法草案二审 明确普惠性托育机构收费实行政府指导价\n【世界新闻】Organisers detained after 21 die at Tiakola concert crush in Cameroon"
+    "body": "【AI 最新信息】AI&#8217;s gift to workers in 2027 could be more security holes to patch\n【金融新闻】湖北出台措施打造国家脑机接口医工交叉转化枢纽\n【中国新闻】已建成约2.6万公里 环疆通海“黄金大外环”建设进度条刷新→\n【世界新闻】Why has the US struck Cuba and what do we know so far?"
   },
   "categories": [
     {
       "id": "ai",
       "name": "AI 最新信息",
       "items": [
+        {
+          "date": "2026-12-28",
+          "title": "AI&#8217;s gift to workers in 2027 could be more security holes to patch",
+          "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defen",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+        },
+        {
+          "date": "2026-12-28",
+          "title": "Can a word-guessing game keep AI under control?",
+          "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+        },
+        {
+          "date": "2026-12-28",
+          "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+          "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competi",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
+        },
         {
           "date": "2026-12-27",
           "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -23,27 +44,6 @@
           "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
-        },
-        {
-          "date": "2026-12-27",
-          "title": "Asia-Pacific ends 2026 on high cyber alert",
-          "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s persona",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/"
-        },
-        {
-          "date": "2026-12-26",
-          "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-          "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers ",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
-        },
-        {
-          "date": "2026-12-26",
-          "title": "Study finds AI chatbots abandon safe medical advice when users push back",
-          "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
         }
       ]
     },
@@ -52,39 +52,39 @@
       "name": "金融新闻",
       "items": [
         {
-          "date": "2026-12-28",
-          "title": "A股周一开盘：超4000只个股飘绿，三大指数集体低开",
-          "summary": "A股周一开盘：超4000只个股飘绿，三大指数集体低开；通信设备、房地产、半导体下跌；油气、银行上涨",
+          "date": "2026-12-29",
+          "title": "湖北出台措施打造国家脑机接口医工交叉转化枢纽",
+          "summary": "中新网武汉12月29日电 (梁婷 向玫 姜胜来)记者29日从湖北省科技厅获悉，湖北省委科技委员会近日正式印发《湖北省加快推动脑机接口创新发展行动计划(2026—2030年)》和《湖北省推动脑机接口创新发展政策措施(2026年版)》。以医工交叉转化为核心特色，系统部署脑机接口技术创新与产业发展，提出力争到2030年全省脑",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755802.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756496.shtml"
         },
         {
-          "date": "2026-12-28",
-          "title": "国家统计局：经最终核实2025年GDP现价总量为1400573亿元",
-          "summary": "中新网12月28日电 据国家统计局网站消息，国家统计局28日发布关于2025年国内生产总值最终核实的公告。按照我国国内生产总值(GDP)核算和数据发布制度规定，年度GDP核算包括初步核算和最终核实两个步骤。近日，根据国家统计局统计年报、财政部财政决算和有关部门年度财务资料等，国家统计局对2025年GDP数据进行了最终核",
+          "date": "2026-12-29",
+          "title": "今年贸促会共审批出国展览计划1781项",
+          "summary": "记者从今天中国贸促会月度发布会上了解到，2026年，中国贸促会共审批全国各组展单位报来的出国展览计划1781项，同比增长7.8%，计划展出面积97.8万平方米，覆盖69个国家。截至11月底，实际执行1262项，其中，赴欧洲、南美、非洲等地区项目数量均实现约10%的增长。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755777.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756498.shtml"
         },
         {
-          "date": "2026-12-28",
-          "title": "12月28日央行开展560亿元隔夜逆回购操作",
-          "summary": "中新网12月28日电 据中国人民银行网站消息，2026年12月28日中国人民银行以固定利率、数量招标方式开展了560亿元隔夜逆回购操作，全额满足了一级交易商需求。具体情况如下：",
+          "date": "2026-12-29",
+          "title": "从出海追光到太空造星：浙商书写全球化新叙事",
+          "summary": "中新网杭州12月29日电 (奚金燕)全球最好的太阳能资源，大量集中在非洲。这片赤道横贯的大陆，年均日照超过3000小时，阳光几乎是取之不尽的馈赠。然而，资源富集与能源基础设施短缺长期并存，恰恰为嗅觉敏锐的追光者留出了巨大的想象空间。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755760.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756493.shtml"
         },
         {
-          "date": "2026-12-28",
-          "title": "价格法修正草案提请审议",
-          "summary": "12月28日，价格法修正草案提请十四届全国人大常委会第二十六次会议初次审议。修正草案共11条，旨在进一步规范价格行为，强化价格监管，维护正常价格秩序。除补充总体要求外，修正草案健全价格治理机制，坚决整治低价无序竞争；完善政府定价程序，保障政府定价科学合理；补充完善法律责任。",
+          "date": "2026-12-29",
+          "title": "打造关中东部公铁联运核心枢纽 陕西渭南国际现代物流港项目开工",
+          "summary": "中新网陕西渭南12月29日电 (杨英琦 郭艳 任振东)渭南国际现代物流港项目27日在陕西省渭南市高新区开工。该项目总投资约63亿元人民币，是《西安铁路枢纽规划(2016—2030年)》货运系统布局的重要组成部分、西渭融合重点合作项目，也是中欧班列西安集结中心疏解承接载体。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755796.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756489.shtml"
         },
         {
-          "date": "2026-12-28",
-          "title": "理响中国·聚焦2026中国经济丨冰雪经济焕新升级！一图读懂“冷资源”如何持续释放“热动能”",
-          "summary": "冰天雪地也是金山银山。新雪季如期而至，全国多地雪场陆续开板，冰雪旅游进入旺季。从北方雪原到室内场馆，冰雪消费场景持续拓展，各类冰雪运动、赛事活动、冰雪服务供给进一步丰富完善，人们参与冰雪运动的热情持续高涨。冰雪经济涌现出哪些新亮点？该如何持续盘活冷资源、稳定释放热动能？央广网约请相关领域专家进行解读分析。",
+          "date": "2026-12-29",
+          "title": "AI影视的分发与传播生态：好内容如何“被看见”",
+          "summary": "中新网杭州12月29日电 (张斌)“工具出海比内容出海更具基础设施属性。”28日，裕橙传媒AI总监、PiscesTribe创作平台创始人李春晨在杭州举行的“中国故事”AI影创产业高峰对话上说。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755774.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756491.shtml"
         }
       ]
     },
@@ -93,39 +93,39 @@
       "name": "中国新闻",
       "items": [
         {
-          "date": "2026-12-28",
-          "title": "托育服务法草案二审 明确普惠性托育机构收费实行政府指导价",
-          "summary": "中新网北京12月28日电 (记者 谢雁冰 周昕 李京泽)托育服务法草案28日提请十四届全国人大常委会会议二次审议。草案二审稿明确，普惠性托育机构接受政府支持，收费实行政府指导价管理。",
+          "date": "2026-12-29",
+          "title": "已建成约2.6万公里 环疆通海“黄金大外环”建设进度条刷新→",
+          "summary": "记者从交通运输部了解到，“十五五”时期，我国将全面贯通沿边国道G219、G331和沿海国道G228三条陆路骨干通道，形成贯通国家沿边沿海的“黄金大外环”。截至目前，“黄金大外环”已建成约2.6万公里，剩余待贯通路段不到1000公里。",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755808.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756499.shtml"
         },
         {
-          "date": "2026-12-28",
-          "title": "人工智能法草案提请全国人大常委会会议初次审议",
-          "summary": "《中华人民共和国人工智能法(草案)》12月28日提请十四届全国人大常委会第二十六次会议初次审议。",
-          "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755805.shtml"
+          "date": "2026-12-29",
+          "title": "美国航空暂停往返古巴航班至2027年1月1日",
+          "summary": "当地时间12月28日，美国航空公司宣布，暂停所有往返古巴的航班，暂停期限至2027年1月1日。公司表示，如果美国联邦航空管理局届时解除相关空域限制，预计将于2027年1月2日恢复航班运营。",
+          "source": "中国新闻网·国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756497.shtml"
         },
         {
-          "date": "2026-12-28",
-          "title": "从“和平方舟”到“吉祥方舟”，跨越16年的重逢",
-          "summary": "近日，正在肯尼亚访问的中国海军“吉祥方舟”号医院船迎来了一些老朋友。",
-          "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755775.shtml"
+          "date": "2026-12-29",
+          "title": "古巴国家主席：美国真正目的是控制古巴，古巴人民不会被吓倒",
+          "summary": "中新社北京12月29日电 哈瓦那消息：据古巴媒体当地时间12月28日报道，古巴国家主席迪亚斯-卡内尔当天表示，美国对古巴发动军事打击，其真正目的是控制古巴，攫取其资源，控制其经济。他强调，古巴人民不会被军事突袭吓倒，反而会因此更加团结。",
+          "source": "中国新闻网·国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756466.shtml"
         },
         {
-          "date": "2026-12-28",
-          "title": "凝聚多边共识，携手应对全球性挑战",
-          "summary": "凝聚多边共识，携手应对全球性挑战(国际论坛)",
-          "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755789.shtml"
+          "date": "2026-12-29",
+          "title": "美媒：特朗普称，“无论你喜欢与否，台湾都被视为中国的一部分”",
+          "summary": "中新网12月29日电 据美国Axios新闻网当地时间12月27日报道，美国总统特朗普称不会签署针对中国的芯片出口管制法案。",
+          "source": "中国新闻网·国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756494.shtml"
         },
         {
-          "date": "2026-12-28",
-          "title": "第一观察｜总书记的2026，一瞬一帧的印记",
-          "summary": "2026，“十五五”开局起步，我们踏上强国建设、民族复兴的关键一程，心有豪迈，勇毅前行。",
-          "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755768.shtml"
+          "date": "2026-12-29",
+          "title": "鸠山由纪夫怒批高市早苗：唯美是从！",
+          "summary": "中新网12月29日电 据日本富士电视台(FNN)等日本媒体报道，日本首相高市早苗28日就美国对古巴采取军事行动一事表态时，回避对美方行动作出明确评价，引发日本前首相鸠山由纪夫批评。",
+          "source": "中国新闻网·国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756490.shtml"
         }
       ]
     },
@@ -134,39 +134,39 @@
       "name": "世界新闻",
       "items": [
         {
+          "date": "2026-12-29",
+          "title": "Why has the US struck Cuba and what do we know so far?",
+          "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-12-29",
+          "title": "How Canada is turning its cultural hits into a soft power play",
+          "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-12-29",
+          "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+          "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
+        },
+        {
           "date": "2026-12-28",
-          "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-          "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+          "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+          "summary": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "date": "2026-12-27",
-          "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
-          "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+          "date": "2026-12-28",
+          "title": "Why has the US launched an attack on Cuba?",
+          "summary": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "date": "2026-12-27",
-          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-          "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "date": "2026-12-27",
-          "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-          "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "date": "2026-12-27",
-          "title": "Serbia's student-led movement declares victory in presidential election",
-          "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -176,38 +176,38 @@
       "items": [
         {
           "date": "GitHub Trending",
-          "title": "fursonek/smooth（⭐ 8923）",
+          "title": "fursonek/smooth（⭐ 10897）",
           "summary": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
           "source": "GitHub",
           "url": "https://github.com/fursonek/smooth"
         },
         {
           "date": "GitHub Trending",
-          "title": "yetone/alma（⭐ 7014）",
+          "title": "yetone/alma（⭐ 7778）",
           "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
           "source": "GitHub",
           "url": "https://github.com/yetone/alma"
         },
         {
           "date": "GitHub Trending",
-          "title": "anomalyco/bloodshot（⭐ 4681）",
+          "title": "anomalyco/bloodshot（⭐ 6081）",
           "summary": "A code-first film studio written in Blood",
           "source": "GitHub",
           "url": "https://github.com/anomalyco/bloodshot"
         },
         {
           "date": "GitHub Trending",
-          "title": "context-dot-dev/blood-browser（⭐ 3361）",
+          "title": "context-dot-dev/blood-browser（⭐ 4379）",
           "summary": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
           "source": "GitHub",
           "url": "https://github.com/context-dot-dev/blood-browser"
         },
         {
           "date": "GitHub Trending",
-          "title": "arezoumarita2-spec/ai-image-video-generators-no-filter（⭐ 3006）",
-          "summary": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
+          "title": "User-fpj/-NSFW-AI-Image-Video-Generator（⭐ 2835）",
+          "summary": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
           "source": "GitHub",
-          "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter"
+          "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator"
         }
       ]
     }
@@ -215,10 +215,10 @@
   "youtube": [
     {
       "channel": "老周横眉",
-      "desc": "你跟他们无冤无仇，他们也不图你的钱，却上来就把你打倒在地。他们究竟想从你身上得到什么？  #梁杰财 #美国黑人 #纽约地铁 #街头法则 #老周横眉",
-      "video": "从梁杰财之死说起｜为什么有些黑人少年要对陌生人下手？",
-      "date": "2026-12-27",
-      "url": "https://www.youtube.com/watch?v=xa90bptEbWU"
+      "desc": "良好的社会治安就是最大的社会公平。  #梁杰财 #美国黑人 #华人厨师遇害 #社会治安 #纽约地铁 #暴力犯罪 #jackyliang",
+      "video": "治安是穷人唯一请得起的保镖",
+      "date": "2026-12-28",
+      "url": "https://www.youtube.com/watch?v=Bhe9b0eaKSY"
     },
     {
       "channel": "文昭思绪飞扬",
