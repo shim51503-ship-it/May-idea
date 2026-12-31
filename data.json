@@ -1,15 +1,22 @@
 {
-  "issueDate": "2026-12-30",
-  "generatedAt": "2026-12-30T03:09:45.812Z",
+  "issueDate": "2026-12-31",
+  "generatedAt": "2026-12-31T03:15:58.061Z",
   "focus": {
     "title": "今日要览：4 个类目共 20 条更新",
-    "body": "【AI 最新信息】Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture\n【金融新闻】专家：2027年“两新”政策重在精准提效\n【中国新闻】国台办：民进党当局所作所为确实罄竹难书\n【世界新闻】Google says cutting-edge AI code stolen in Christmas hack"
+    "body": "【AI 最新信息】How to get the AI pop-ups in your Google Docs to go away\n【金融新闻】2026中国经济回眸｜激活“大”的潜能\n【中国新闻】2027年“两新”政策发布 首批资金已经下达\n【世界新闻】California's Rose Parade postponed for first time ever over relentless storm"
   },
   "categories": [
     {
       "id": "ai",
       "name": "AI 最新信息",
       "items": [
+        {
+          "date": "2026-12-30",
+          "title": "How to get the AI pop-ups in your Google Docs to go away",
+          "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+        },
         {
           "date": "2026-12-30",
           "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
@@ -37,13 +44,6 @@
           "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
           "source": "TechCrunch",
           "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
-        },
-        {
-          "date": "2026-12-29",
-          "title": "AI will get cheaper to use, and pricier to build, in 2027",
-          "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI com",
-          "source": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
         }
       ]
     },
@@ -52,39 +52,39 @@
       "name": "金融新闻",
       "items": [
         {
-          "date": "2026-12-30",
-          "title": "专家：2027年“两新”政策重在精准提效",
-          "summary": "中新网北京12月30日电 (记者 赵建华)国家发展改革委、财政部近日印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》(下称《通知》)，设备更新聚焦民生改善、绿色低碳、产业升级、安全韧性，消费品以旧换新突出精准化精细化。国家发展改革委国家信息中心经济预测部政策仿真实验室主任肖宏伟接受采访时表示，2027",
+          "date": "2026-12-31",
+          "title": "2026中国经济回眸｜激活“大”的潜能",
+          "summary": "“我国是有14亿多人口的超大规模市场，多层次差异化的需求潜力巨大。随着经济的持续发展和人民生活水平的提高，商品和服务供给的不断优化，新业态新场景持续涌现，我国消费市场的潜力有望逐步释放。”国家统计局新闻发言人王冠华在国新办10月19日举行的新闻发布会上回答记者提问时这样说。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757100.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757754.shtml"
         },
         {
-          "date": "2026-12-30",
-          "title": "2027年1月1日起实施！组合驾驶辅助系统首项强制性国家标准将实施",
-          "summary": "记者今天从国家标准委了解到，2027年1月1日起，《智能网联汽车 组合驾驶辅助系统安全要求》强制性国家标准将实施。",
+          "date": "2026-12-31",
+          "title": "商务部新闻发言人就调整对加拿大反歧视措施答记者问",
+          "summary": "问：我们注意到，近日加拿大延长和扩大了对华部分钢铝产品加征关税豁免措施，随后商务部也发布了调整对加拿大反歧视措施的公告。能否介绍相关情况？",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757102.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757786.shtml"
         },
         {
-          "date": "2026-12-30",
-          "title": "化存量防增量 更好统筹发展和安全",
-          "summary": "化存量防增量 更好统筹发展和安全(稳中求进，做好2027年经济工作)",
+          "date": "2026-12-31",
+          "title": "商务部公布调整对加拿大反歧视措施",
+          "summary": "中新网12月31日电 据商务部网站消息，商务部31日发布公告，公布调整对加拿大反歧视措施。2025年3月8日，商务部(以下称调查机关)发布2025年第11号公告，公布就加拿大对华相关限制措施进行反歧视调查的裁定并采取反歧视措施。鉴于目前情况发生变化，调查机关决定对反歧视措施进行调整。现将有关事项公告如下：",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757076.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757784.shtml"
         },
         {
-          "date": "2026-12-30",
-          "title": "国家发改委：2027年第一批设备更新项目清单和消费品以旧换新资金已经下达",
-          "summary": "中新网12月30日电 据国家发展改革委微信公众号消息，为认真贯彻落实党中央和国务院关于实施“两新”政策的决策部署，推动政策有效衔接和平稳有序实施，近日，国家发展改革委会同有关部门，下达2027年第一批超长期特别国债支持设备更新项目清单，共安排约490亿元资金支持住宅老旧电梯、工业、交通运输、教育、医疗、检验检测等方面约",
+          "date": "2026-12-31",
+          "title": "高速电子收费车道配套新标准发布 2027年6月1日起实施",
+          "summary": "中新网12月31日电 据国家市场监督管理总局网站消息，近日，市场监管总局(国家标准委)批准发布《电子收费 车道配套设施技术要求》国家标准(GB/T 28968—2026)，将自2027年6月1日起实施。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757090.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757763.shtml"
         },
         {
-          "date": "2026-12-30",
-          "title": "“世界动荡，中国不慌”，凭什么",
-          "summary": "即将过去的2026年，世界在变局中震荡。地缘冲突此起彼伏，能源价格剧烈波动，通胀压力反复拉扯，不少国家经济运行失序，全球增长动能总体偏弱。",
+          "date": "2026-12-31",
+          "title": "以“轻”零迎轻盈 青岛轻干「清零·重启站」陪你奔赴2027",
+          "summary": "每到年末，人们总想做一件事：把不要的东西清出去。",
           "source": "中国新闻网·财经",
-          "url": "https://www.chinanews.com.cn/cj/2026/12-30/10757073.shtml"
+          "url": "https://www.chinanews.com.cn/cj/2026/12-31/10757765.shtml"
         }
       ]
     },
@@ -93,39 +93,39 @@
       "name": "中国新闻",
       "items": [
         {
-          "date": "2026-12-30",
-          "title": "国台办：民进党当局所作所为确实罄竹难书",
-          "summary": "中新网12月30日电 12月30日，国务院台办举行例行新闻发布会。有记者问，近日，台内部事务主管部门负责人刘世芳在高雄参加活动时，以“罄竹难书”形容卸任民进党籍市长陈其迈的政绩，岛内网友纷纷留言，“语文老师哭了”、“她只是说出实话”，有舆论担忧，“台湾教育水平将向下沉沦”、“台湾会成为无根之岛”。请问对此有何评论？",
+          "date": "2026-12-31",
+          "title": "2027年“两新”政策发布 首批资金已经下达",
+          "summary": "央视网消息(新闻联播)：国家发展改革委和财政部日前联合发布2027年大规模设备更新和消费品以旧换新政策，明确“两新”政策支持范围、补助标准和实施方式，目前，首批资金已经下达。",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757103.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757735.shtml"
         },
         {
-          "date": "2026-12-30",
-          "title": "台当局称吴克群“戏子”引岛内舆论哗然 国台办回应",
-          "summary": "中新网12月30日电 12月30日，国务院台办举行例行新闻发布会。有记者问，歌手吴克群近期出资协助高雄刘姓里长，护送一位住在台湾抗日老兵骨灰回大陆老家，他在机场下跪将老兵骨灰交给其家人表达尊重。陆委会副主委沈有忠却发文称，“膝盖软成这样，戏子就是戏子”，引发岛内舆论哗然，纷纷批评沈有忠傲慢无礼，请问对此有何评论？",
-          "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757099.shtml"
+          "date": "2026-12-31",
+          "title": "深化澜湄环境合作 共绘绿色发展新篇章",
+          "summary": "今年是澜沧江—湄公河合作首次领导人会议召开10周年。10年来，澜湄流域六国秉持睦邻友好、命运与共的初心，推动合作从搭框架、拓领域的建设期迈向强机制、重实效的深耕期，成长为最具活力和潜力的区域合作“金色样板”。在生态环境合作领域，两期澜湄环境合作战略相继落地，“绿色澜湄计划”稳步推进。低碳示范区、环境监测站、污水垃圾治理",
+          "source": "中国新闻网·国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757736.shtml"
         },
         {
-          "date": "2026-12-30",
-          "title": "新华述评｜包容增长，让发展成果更多更公平惠及各国人民",
-          "summary": "新华社北京12月29日电#8195;题：包容增长，让发展成果更多更公平惠及各国人民——深入学习领会习近平主席二十国集团领导人峰会重要讲话述评之四",
-          "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757085.shtml"
+          "date": "2026-12-31",
+          "title": "印尼爪哇岛南部海域发生6.0级地震",
+          "summary": "中国地震台网正式测定：12月31日10时17分，在印尼爪哇岛南部海域(南纬9.45度，东经111.75度)发生6.0级地震，震源深度80公里。",
+          "source": "中国新闻网·国际",
+          "url": "https://www.chinanews.com.cn/gj/2026/12-31/10757782.shtml"
         },
         {
-          "date": "2026-12-30",
-          "title": "国台办回应武汉台南航线停飞10年后复航",
-          "summary": "中新网12月30日电 12月30日，国务院台办举行例行新闻发布会。有记者问，据报道，武汉至台南航线在停飞10年后于12月30日复航，请介绍有关情况。此外，元旦、春节和寒假等节日假期临近，大陆台胞台商关注返台机票。请问今年就寒假和春节的航班有什么安排？",
+          "date": "2026-12-31",
+          "title": "两部门督导车企规范账期 助力供应商及时回款",
+          "summary": "针对汽车企业存在的账期过长、变相拖欠供应商账款等问题，最近，工业和信息化部、市场监管总局联合开展了汽车行业优化账期督导调研行动，督促解决拖欠账款问题，破解企业回款难题。",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757080.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757777.shtml"
         },
         {
-          "date": "2026-12-30",
-          "title": "国台办重申制度不同非两岸统一障碍",
-          "summary": "中新网12月30日电 12月30日，国务院台办举行例行新闻发布会。有记者问，陆委会近日就“一国两制”称，大陆不可能容许统一后台湾拥有言论和结社自由，也不可能让台湾维持正常的选举制度。台湾不会成为另外一个香港或澳门。请问对此有何评论？",
+          "date": "2026-12-31",
+          "title": "陕西推进黄河流域生态保护和高质量发展民主监督工作落地见效",
+          "summary": "中新网西安12月31日电 (记者 阿琳娜)陕西省政府新闻办28日举办“筑牢黄河生态屏障 推动流域高质量发展”新闻发布会。中共陕西省委统一战线工作部副部长虞浩桂介绍了该省推进黄河流域生态保护和高质量发展民主监督工作落地见效有关情况。",
           "source": "中国新闻网·时政",
-          "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757092.shtml"
+          "url": "https://www.chinanews.com.cn/gn/2026/12-31/10757757.shtml"
         }
       ]
     },
@@ -134,39 +134,39 @@
       "name": "世界新闻",
       "items": [
         {
-          "date": "2026-12-30",
-          "title": "Google says cutting-edge AI code stolen in Christmas hack",
-          "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+          "date": "2026-12-31",
+          "title": "California's Rose Parade postponed for first time ever over relentless storm",
+          "summary": "It is the first time the popular New Year's Day parade with flower-covered floats has been halted due to weather in its 137-year history.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-12-31",
+          "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+          "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "date": "2026-12-31",
+          "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+          "summary": "The latest attacks have drawn condemnation from countries around the world.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
         },
         {
           "date": "2026-12-30",
-          "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
-          "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+          "title": "The 'quiet' Indian films that made a mark in 2026",
+          "summary": "Indian cinema saw many smaller films win over audiences in unexpected ways this year.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/c9vgg16xdmm1o?at_medium=RSS&at_campaign=rss"
         },
         {
           "date": "2026-12-30",
-          "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-          "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+          "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+          "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
           "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "Cuba backlash puts distance between US and European allies",
-          "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "date": "2026-12-30",
-          "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-          "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-          "source": "BBC World",
-          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -176,38 +176,38 @@
       "items": [
         {
           "date": "GitHub Trending",
-          "title": "fursonek/smooth（⭐ 12177）",
-          "summary": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
-          "source": "GitHub",
-          "url": "https://github.com/fursonek/smooth"
-        },
-        {
-          "date": "GitHub Trending",
-          "title": "yetone/alma（⭐ 8085）",
-          "summary": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-          "source": "GitHub",
-          "url": "https://github.com/yetone/alma"
-        },
-        {
-          "date": "GitHub Trending",
-          "title": "anomalyco/bloodshot（⭐ 6944）",
+          "title": "anomalyco/bloodshot（⭐ 7807）",
           "summary": "A code-first film studio written in Blood",
           "source": "GitHub",
           "url": "https://github.com/anomalyco/bloodshot"
         },
         {
           "date": "GitHub Trending",
-          "title": "context-dot-dev/blood-browser（⭐ 5001）",
+          "title": "context-dot-dev/blood-browser（⭐ 5568）",
           "summary": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
           "source": "GitHub",
           "url": "https://github.com/context-dot-dev/blood-browser"
         },
         {
           "date": "GitHub Trending",
-          "title": "everettjf/PocketNT（⭐ 2512）",
+          "title": "zhinea/tinydroid（⭐ 3762）",
+          "summary": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+          "source": "GitHub",
+          "url": "https://github.com/zhinea/tinydroid"
+        },
+        {
+          "date": "GitHub Trending",
+          "title": "everettjf/PocketNT（⭐ 3458）",
           "summary": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
           "source": "GitHub",
           "url": "https://github.com/everettjf/PocketNT"
+        },
+        {
+          "date": "GitHub Trending",
+          "title": "NarYuki/Droidmony（⭐ 2757）",
+          "summary": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+          "source": "GitHub",
+          "url": "https://github.com/NarYuki/Droidmony"
         }
       ]
     }
